@@ -1,0 +1,185 @@
+{
+  "status": "pending_jade",
+  "summary": {
+    "candidate": {
+      "count": 94,
+      "thin_seconds": 43.2,
+      "songs": [
+        "因为刚好遇见你",
+        "平凡之路",
+        "若把你",
+        "雅俗共赏"
+      ],
+      "old": 32
+    },
+    "held": {
+      "count": 14,
+      "thin_seconds": 7.2,
+      "songs": [
+        "因为刚好遇见你",
+        "平凡之路",
+        "若把你",
+        "雅俗共赏"
+      ],
+      "old": 4
+    }
+  },
+  "samples": [
+    {
+      "tag": "new",
+      "pair": "new_因为刚好遇见你05",
+      "char": "刚",
+      "pitch_diff": -54.2,
+      "thin": {
+        "file": "audio/new_thin.wav",
+        "source": "test_dataset\\my_singing\\recordings_2026-11-18_phone_m4a\\因为刚好遇见你05-薄音.m4a",
+        "source_sha256": "9231e0422537fed57b0b06ddc8f8ca08230ac1839590a8c9c37b12455c26476e",
+        "wav_sha256": "34c987abbf92d0ac038d15f6ad776fe821765123b7d1ceb912de58937232b0c5",
+        "rate": 48000,
+        "samples": 153600,
+        "source_samples": [
+          21120,
+          174720
+        ],
+        "gain_db": -0.6000000000000014,
+        "word_in_clip": [
+          0.8400000000000001,
+          1.24
+        ],
+        "context_asr": "因为刚好遇见你",
+        "duration": 3.2,
+        "voiced_overlap": 1.0,
+        "pitch_error_cents": 2.1234584721696592e-06,
+        "lufs": -23.0,
+        "true_peak_dbtp": -11.1
+      },
+      "normal": {
+        "file": "audio/new_normal.wav",
+        "source": "test_dataset\\my_singing\\recordings_2026-11-18_phone_m4a\\因为刚好遇见你05-正常.m4a",
+        "source_sha256": "c215323426ec27e83de77f66ab3cebcc537fffbbb1e16c04ba5afad964e38004",
+        "wav_sha256": "17aab3c41578fca42efc66894c0f3be25184f0e44f77dc79f3d9e6c1b0203667",
+        "rate": 48000,
+        "samples": 145920,
+        "source_samples": [
+          21120,
+          167040
+        ],
+        "gain_db": 0.1999999999999993,
+        "word_in_clip": [
+          0.8400000000000001,
+          1.24
+        ],
+        "context_asr": "因为刚好遇见你",
+        "duration": 3.04,
+        "voiced_overlap": 1.0,
+        "pitch_error_cents": 8.641742024195764e-07,
+        "lufs": -23.0,
+        "true_peak_dbtp": -9.4
+      }
+    },
+    {
+      "tag": "old",
+      "pair": "old04",
+      "char": "因",
+      "pitch_diff": 95.9,
+      "thin": {
+        "file": "audio/old_thin.wav",
+        "source": "test_dataset\\f1_dataset_v2\\A_thin\\self\\wav\\因为刚好遇见你-清唱版.wav",
+        "source_sha256": "ca7da7dde00afa28489f1ae6c6ce4f2e95f03766d33aa42458f2a41099901ce0",
+        "wav_sha256": "e03eb644bba903e4e69bb47ed9969b20e318f571e8de4bcf5c1c856ec5aba074",
+        "rate": 48000,
+        "samples": 142080,
+        "source_samples": [
+          481920,
+          624000
+        ],
+        "gain_db": -0.6000000000000014,
+        "word_in_clip": [
+          0.120000000000001,
+          0.5200000000000014
+        ],
+        "context_asr": "因為不想分離",
+        "duration": 2.96,
+        "voiced_overlap": 1.0,
+        "pitch_error_cents": 1.6668417401888291e-06,
+        "lufs": -23.0,
+        "true_peak_dbtp": -9.3
+      },
+      "normal": {
+        "file": "audio/old_normal.wav",
+        "source": "test_dataset\\f1_dataset_v2\\A_thin\\self\\wav\\因为刚好遇见你-原版.wav",
+        "source_sha256": "3103b758271c657008d544ddd6f4cb89b01a39c5ad59d1ae854f8ee0f6ce2b00",
+        "wav_sha256": "7371775f9af217f9a04b23f10af490f05fa3047811eaeb77fd43cad8ec5bfe47",
+        "rate": 48000,
+        "samples": 142080,
+        "source_samples": [
+          504960,
+          647040
+        ],
+        "gain_db": -0.5,
+        "word_in_clip": [
+          0.120000000000001,
+          0.5199999999999996
+        ],
+        "context_asr": "因為不想分離",
+        "duration": 2.96,
+        "voiced_overlap": 1.0,
+        "pitch_error_cents": 1.9082558537775185e-06,
+        "lufs": -23.0,
+        "true_peak_dbtp": -12.0
+      }
+    },
+    {
+      "tag": "risk",
+      "pair": "new_因为刚好遇见你01",
+      "char": "哭",
+      "pitch_diff": 115.6,
+      "thin": {
+        "file": "audio/risk_thin.wav",
+        "source": "test_dataset\\my_singing\\recordings_2026-11-18_phone_m4a\\因为刚好遇见你01-薄音.m4a",
+        "source_sha256": "cd1236edccb5bbfcc719a288ba824f59629c3475745806777c47681e4b5ed5f7",
+        "wav_sha256": "1bb40df44b0199097d47eb94d5002ab72e8ed68127ca73145d03445edff25106",
+        "rate": 48000,
+        "samples": 119040,
+        "source_samples": [
+          40320,
+          159360
+        ],
+        "gain_db": 2.6000000000000014,
+        "word_in_clip": [
+          0.84,
+          1.2400000000000002
+        ],
+        "context_asr": "我們哭了",
+        "duration": 2.48,
+        "voiced_overlap": 1.0,
+        "pitch_error_cents": 1.6352241800632328e-06,
+        "lufs": -23.0,
+        "true_peak_dbtp": -8.7
+      },
+      "normal": {
+        "file": "audio/risk_normal.wav",
+        "source": "test_dataset\\my_singing\\recordings_2026-11-18_phone_m4a\\因为刚好遇见你01-正常.m4a",
+        "source_sha256": "4126876c55fd4de500333bc2e186c6db90071e3ee90d55d438bfcb5a27c22388",
+        "wav_sha256": "2588e62dc9490a20b799fa8fcd1556bd2ca9bd55d459fa07b3c113617a1795ee",
+        "rate": 48000,
+        "samples": 103680,
+        "source_samples": [
+          32640,
+          136320
+        ],
+        "gain_db": 0.8000000000000007,
+        "word_in_clip": [
+          0.84,
+          1.2399999999999998
+        ],
+        "context_asr": "我們哭了",
+        "duration": 2.16,
+        "voiced_overlap": 1.0,
+        "pitch_error_cents": 1.0528455050007324e-06,
+        "lufs": -23.0,
+        "true_peak_dbtp": -10.8
+      }
+    }
+  ]
+}

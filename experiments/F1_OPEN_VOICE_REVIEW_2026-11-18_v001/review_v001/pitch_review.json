@@ -1,0 +1,240 @@
+[
+  {
+    "pair": "new_因为刚好遇见你01",
+    "song": "因为刚好遇见你",
+    "split": "train",
+    "char": "哭",
+    "thin": [
+      1.68,
+      2.08
+    ],
+    "normal": [
+      1.52,
+      1.92
+    ],
+    "thin_file": "new_因为刚好遇见你01_thin.wav",
+    "normal_file": "new_因为刚好遇见你01_normal.wav",
+    "pitch_diff_cents": 115.6
+  },
+  {
+    "pair": "new_因为刚好遇见你01",
+    "song": "因为刚好遇见你",
+    "split": "train",
+    "char": "了",
+    "thin": [
+      2.08,
+      3.2
+    ],
+    "normal": [
+      1.92,
+      2.72
+    ],
+    "thin_file": "new_因为刚好遇见你01_thin.wav",
+    "normal_file": "new_因为刚好遇见你01_normal.wav",
+    "pitch_diff_cents": 117.6
+  },
+  {
+    "pair": "new_因为刚好遇见你01",
+    "song": "因为刚好遇见你",
+    "split": "train",
+    "char": "星",
+    "thin": [
+      10.48,
+      10.88
+    ],
+    "normal": [
+      10.48,
+      10.88
+    ],
+    "thin_file": "new_因为刚好遇见你01_thin.wav",
+    "normal_file": "new_因为刚好遇见你01_normal.wav",
+    "pitch_diff_cents": 101.0
+  },
+  {
+    "pair": "new_因为刚好遇见你01",
+    "song": "因为刚好遇见你",
+    "split": "train",
+    "char": "星",
+    "thin": [
+      10.88,
+      11.28
+    ],
+    "normal": [
+      10.88,
+      11.28
+    ],
+    "thin_file": "new_因为刚好遇见你01_thin.wav",
+    "normal_file": "new_因为刚好遇见你01_normal.wav",
+    "pitch_diff_cents": 113.8
+  },
+  {
+    "pair": "new_因为刚好遇见你01",
+    "song": "因为刚好遇见你",
+    "split": "train",
+    "char": "着",
+    "thin": [
+      12.08,
+      12.48
+    ],
+    "normal": [
+      12.16,
+      12.56
+    ],
+    "thin_file": "new_因为刚好遇见你01_thin.wav",
+    "normal_file": "new_因为刚好遇见你01_normal.wav",
+    "pitch_diff_cents": 118.5
+  },
+  {
+    "pair": "new_因为刚好遇见你02",
+    "song": "因为刚好遇见你",
+    "split": "train",
+    "char": "相",
+    "thin": [
+      8.48,
+      8.88
+    ],
+    "normal": [
+      8.4,
+      8.8
+    ],
+    "thin_file": "new_因为刚好遇见你02_thin.wav",
+    "normal_file": "new_因为刚好遇见你02_normal.wav",
+    "pitch_diff_cents": 102.8
+  },
+  {
+    "pair": "new_因为刚好遇见你03",
+    "song": "因为刚好遇见你",
+    "split": "train",
+    "char": "迹",
+    "thin": [
+      5.6,
+      6.08
+    ],
+    "normal": [
+      5.76,
+      6.16
+    ],
+    "thin_file": "new_因为刚好遇见你03_thin.wav",
+    "normal_file": "new_因为刚好遇见你03_normal.wav",
+    "pitch_diff_cents": 102.4
+  },
+  {
+    "pair": "new_若把你01",
+    "song": "若把你",
+    "split": "train",
+    "char": "豆",
+    "thin": [
+      1.84,
+      2.16
+    ],
+    "normal": [
+      1.76,
+      2.08
+    ],
+    "thin_file": "new_若把你01_thin.wav",
+    "normal_file": "new_若把你01_normal.wav",
+    "pitch_diff_cents": 111.4
+  },
+  {
+    "pair": "new_若把你01",
+    "song": "若把你",
+    "split": "train",
+    "char": "一",
+    "thin": [
+      5.76,
+      6.16
+    ],
+    "normal": [
+      5.68,
+      6.08
+    ],
+    "thin_file": "new_若把你01_thin.wav",
+    "normal_file": "new_若把你01_normal.wav",
+    "pitch_diff_cents": 111.9
+  },
+  {
+    "pair": "new_若把你03",
+    "song": "若把你",
+    "split": "train",
+    "char": "比",
+    "thin": [
+      1.92,
+      3.36
+    ],
+    "normal": [
+      1.92,
+      3.28
+    ],
+    "thin_file": "new_若把你03_thin.wav",
+    "normal_file": "new_若把你03_normal.wav",
+    "pitch_diff_cents": -111.1
+  },
+  {
+    "pair": "old01",
+    "song": "平凡之路",
+    "split": "train",
+    "char": "山",
+    "thin": [
+      2.24,
+      2.72
+    ],
+    "normal": [
+      2.32,
+      2.72
+    ],
+    "thin_file": "old01_thin.wav",
+    "normal_file": "old01_normal.wav",
+    "pitch_diff_cents": -117.1
+  },
+  {
+    "pair": "old01",
+    "song": "平凡之路",
+    "split": "train",
+    "char": "眼",
+    "thin": [
+      10.4,
+      10.72
+    ],
+    "normal": [
+      10.24,
+      10.56
+    ],
+    "thin_file": "old01_thin.wav",
+    "normal_file": "old01_normal.wav",
+    "pitch_diff_cents": -104.0
+  },
+  {
+    "pair": "old03",
+    "song": "雅俗共赏",
+    "split": "train",
+    "char": "快",
+    "thin": [
+      1.2,
+      1.52
+    ],
+    "normal": [
+      1.76,
+      2.08
+    ],
+    "thin_file": "old03_thin.wav",
+    "normal_file": "old03_normal.wav",
+    "pitch_diff_cents": 108.3
+  },
+  {
+    "pair": "old03",
+    "song": "雅俗共赏",
+    "split": "train",
+    "char": "容",
+    "thin": [
+      6.8,
+      7.12
+    ],
+    "normal": [
+      6.88,
+      7.12
+    ],
+    "thin_file": "old03_thin.wav",
+    "normal_file": "old03_normal.wav",
+    "pitch_diff_cents": -115.6
+  }
+]

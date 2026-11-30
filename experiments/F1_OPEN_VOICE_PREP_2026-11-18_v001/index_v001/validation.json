@@ -1,0 +1,223 @@
+[
+  {
+    "pair": "new_岁月神偷01",
+    "song": "岁月神偷",
+    "split": "validation",
+    "char": "月",
+    "thin": [
+      1.2,
+      1.36
+    ],
+    "normal": [
+      0.96,
+      1.12
+    ],
+    "thin_file": "new_岁月神偷01_thin.wav",
+    "normal_file": "new_岁月神偷01_normal.wav",
+    "pitch_diff_cents": 45.2
+  },
+  {
+    "pair": "new_岁月神偷01",
+    "song": "岁月神偷",
+    "split": "validation",
+    "char": "是",
+    "thin": [
+      1.36,
+      1.76
+    ],
+    "normal": [
+      1.12,
+      1.44
+    ],
+    "thin_file": "new_岁月神偷01_thin.wav",
+    "normal_file": "new_岁月神偷01_normal.wav",
+    "pitch_diff_cents": 66.5
+  },
+  {
+    "pair": "new_岁月神偷01",
+    "song": "岁月神偷",
+    "split": "validation",
+    "char": "一",
+    "thin": [
+      1.76,
+      1.92
+    ],
+    "normal": [
+      1.44,
+      1.6
+    ],
+    "thin_file": "new_岁月神偷01_thin.wav",
+    "normal_file": "new_岁月神偷01_normal.wav",
+    "pitch_diff_cents": -47.6
+  },
+  {
+    "pair": "new_岁月神偷01",
+    "song": "岁月神偷",
+    "split": "validation",
+    "char": "场",
+    "thin": [
+      1.92,
+      2.24
+    ],
+    "normal": [
+      1.6,
+      1.92
+    ],
+    "thin_file": "new_岁月神偷01_thin.wav",
+    "normal_file": "new_岁月神偷01_normal.wav",
+    "pitch_diff_cents": 49.3
+  },
+  {
+    "pair": "new_岁月神偷01",
+    "song": "岁月神偷",
+    "split": "validation",
+    "char": "无",
+    "thin": [
+      2.8,
+      3.2
+    ],
+    "normal": [
+      2.56,
+      2.96
+    ],
+    "thin_file": "new_岁月神偷01_thin.wav",
+    "normal_file": "new_岁月神偷01_normal.wav",
+    "pitch_diff_cents": -44.0
+  },
+  {
+    "pair": "new_岁月神偷01",
+    "song": "岁月神偷",
+    "split": "validation",
+    "char": "悔",
+    "thin": [
+      3.2,
+      3.84
+    ],
+    "normal": [
+      2.96,
+      3.52
+    ],
+    "thin_file": "new_岁月神偷01_thin.wav",
+    "normal_file": "new_岁月神偷01_normal.wav",
+    "pitch_diff_cents": 25.5
+  },
+  {
+    "pair": "new_岁月神偷01",
+    "song": "岁月神偷",
+    "split": "validation",
+    "char": "的",
+    "thin": [
+      3.84,
+      4.08
+    ],
+    "normal": [
+      3.52,
+      3.76
+    ],
+    "thin_file": "new_岁月神偷01_thin.wav",
+    "normal_file": "new_岁月神偷01_normal.wav",
+    "pitch_diff_cents": 39.1
+  },
+  {
+    "pair": "new_岁月神偷01",
+    "song": "岁月神偷",
+    "split": "validation",
+    "char": "旅",
+    "thin": [
+      4.08,
+      4.56
+    ],
+    "normal": [
+      3.76,
+      4.32
+    ],
+    "thin_file": "new_岁月神偷01_thin.wav",
+    "normal_file": "new_岁月神偷01_normal.wav",
+    "pitch_diff_cents": 59.9
+  },
+  {
+    "pair": "new_岁月神偷01",
+    "song": "岁月神偷",
+    "split": "validation",
+    "char": "行",
+    "thin": [
+      4.56,
+      5.04
+    ],
+    "normal": [
+      4.32,
+      4.72
+    ],
+    "thin_file": "new_岁月神偷01_thin.wav",
+    "normal_file": "new_岁月神偷01_normal.wav",
+    "pitch_diff_cents": 20.3
+  },
+  {
+    "pair": "new_岁月神偷01",
+    "song": "岁月神偷",
+    "split": "validation",
+    "char": "好",
+    "thin": [
+      5.28,
+      5.6
+    ],
+    "normal": [
+      4.96,
+      5.2
+    ],
+    "thin_file": "new_岁月神偷01_thin.wav",
+    "normal_file": "new_岁月神偷01_normal.wav",
+    "pitch_diff_cents": -117.7
+  },
+  {
+    "pair": "new_岁月神偷01",
+    "song": "岁月神偷",
+    "split": "validation",
+    "char": "坏",
+    "thin": [
+      5.84,
+      6.16
+    ],
+    "normal": [
+      5.44,
+      5.76
+    ],
+    "thin_file": "new_岁月神偷01_thin.wav",
+    "normal_file": "new_岁月神偷01_normal.wav",
+    "pitch_diff_cents": 3.5
+  },
+  {
+    "pair": "new_岁月神偷01",
+    "song": "岁月神偷",
+    "split": "validation",
+    "char": "的",
+    "thin": [
+      6.16,
+      6.64
+    ],
+    "normal": [
+      5.76,
+      6.32
+    ],
+    "thin_file": "new_岁月神偷01_thin.wav",
+    "normal_file": "new_岁月神偷01_normal.wav",
+    "pitch_diff_cents": -34.5
+  },
+  {
+    "pair": "new_岁月神偷01",
+    "song": "岁月神偷",
+    "split": "validation",
+    "char": "风",
+    "thin": [
+      7.52,
+      8.32
+    ],
+    "normal": [
+      7.12,
+      7.84
+    ],
+    "thin_file": "new_岁月神偷01_thin.wav",
+    "normal_file": "new_岁月神偷01_normal.wav",
+    "pitch_diff_cents": -74.6
+  }
+]

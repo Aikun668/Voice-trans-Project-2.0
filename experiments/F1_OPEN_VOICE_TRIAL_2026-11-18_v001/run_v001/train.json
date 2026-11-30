@@ -1,0 +1,1674 @@
+[
+  {
+    "pair": "new_因为刚好遇见你01",
+    "song": "因为刚好遇见你",
+    "split": "train",
+    "char": "笑",
+    "thin": [
+      4.72,
+      5.12
+    ],
+    "normal": [
+      4.72,
+      5.2
+    ],
+    "thin_file": "new_因为刚好遇见你01_thin.wav",
+    "normal_file": "new_因为刚好遇见你01_normal.wav",
+    "pitch_diff_cents": 96.9,
+    "review": "抽样未点名",
+    "review_id": "08"
+  },
+  {
+    "pair": "new_因为刚好遇见你01",
+    "song": "因为刚好遇见你",
+    "split": "train",
+    "char": "还",
+    "thin": [
+      11.28,
+      12.08
+    ],
+    "normal": [
+      11.28,
+      12.16
+    ],
+    "thin_file": "new_因为刚好遇见你01_thin.wav",
+    "normal_file": "new_因为刚好遇见你01_normal.wav",
+    "pitch_diff_cents": 50.3,
+    "review": "未抽听",
+    "review_id": null
+  },
+  {
+    "pair": "new_因为刚好遇见你02",
+    "song": "因为刚好遇见你",
+    "split": "train",
+    "char": "着",
+    "thin": [
+      1.92,
+      2.8
+    ],
+    "normal": [
+      1.92,
+      2.72
+    ],
+    "thin_file": "new_因为刚好遇见你02_thin.wav",
+    "normal_file": "new_因为刚好遇见你02_normal.wav",
+    "pitch_diff_cents": 96.4,
+    "review": "未抽听",
+    "review_id": null
+  },
+  {
+    "pair": "new_因为刚好遇见你02",
+    "song": "因为刚好遇见你",
+    "split": "train",
+    "char": "时",
+    "thin": [
+      3.92,
+      4.4
+    ],
+    "normal": [
+      3.84,
+      4.24
+    ],
+    "thin_file": "new_因为刚好遇见你02_thin.wav",
+    "normal_file": "new_因为刚好遇见你02_normal.wav",
+    "pitch_diff_cents": 78.0,
+    "review": "未抽听",
+    "review_id": null
+  },
+  {
+    "pair": "new_因为刚好遇见你02",
+    "song": "因为刚好遇见你",
+    "split": "train",
+    "char": "间",
+    "thin": [
+      4.4,
+      5.04
+    ],
+    "normal": [
+      4.24,
+      4.88
+    ],
+    "thin_file": "new_因为刚好遇见你02_thin.wav",
+    "normal_file": "new_因为刚好遇见你02_normal.wav",
+    "pitch_diff_cents": 85.3,
+    "review": "未抽听",
+    "review_id": null
+  },
+  {
+    "pair": "new_因为刚好遇见你02",
+    "song": "因为刚好遇见你",
+    "split": "train",
+    "char": "歌",
+    "thin": [
+      5.28,
+      6.24
+    ],
+    "normal": [
+      5.04,
+      6.08
+    ],
+    "thin_file": "new_因为刚好遇见你02_thin.wav",
+    "normal_file": "new_因为刚好遇见你02_normal.wav",
+    "pitch_diff_cents": 97.8,
+    "review": "未抽听",
+    "review_id": null
+  },
+  {
+    "pair": "new_因为刚好遇见你02",
+    "song": "因为刚好遇见你",
+    "split": "train",
+    "char": "懂",
+    "thin": [
+      7.68,
+      8.08
+    ],
+    "normal": [
+      7.6,
+      8.0
+    ],
+    "thin_file": "new_因为刚好遇见你02_thin.wav",
+    "normal_file": "new_因为刚好遇见你02_normal.wav",
+    "pitch_diff_cents": 94.6,
+    "review": "未抽听",
+    "review_id": null
+  },
+  {
+    "pair": "new_因为刚好遇见你02",
+    "song": "因为刚好遇见你",
+    "split": "train",
+    "char": "得",
+    "thin": [
+      8.08,
+      8.48
+    ],
+    "normal": [
+      8.0,
+      8.4
+    ],
+    "thin_file": "new_因为刚好遇见你02_thin.wav",
+    "normal_file": "new_因为刚好遇见你02_normal.wav",
+    "pitch_diff_cents": 69.0,
+    "review": "未抽听",
+    "review_id": null
+  },
+  {
+    "pair": "new_因为刚好遇见你02",
+    "song": "因为刚好遇见你",
+    "split": "train",
+    "char": "互",
+    "thin": [
+      8.88,
+      9.28
+    ],
+    "normal": [
+      8.8,
+      9.2
+    ],
+    "thin_file": "new_因为刚好遇见你02_thin.wav",
+    "normal_file": "new_因为刚好遇见你02_normal.wav",
+    "pitch_diff_cents": 63.6,
+    "review": "未抽听",
+    "review_id": null
+  },
+  {
+    "pair": "new_因为刚好遇见你02",
+    "song": "因为刚好遇见你",
+    "split": "train",
+    "char": "拥",
+    "thin": [
+      9.28,
+      9.68
+    ],
+    "normal": [
+      9.2,
+      9.6
+    ],
+    "thin_file": "new_因为刚好遇见你02_thin.wav",
+    "normal_file": "new_因为刚好遇见你02_normal.wav",
+    "pitch_diff_cents": 81.3,
+    "review": "未抽听",
+    "review_id": null
+  },
+  {
+    "pair": "new_因为刚好遇见你02",
+    "song": "因为刚好遇见你",
+    "split": "train",
+    "char": "抱",
+    "thin": [
+      9.68,
+      10.16
+    ],
+    "normal": [
+      9.6,
+      10.0
+    ],
+    "thin_file": "new_因为刚好遇见你02_thin.wav",
+    "normal_file": "new_因为刚好遇见你02_normal.wav",
+    "pitch_diff_cents": 21.3,
+    "review": "抽样未点名",
+    "review_id": "09"
+  },
+  {
+    "pair": "new_因为刚好遇见你02",
+    "song": "因为刚好遇见你",
+    "split": "train",
+    "char": "底",
+    "thin": [
+      10.88,
+      11.2
+    ],
+    "normal": [
+      10.8,
+      11.12
+    ],
+    "thin_file": "new_因为刚好遇见你02_thin.wav",
+    "normal_file": "new_因为刚好遇见你02_normal.wav",
+    "pitch_diff_cents": 51.7,
+    "review": "未抽听",
+    "review_id": null
+  },
+  {
+    "pair": "new_因为刚好遇见你02",
+    "song": "因为刚好遇见你",
+    "split": "train",
+    "char": "是",
+    "thin": [
+      11.2,
+      11.68
+    ],
+    "normal": [
+      11.12,
+      11.6
+    ],
+    "thin_file": "new_因为刚好遇见你02_thin.wav",
+    "normal_file": "new_因为刚好遇见你02_normal.wav",
+    "pitch_diff_cents": 77.4,
+    "review": "未抽听",
+    "review_id": null
+  },
+  {
+    "pair": "new_因为刚好遇见你02",
+    "song": "因为刚好遇见你",
+    "split": "train",
+    "char": "为",
+    "thin": [
+      11.76,
+      12.08
+    ],
+    "normal": [
+      11.6,
+      12.0
+    ],
+    "thin_file": "new_因为刚好遇见你02_thin.wav",
+    "normal_file": "new_因为刚好遇见你02_normal.wav",
+    "pitch_diff_cents": 57.5,
+    "review": "未抽听",
+    "review_id": null
+  },
+  {
+    "pair": "new_因为刚好遇见你02",
+    "song": "因为刚好遇见你",
+    "split": "train",
+    "char": "了",
+    "thin": [
+      12.08,
+      12.4
+    ],
+    "normal": [
+      12.0,
+      12.32
+    ],
+    "thin_file": "new_因为刚好遇见你02_thin.wav",
+    "normal_file": "new_因为刚好遇见你02_normal.wav",
+    "pitch_diff_cents": 60.2,
+    "review": "未抽听",
+    "review_id": null
+  },
+  {
+    "pair": "new_因为刚好遇见你02",
+    "song": "因为刚好遇见你",
+    "split": "train",
+    "char": "么",
+    "thin": [
+      12.64,
+      13.36
+    ],
+    "normal": [
+      12.64,
+      13.36
+    ],
+    "thin_file": "new_因为刚好遇见你02_thin.wav",
+    "normal_file": "new_因为刚好遇见你02_normal.wav",
+    "pitch_diff_cents": -59.8,
+    "review": "未抽听",
+    "review_id": null
+  },
+  {
+    "pair": "new_因为刚好遇见你05",
+    "song": "因为刚好遇见你",
+    "split": "train",
+    "char": "因",
+    "thin": [
+      0.56,
+      0.96
+    ],
+    "normal": [
+      0.56,
+      0.96
+    ],
+    "thin_file": "new_因为刚好遇见你05_thin.wav",
+    "normal_file": "new_因为刚好遇见你05_normal.wav",
+    "pitch_diff_cents": -17.9,
+    "review": "未抽听",
+    "review_id": null
+  },
+  {
+    "pair": "new_因为刚好遇见你05",
+    "song": "因为刚好遇见你",
+    "split": "train",
+    "char": "为",
+    "thin": [
+      0.96,
+      1.28
+    ],
+    "normal": [
+      0.96,
+      1.28
+    ],
+    "thin_file": "new_因为刚好遇见你05_thin.wav",
+    "normal_file": "new_因为刚好遇见你05_normal.wav",
+    "pitch_diff_cents": -59.5,
+    "review": "未抽听",
+    "review_id": null
+  },
+  {
+    "pair": "new_因为刚好遇见你05",
+    "song": "因为刚好遇见你",
+    "split": "train",
+    "char": "刚",
+    "thin": [
+      1.28,
+      1.68
+    ],
+    "normal": [
+      1.28,
+      1.68
+    ],
+    "thin_file": "new_因为刚好遇见你05_thin.wav",
+    "normal_file": "new_因为刚好遇见你05_normal.wav",
+    "pitch_diff_cents": -54.2,
+    "review": "Jade 确认明显",
+    "review_id": null
+  },
+  {
+    "pair": "new_因为刚好遇见你05",
+    "song": "因为刚好遇见你",
+    "split": "train",
+    "char": "好",
+    "thin": [
+      1.68,
+      2.16
+    ],
+    "normal": [
+      1.68,
+      2.16
+    ],
+    "thin_file": "new_因为刚好遇见你05_thin.wav",
+    "normal_file": "new_因为刚好遇见你05_normal.wav",
+    "pitch_diff_cents": -31.4,
+    "review": "未抽听",
+    "review_id": null
+  },
+  {
+    "pair": "new_因为刚好遇见你05",
+    "song": "因为刚好遇见你",
+    "split": "train",
+    "char": "留",
+    "thin": [
+      3.92,
+      4.24
+    ],
+    "normal": [
+      3.76,
+      4.08
+    ],
+    "thin_file": "new_因为刚好遇见你05_thin.wav",
+    "normal_file": "new_因为刚好遇见你05_normal.wav",
+    "pitch_diff_cents": 47.3,
+    "review": "未抽听",
+    "review_id": null
+  },
+  {
+    "pair": "new_因为刚好遇见你05",
+    "song": "因为刚好遇见你",
+    "split": "train",
+    "char": "下",
+    "thin": [
+      4.24,
+      4.72
+    ],
+    "normal": [
+      4.08,
+      4.56
+    ],
+    "thin_file": "new_因为刚好遇见你05_thin.wav",
+    "normal_file": "new_因为刚好遇见你05_normal.wav",
+    "pitch_diff_cents": 17.3,
+    "review": "未抽听",
+    "review_id": null
+  },
+  {
+    "pair": "new_因为刚好遇见你05",
+    "song": "因为刚好遇见你",
+    "split": "train",
+    "char": "年",
+    "thin": [
+      5.2,
+      5.68
+    ],
+    "normal": [
+      5.04,
+      5.44
+    ],
+    "thin_file": "new_因为刚好遇见你05_thin.wav",
+    "normal_file": "new_因为刚好遇见你05_normal.wav",
+    "pitch_diff_cents": 13.6,
+    "review": "未抽听",
+    "review_id": null
+  },
+  {
+    "pair": "new_因为刚好遇见你05",
+    "song": "因为刚好遇见你",
+    "split": "train",
+    "char": "的",
+    "thin": [
+      5.68,
+      5.92
+    ],
+    "normal": [
+      5.44,
+      5.76
+    ],
+    "thin_file": "new_因为刚好遇见你05_thin.wav",
+    "normal_file": "new_因为刚好遇见你05_normal.wav",
+    "pitch_diff_cents": 31.5,
+    "review": "未抽听",
+    "review_id": null
+  },
+  {
+    "pair": "new_因为刚好遇见你05",
+    "song": "因为刚好遇见你",
+    "split": "train",
+    "char": "许",
+    "thin": [
+      6.4,
+      7.04
+    ],
+    "normal": [
+      6.16,
+      6.8
+    ],
+    "thin_file": "new_因为刚好遇见你05_thin.wav",
+    "normal_file": "new_因为刚好遇见你05_normal.wav",
+    "pitch_diff_cents": 27.8,
+    "review": "抽样未点名",
+    "review_id": "10"
+  },
+  {
+    "pair": "new_因为刚好遇见你06",
+    "song": "因为刚好遇见你",
+    "split": "train",
+    "char": "如",
+    "thin": [
+      0.88,
+      1.28
+    ],
+    "normal": [
+      0.56,
+      0.96
+    ],
+    "thin_file": "new_因为刚好遇见你06_thin.wav",
+    "normal_file": "new_因为刚好遇见你06_normal.wav",
+    "pitch_diff_cents": -2.6,
+    "review": "未抽听",
+    "review_id": null
+  },
+  {
+    "pair": "new_因为刚好遇见你06",
+    "song": "因为刚好遇见你",
+    "split": "train",
+    "char": "果",
+    "thin": [
+      1.28,
+      1.6
+    ],
+    "normal": [
+      0.96,
+      1.36
+    ],
+    "thin_file": "new_因为刚好遇见你06_thin.wav",
+    "normal_file": "new_因为刚好遇见你06_normal.wav",
+    "pitch_diff_cents": 51.2,
+    "review": "未抽听",
+    "review_id": null
+  },
+  {
+    "pair": "new_因为刚好遇见你06",
+    "song": "因为刚好遇见你",
+    "split": "train",
+    "char": "再",
+    "thin": [
+      1.6,
+      2.0
+    ],
+    "normal": [
+      1.36,
+      1.76
+    ],
+    "thin_file": "new_因为刚好遇见你06_thin.wav",
+    "normal_file": "new_因为刚好遇见你06_normal.wav",
+    "pitch_diff_cents": 32.5,
+    "review": "未抽听",
+    "review_id": null
+  },
+  {
+    "pair": "new_因为刚好遇见你06",
+    "song": "因为刚好遇见你",
+    "split": "train",
+    "char": "相",
+    "thin": [
+      2.0,
+      2.32
+    ],
+    "normal": [
+      1.76,
+      2.08
+    ],
+    "thin_file": "new_因为刚好遇见你06_thin.wav",
+    "normal_file": "new_因为刚好遇见你06_normal.wav",
+    "pitch_diff_cents": -61.4,
+    "review": "未抽听",
+    "review_id": null
+  },
+  {
+    "pair": "new_因为刚好遇见你06",
+    "song": "因为刚好遇见你",
+    "split": "train",
+    "char": "遇",
+    "thin": [
+      2.32,
+      3.04
+    ],
+    "normal": [
+      2.08,
+      2.88
+    ],
+    "thin_file": "new_因为刚好遇见你06_thin.wav",
+    "normal_file": "new_因为刚好遇见你06_normal.wav",
+    "pitch_diff_cents": 19.1,
+    "review": "抽样未点名",
+    "review_id": "11"
+  },
+  {
+    "pair": "new_因为刚好遇见你06",
+    "song": "因为刚好遇见你",
+    "split": "train",
+    "char": "记",
+    "thin": [
+      5.44,
+      6.0
+    ],
+    "normal": [
+      5.12,
+      5.68
+    ],
+    "thin_file": "new_因为刚好遇见你06_thin.wav",
+    "normal_file": "new_因为刚好遇见你06_normal.wav",
+    "pitch_diff_cents": -19.9,
+    "review": "未抽听",
+    "review_id": null
+  },
+  {
+    "pair": "new_因为刚好遇见你06",
+    "song": "因为刚好遇见你",
+    "split": "train",
+    "char": "得",
+    "thin": [
+      6.08,
+      6.24
+    ],
+    "normal": [
+      5.68,
+      5.92
+    ],
+    "thin_file": "new_因为刚好遇见你06_thin.wav",
+    "normal_file": "new_因为刚好遇见你06_normal.wav",
+    "pitch_diff_cents": 38.1,
+    "review": "未抽听",
+    "review_id": null
+  },
+  {
+    "pair": "new_因为刚好遇见你06",
+    "song": "因为刚好遇见你",
+    "split": "train",
+    "char": "你",
+    "thin": [
+      6.24,
+      7.2
+    ],
+    "normal": [
+      5.92,
+      6.72
+    ],
+    "thin_file": "new_因为刚好遇见你06_thin.wav",
+    "normal_file": "new_因为刚好遇见你06_normal.wav",
+    "pitch_diff_cents": 28.3,
+    "review": "未抽听",
+    "review_id": null
+  },
+  {
+    "pair": "new_若把你01",
+    "song": "若把你",
+    "split": "train",
+    "char": "你",
+    "thin": [
+      0.72,
+      0.96
+    ],
+    "normal": [
+      0.64,
+      0.8
+    ],
+    "thin_file": "new_若把你01_thin.wav",
+    "normal_file": "new_若把你01_normal.wav",
+    "pitch_diff_cents": 3.1,
+    "review": "未抽听",
+    "review_id": null
+  },
+  {
+    "pair": "new_若把你01",
+    "song": "若把你",
+    "split": "train",
+    "char": "把",
+    "thin": [
+      0.96,
+      1.2
+    ],
+    "normal": [
+      0.8,
+      1.12
+    ],
+    "thin_file": "new_若把你01_thin.wav",
+    "normal_file": "new_若把你01_normal.wav",
+    "pitch_diff_cents": 73.7,
+    "review": "未抽听",
+    "review_id": null
+  },
+  {
+    "pair": "new_若把你01",
+    "song": "若把你",
+    "split": "train",
+    "char": "红",
+    "thin": [
+      1.2,
+      1.84
+    ],
+    "normal": [
+      1.12,
+      1.76
+    ],
+    "thin_file": "new_若把你01_thin.wav",
+    "normal_file": "new_若把你01_normal.wav",
+    "pitch_diff_cents": 59.2,
+    "review": "未抽听",
+    "review_id": null
+  },
+  {
+    "pair": "new_若把你01",
+    "song": "若把你",
+    "split": "train",
+    "char": "不",
+    "thin": [
+      3.6,
+      4.0
+    ],
+    "normal": [
+      3.44,
+      4.0
+    ],
+    "thin_file": "new_若把你01_thin.wav",
+    "normal_file": "new_若把你01_normal.wav",
+    "pitch_diff_cents": 65.5,
+    "review": "未抽听",
+    "review_id": null
+  },
+  {
+    "pair": "new_若把你01",
+    "song": "若把你",
+    "split": "train",
+    "char": "如",
+    "thin": [
+      4.0,
+      4.48
+    ],
+    "normal": [
+      4.0,
+      4.4
+    ],
+    "thin_file": "new_若把你01_thin.wav",
+    "normal_file": "new_若把你01_normal.wav",
+    "pitch_diff_cents": 78.2,
+    "review": "未抽听",
+    "review_id": null
+  },
+  {
+    "pair": "new_若把你01",
+    "song": "若把你",
+    "split": "train",
+    "char": "写",
+    "thin": [
+      4.48,
+      5.04
+    ],
+    "normal": [
+      4.4,
+      5.04
+    ],
+    "thin_file": "new_若把你01_thin.wav",
+    "normal_file": "new_若把你01_normal.wav",
+    "pitch_diff_cents": 75.5,
+    "review": "未抽听",
+    "review_id": null
+  },
+  {
+    "pair": "new_若把你01",
+    "song": "若把你",
+    "split": "train",
+    "char": "歌",
+    "thin": [
+      6.48,
+      7.12
+    ],
+    "normal": [
+      6.48,
+      7.04
+    ],
+    "thin_file": "new_若把你01_thin.wav",
+    "normal_file": "new_若把你01_normal.wav",
+    "pitch_diff_cents": 84.3,
+    "review": "未抽听",
+    "review_id": null
+  },
+  {
+    "pair": "new_若把你02",
+    "song": "若把你",
+    "split": "train",
+    "char": "若",
+    "thin": [
+      0.64,
+      0.8
+    ],
+    "normal": [
+      0.56,
+      0.8
+    ],
+    "thin_file": "new_若把你02_thin.wav",
+    "normal_file": "new_若把你02_normal.wav",
+    "pitch_diff_cents": -12.3,
+    "review": "未抽听",
+    "review_id": null
+  },
+  {
+    "pair": "new_若把你02",
+    "song": "若把你",
+    "split": "train",
+    "char": "把",
+    "thin": [
+      0.8,
+      1.36
+    ],
+    "normal": [
+      0.8,
+      1.36
+    ],
+    "thin_file": "new_若把你02_thin.wav",
+    "normal_file": "new_若把你02_normal.wav",
+    "pitch_diff_cents": 42.1,
+    "review": "未抽听",
+    "review_id": null
+  },
+  {
+    "pair": "new_若把你02",
+    "song": "若把你",
+    "split": "train",
+    "char": "你",
+    "thin": [
+      1.36,
+      1.92
+    ],
+    "normal": [
+      1.36,
+      1.92
+    ],
+    "thin_file": "new_若把你02_thin.wav",
+    "normal_file": "new_若把你02_normal.wav",
+    "pitch_diff_cents": 48.5,
+    "review": "未抽听",
+    "review_id": null
+  },
+  {
+    "pair": "new_若把你02",
+    "song": "若把你",
+    "split": "train",
+    "char": "歌",
+    "thin": [
+      3.76,
+      4.88
+    ],
+    "normal": [
+      3.6,
+      4.8
+    ],
+    "thin_file": "new_若把你02_thin.wav",
+    "normal_file": "new_若把你02_normal.wav",
+    "pitch_diff_cents": 66.0,
+    "review": "未抽听",
+    "review_id": null
+  },
+  {
+    "pair": "new_若把你02",
+    "song": "若把你",
+    "split": "train",
+    "char": "便",
+    "thin": [
+      5.52,
+      5.84
+    ],
+    "normal": [
+      5.36,
+      5.68
+    ],
+    "thin_file": "new_若把你02_thin.wav",
+    "normal_file": "new_若把你02_normal.wav",
+    "pitch_diff_cents": 69.6,
+    "review": "未抽听",
+    "review_id": null
+  },
+  {
+    "pair": "new_若把你02",
+    "song": "若把你",
+    "split": "train",
+    "char": "是",
+    "thin": [
+      5.84,
+      6.16
+    ],
+    "normal": [
+      5.68,
+      6.08
+    ],
+    "thin_file": "new_若把你02_thin.wav",
+    "normal_file": "new_若把你02_normal.wav",
+    "pitch_diff_cents": 41.4,
+    "review": "未抽听",
+    "review_id": null
+  },
+  {
+    "pair": "new_若把你02",
+    "song": "若把你",
+    "split": "train",
+    "char": "那",
+    "thin": [
+      6.16,
+      6.72
+    ],
+    "normal": [
+      6.08,
+      6.56
+    ],
+    "thin_file": "new_若把你02_thin.wav",
+    "normal_file": "new_若把你02_normal.wav",
+    "pitch_diff_cents": 55.7,
+    "review": "未抽听",
+    "review_id": null
+  },
+  {
+    "pair": "new_若把你02",
+    "song": "若把你",
+    "split": "train",
+    "char": "高",
+    "thin": [
+      6.72,
+      7.2
+    ],
+    "normal": [
+      6.56,
+      7.04
+    ],
+    "thin_file": "new_若把你02_thin.wav",
+    "normal_file": "new_若把你02_normal.wav",
+    "pitch_diff_cents": 53.4,
+    "review": "未抽听",
+    "review_id": null
+  },
+  {
+    "pair": "new_若把你02",
+    "song": "若把你",
+    "split": "train",
+    "char": "山",
+    "thin": [
+      7.2,
+      7.6
+    ],
+    "normal": [
+      7.04,
+      7.44
+    ],
+    "thin_file": "new_若把你02_thin.wav",
+    "normal_file": "new_若把你02_normal.wav",
+    "pitch_diff_cents": 54.9,
+    "review": "未抽听",
+    "review_id": null
+  },
+  {
+    "pair": "new_若把你03",
+    "song": "若把你",
+    "split": "train",
+    "char": "歌",
+    "thin": [
+      3.76,
+      4.8
+    ],
+    "normal": [
+      3.6,
+      4.8
+    ],
+    "thin_file": "new_若把你03_thin.wav",
+    "normal_file": "new_若把你03_normal.wav",
+    "pitch_diff_cents": -36.1,
+    "review": "未抽听",
+    "review_id": null
+  },
+  {
+    "pair": "new_若把你03",
+    "song": "若把你",
+    "split": "train",
+    "char": "写",
+    "thin": [
+      5.44,
+      5.76
+    ],
+    "normal": [
+      5.44,
+      5.76
+    ],
+    "thin_file": "new_若把你03_thin.wav",
+    "normal_file": "new_若把你03_normal.wav",
+    "pitch_diff_cents": -16.7,
+    "review": "未抽听",
+    "review_id": null
+  },
+  {
+    "pair": "new_若把你03",
+    "song": "若把你",
+    "split": "train",
+    "char": "面",
+    "thin": [
+      6.96,
+      7.44
+    ],
+    "normal": [
+      6.96,
+      7.52
+    ],
+    "thin_file": "new_若把你03_thin.wav",
+    "normal_file": "new_若把你03_normal.wav",
+    "pitch_diff_cents": -18.1,
+    "review": "未抽听",
+    "review_id": null
+  },
+  {
+    "pair": "new_若把你04",
+    "song": "若把你",
+    "split": "train",
+    "char": "若",
+    "thin": [
+      0.64,
+      0.96
+    ],
+    "normal": [
+      0.64,
+      0.8
+    ],
+    "thin_file": "new_若把你04_thin.wav",
+    "normal_file": "new_若把你04_normal.wav",
+    "pitch_diff_cents": -16.2,
+    "review": "未抽听",
+    "review_id": null
+  },
+  {
+    "pair": "new_若把你04",
+    "song": "若把你",
+    "split": "train",
+    "char": "把",
+    "thin": [
+      0.96,
+      1.52
+    ],
+    "normal": [
+      0.8,
+      1.28
+    ],
+    "thin_file": "new_若把你04_thin.wav",
+    "normal_file": "new_若把你04_normal.wav",
+    "pitch_diff_cents": 44.0,
+    "review": "未抽听",
+    "review_id": null
+  },
+  {
+    "pair": "new_若把你04",
+    "song": "若把你",
+    "split": "train",
+    "char": "你",
+    "thin": [
+      5.44,
+      5.6
+    ],
+    "normal": [
+      5.12,
+      5.28
+    ],
+    "thin_file": "new_若把你04_thin.wav",
+    "normal_file": "new_若把你04_normal.wav",
+    "pitch_diff_cents": 0.8,
+    "review": "未抽听",
+    "review_id": null
+  },
+  {
+    "pair": "new_若把你04",
+    "song": "若把你",
+    "split": "train",
+    "char": "便",
+    "thin": [
+      5.6,
+      5.92
+    ],
+    "normal": [
+      5.28,
+      5.6
+    ],
+    "thin_file": "new_若把你04_thin.wav",
+    "normal_file": "new_若把你04_normal.wav",
+    "pitch_diff_cents": 7.0,
+    "review": "未抽听",
+    "review_id": null
+  },
+  {
+    "pair": "new_若把你04",
+    "song": "若把你",
+    "split": "train",
+    "char": "是",
+    "thin": [
+      5.92,
+      6.24
+    ],
+    "normal": [
+      5.6,
+      6.0
+    ],
+    "thin_file": "new_若把你04_thin.wav",
+    "normal_file": "new_若把你04_normal.wav",
+    "pitch_diff_cents": -2.0,
+    "review": "未抽听",
+    "review_id": null
+  },
+  {
+    "pair": "old01",
+    "song": "平凡之路",
+    "split": "train",
+    "char": "经",
+    "thin": [
+      1.44,
+      1.76
+    ],
+    "normal": [
+      1.52,
+      1.84
+    ],
+    "thin_file": "old01_thin.wav",
+    "normal_file": "old01_normal.wav",
+    "pitch_diff_cents": -38.9,
+    "review": "未抽听",
+    "review_id": null
+  },
+  {
+    "pair": "old01",
+    "song": "平凡之路",
+    "split": "train",
+    "char": "跨",
+    "thin": [
+      1.76,
+      2.08
+    ],
+    "normal": [
+      1.84,
+      2.24
+    ],
+    "thin_file": "old01_thin.wav",
+    "normal_file": "old01_normal.wav",
+    "pitch_diff_cents": -85.8,
+    "review": "抽样未点名",
+    "review_id": "02"
+  },
+  {
+    "pair": "old01",
+    "song": "平凡之路",
+    "split": "train",
+    "char": "大",
+    "thin": [
+      2.88,
+      3.2
+    ],
+    "normal": [
+      2.88,
+      3.28
+    ],
+    "thin_file": "old01_thin.wav",
+    "normal_file": "old01_normal.wav",
+    "pitch_diff_cents": -66.1,
+    "review": "未抽听",
+    "review_id": null
+  },
+  {
+    "pair": "old01",
+    "song": "平凡之路",
+    "split": "train",
+    "char": "海",
+    "thin": [
+      3.2,
+      3.84
+    ],
+    "normal": [
+      3.28,
+      3.92
+    ],
+    "thin_file": "old01_thin.wav",
+    "normal_file": "old01_normal.wav",
+    "pitch_diff_cents": -17.0,
+    "review": "抽样未点名",
+    "review_id": "01"
+  },
+  {
+    "pair": "old01",
+    "song": "平凡之路",
+    "split": "train",
+    "char": "穿",
+    "thin": [
+      4.32,
+      4.64
+    ],
+    "normal": [
+      4.32,
+      4.72
+    ],
+    "thin_file": "old01_thin.wav",
+    "normal_file": "old01_normal.wav",
+    "pitch_diff_cents": -3.5,
+    "review": "未抽听",
+    "review_id": null
+  },
+  {
+    "pair": "old01",
+    "song": "平凡之路",
+    "split": "train",
+    "char": "人",
+    "thin": [
+      4.96,
+      5.36
+    ],
+    "normal": [
+      5.04,
+      5.44
+    ],
+    "thin_file": "old01_thin.wav",
+    "normal_file": "old01_normal.wav",
+    "pitch_diff_cents": -23.2,
+    "review": "未抽听",
+    "review_id": null
+  },
+  {
+    "pair": "old01",
+    "song": "平凡之路",
+    "split": "train",
+    "char": "山",
+    "thin": [
+      5.36,
+      5.76
+    ],
+    "normal": [
+      5.44,
+      6.0
+    ],
+    "thin_file": "old01_thin.wav",
+    "normal_file": "old01_normal.wav",
+    "pitch_diff_cents": -32.4,
+    "review": "未抽听",
+    "review_id": null
+  },
+  {
+    "pair": "old01",
+    "song": "平凡之路",
+    "split": "train",
+    "char": "曾",
+    "thin": [
+      6.96,
+      7.36
+    ],
+    "normal": [
+      6.96,
+      7.36
+    ],
+    "thin_file": "old01_thin.wav",
+    "normal_file": "old01_normal.wav",
+    "pitch_diff_cents": -26.7,
+    "review": "未抽听",
+    "review_id": null
+  },
+  {
+    "pair": "old01",
+    "song": "平凡之路",
+    "split": "train",
+    "char": "经",
+    "thin": [
+      7.36,
+      7.76
+    ],
+    "normal": [
+      7.36,
+      7.76
+    ],
+    "thin_file": "old01_thin.wav",
+    "normal_file": "old01_normal.wav",
+    "pitch_diff_cents": -17.5,
+    "review": "未抽听",
+    "review_id": null
+  },
+  {
+    "pair": "old01",
+    "song": "平凡之路",
+    "split": "train",
+    "char": "拥",
+    "thin": [
+      7.76,
+      8.08
+    ],
+    "normal": [
+      7.76,
+      8.08
+    ],
+    "thin_file": "old01_thin.wav",
+    "normal_file": "old01_normal.wav",
+    "pitch_diff_cents": -17.9,
+    "review": "未抽听",
+    "review_id": null
+  },
+  {
+    "pair": "old01",
+    "song": "平凡之路",
+    "split": "train",
+    "char": "有",
+    "thin": [
+      8.08,
+      8.32
+    ],
+    "normal": [
+      8.08,
+      8.32
+    ],
+    "thin_file": "old01_thin.wav",
+    "normal_file": "old01_normal.wav",
+    "pitch_diff_cents": -24.8,
+    "review": "未抽听",
+    "review_id": null
+  },
+  {
+    "pair": "old01",
+    "song": "平凡之路",
+    "split": "train",
+    "char": "的",
+    "thin": [
+      8.64,
+      8.88
+    ],
+    "normal": [
+      8.64,
+      8.8
+    ],
+    "thin_file": "old01_thin.wav",
+    "normal_file": "old01_normal.wav",
+    "pitch_diff_cents": 17.8,
+    "review": "未抽听",
+    "review_id": null
+  },
+  {
+    "pair": "old01",
+    "song": "平凡之路",
+    "split": "train",
+    "char": "一",
+    "thin": [
+      8.88,
+      9.2
+    ],
+    "normal": [
+      8.8,
+      9.2
+    ],
+    "thin_file": "old01_thin.wav",
+    "normal_file": "old01_normal.wav",
+    "pitch_diff_cents": 18.4,
+    "review": "未抽听",
+    "review_id": null
+  },
+  {
+    "pair": "old01",
+    "song": "平凡之路",
+    "split": "train",
+    "char": "切",
+    "thin": [
+      9.2,
+      9.68
+    ],
+    "normal": [
+      9.2,
+      9.68
+    ],
+    "thin_file": "old01_thin.wav",
+    "normal_file": "old01_normal.wav",
+    "pitch_diff_cents": -30.3,
+    "review": "抽样未点名",
+    "review_id": "03"
+  },
+  {
+    "pair": "old01",
+    "song": "平凡之路",
+    "split": "train",
+    "char": "都",
+    "thin": [
+      10.72,
+      11.04
+    ],
+    "normal": [
+      10.56,
+      10.88
+    ],
+    "thin_file": "old01_thin.wav",
+    "normal_file": "old01_normal.wav",
+    "pitch_diff_cents": 22.9,
+    "review": "未抽听",
+    "review_id": null
+  },
+  {
+    "pair": "old01",
+    "song": "平凡之路",
+    "split": "train",
+    "char": "飘",
+    "thin": [
+      11.04,
+      11.52
+    ],
+    "normal": [
+      10.88,
+      11.28
+    ],
+    "thin_file": "old01_thin.wav",
+    "normal_file": "old01_normal.wav",
+    "pitch_diff_cents": -18.3,
+    "review": "未抽听",
+    "review_id": null
+  },
+  {
+    "pair": "old01",
+    "song": "平凡之路",
+    "split": "train",
+    "char": "散",
+    "thin": [
+      11.52,
+      11.92
+    ],
+    "normal": [
+      11.28,
+      11.68
+    ],
+    "thin_file": "old01_thin.wav",
+    "normal_file": "old01_normal.wav",
+    "pitch_diff_cents": -24.3,
+    "review": "未抽听",
+    "review_id": null
+  },
+  {
+    "pair": "old01",
+    "song": "平凡之路",
+    "split": "train",
+    "char": "烟",
+    "thin": [
+      12.16,
+      12.64
+    ],
+    "normal": [
+      11.92,
+      12.4
+    ],
+    "thin_file": "old01_thin.wav",
+    "normal_file": "old01_normal.wav",
+    "pitch_diff_cents": 18.3,
+    "review": "未抽听",
+    "review_id": null
+  },
+  {
+    "pair": "old03",
+    "song": "雅俗共赏",
+    "split": "train",
+    "char": "说",
+    "thin": [
+      0.8,
+      1.2
+    ],
+    "normal": [
+      1.28,
+      1.76
+    ],
+    "thin_file": "old03_thin.wav",
+    "normal_file": "old03_normal.wav",
+    "pitch_diff_cents": 5.0,
+    "review": "未抽听",
+    "review_id": null
+  },
+  {
+    "pair": "old03",
+    "song": "雅俗共赏",
+    "split": "train",
+    "char": "要",
+    "thin": [
+      6.4,
+      6.8
+    ],
+    "normal": [
+      6.4,
+      6.88
+    ],
+    "thin_file": "old03_thin.wav",
+    "normal_file": "old03_normal.wav",
+    "pitch_diff_cents": 31.0,
+    "review": "抽样未点名",
+    "review_id": "04"
+  },
+  {
+    "pair": "old03",
+    "song": "雅俗共赏",
+    "split": "train",
+    "char": "穿",
+    "thin": [
+      7.2,
+      7.68
+    ],
+    "normal": [
+      7.2,
+      7.68
+    ],
+    "thin_file": "old03_thin.wav",
+    "normal_file": "old03_normal.wav",
+    "pitch_diff_cents": -1.1,
+    "review": "未抽听",
+    "review_id": null
+  },
+  {
+    "pair": "old03",
+    "song": "雅俗共赏",
+    "split": "train",
+    "char": "长",
+    "thin": [
+      7.68,
+      8.24
+    ],
+    "normal": [
+      7.68,
+      8.24
+    ],
+    "thin_file": "old03_thin.wav",
+    "normal_file": "old03_normal.wav",
+    "pitch_diff_cents": 33.6,
+    "review": "未抽听",
+    "review_id": null
+  },
+  {
+    "pair": "old03",
+    "song": "雅俗共赏",
+    "split": "train",
+    "char": "上",
+    "thin": [
+      8.56,
+      8.96
+    ],
+    "normal": [
+      8.56,
+      8.88
+    ],
+    "thin_file": "old03_thin.wav",
+    "normal_file": "old03_normal.wav",
+    "pitch_diff_cents": 78.2,
+    "review": "未抽听",
+    "review_id": null
+  },
+  {
+    "pair": "old03",
+    "song": "雅俗共赏",
+    "split": "train",
+    "char": "下",
+    "thin": [
+      10.32,
+      10.72
+    ],
+    "normal": [
+      10.24,
+      10.56
+    ],
+    "thin_file": "old03_thin.wav",
+    "normal_file": "old03_normal.wav",
+    "pitch_diff_cents": -19.0,
+    "review": "未抽听",
+    "review_id": null
+  },
+  {
+    "pair": "old03",
+    "song": "雅俗共赏",
+    "split": "train",
+    "char": "房",
+    "thin": [
+      11.12,
+      11.52
+    ],
+    "normal": [
+      10.88,
+      11.36
+    ],
+    "thin_file": "old03_thin.wav",
+    "normal_file": "old03_normal.wav",
+    "pitch_diff_cents": 95.4,
+    "review": "抽样未点名",
+    "review_id": "05"
+  },
+  {
+    "pair": "old03",
+    "song": "雅俗共赏",
+    "split": "train",
+    "char": "像",
+    "thin": [
+      11.76,
+      12.08
+    ],
+    "normal": [
+      11.44,
+      11.84
+    ],
+    "thin_file": "old03_thin.wav",
+    "normal_file": "old03_normal.wav",
+    "pitch_diff_cents": -40.9,
+    "review": "未抽听",
+    "review_id": null
+  },
+  {
+    "pair": "old03",
+    "song": "雅俗共赏",
+    "split": "train",
+    "char": "一",
+    "thin": [
+      12.24,
+      12.48
+    ],
+    "normal": [
+      12.0,
+      12.24
+    ],
+    "thin_file": "old03_thin.wav",
+    "normal_file": "old03_normal.wav",
+    "pitch_diff_cents": -30.9,
+    "review": "未抽听",
+    "review_id": null
+  },
+  {
+    "pair": "old03",
+    "song": "雅俗共赏",
+    "split": "train",
+    "char": "在",
+    "thin": [
+      12.72,
+      13.12
+    ],
+    "normal": [
+      12.4,
+      12.8
+    ],
+    "thin_file": "old03_thin.wav",
+    "normal_file": "old03_normal.wav",
+    "pitch_diff_cents": -64.8,
+    "review": "未抽听",
+    "review_id": null
+  },
+  {
+    "pair": "old03",
+    "song": "雅俗共赏",
+    "split": "train",
+    "char": "找",
+    "thin": [
+      13.12,
+      13.44
+    ],
+    "normal": [
+      12.8,
+      13.12
+    ],
+    "thin_file": "old03_thin.wav",
+    "normal_file": "old03_normal.wav",
+    "pitch_diff_cents": -81.9,
+    "review": "未抽听",
+    "review_id": null
+  },
+  {
+    "pair": "old03",
+    "song": "雅俗共赏",
+    "split": "train",
+    "char": "姑",
+    "thin": [
+      13.52,
+      13.84
+    ],
+    "normal": [
+      13.2,
+      13.44
+    ],
+    "thin_file": "old03_thin.wav",
+    "normal_file": "old03_normal.wav",
+    "pitch_diff_cents": -68.1,
+    "review": "未抽听",
+    "review_id": null
+  },
+  {
+    "pair": "old04",
+    "song": "因为刚好遇见你",
+    "split": "train",
+    "char": "因",
+    "thin": [
+      10.16,
+      10.56
+    ],
+    "normal": [
+      10.64,
+      11.04
+    ],
+    "thin_file": "old04_thin.wav",
+    "normal_file": "old04_normal.wav",
+    "pitch_diff_cents": 95.9,
+    "review": "抽样未点名",
+    "review_id": "07"
+  }
+]

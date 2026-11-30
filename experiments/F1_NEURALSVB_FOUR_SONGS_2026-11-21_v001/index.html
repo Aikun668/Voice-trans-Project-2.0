@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NeuralSVB 四首对照</title>
+<style>
+  :root { color-scheme: light; }
+  body { max-width: 980px; margin: 36px auto; padding: 0 18px; background: #f7f7f2; color: #21302a; font: 16px/1.55 system-ui, sans-serif; }
+  h1 { margin: 0; font-size: clamp(26px, 5vw, 34px); }
+  h2 { margin: 0 0 12px; font-size: 21px; }
+  .intro { color: #42534b; margin: 8px 0 20px; }
+  #songs { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(330px, 100%), 1fr)); gap: 14px; }
+  article { border: 1px solid #cbd6cb; border-radius: 10px; background: #fff; padding: 16px; }
+  .tracks, .votes { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 6px; }
+  button, select, textarea { font: inherit; border: 1px solid #718577; border-radius: 6px; padding: 7px 10px; color: inherit; background: #fff; }
+  button { cursor: pointer; }
+  button[aria-pressed="true"], #copy { background: #245544; color: #fff; }
+  audio, textarea { width: 100%; box-sizing: border-box; }
+  audio { margin-top: 12px; }
+  .playing { margin: 4px 0 12px; color: #42534b; font-size: 14px; }
+  label { display: block; }
+  select { display: block; width: 100%; margin-top: 4px; }
+  #feedback { margin: 22px 0; }
+  #note, #result { display: block; margin: 5px 0 8px; }
+  #result[hidden] { display: none; }
+  #copy-status { display: inline-block; margin-left: 8px; }
+</style>
+<h1>NeuralSVB 四首对照</h1>
+<p class="intro">每首四条，统一响度。同一遍原音和 SVB 切换时接着播，切另一遍从头。SVB 沿用《传奇》那轮的处理，用于听鼻音。Agent 不能听音。</p>
+<main id="songs"></main>
+<section id="feedback" aria-label="试听反馈">
+  <label for="note">补充歌名、歌词或时间点</label>
+  <textarea id="note" rows="3"></textarea>
+  <button id="copy" type="button">复制反馈</button><span id="copy-status" role="status"></span>
+  <textarea id="result" hidden readonly aria-label="反馈文本"></textarea>
+</section>
+<script>
+const songs = [
+  ['ruobani', '若把你'],
+  ['ganghao', '因为刚好遇见你'],
+  ['pingfan', '平凡之路'],
+  ['yasu', '雅俗共赏']
+];
+const tracks = [
+  ['thin_original', 'thin', '薄音原音'], ['thin_svb', 'thin', '薄音 SVB'],
+  ['normal_original', 'normal', '正常原音'], ['normal_svb', 'normal', '正常 SVB']
+];
+const choices = ['未听', '没听出鼻音', '有一点鼻音', '鼻音明显', '听不准'];
+const cards = [];
+const source = (id, track) => `audio/${id}_${track[0]}.wav`;
+
+for (const [id, title] of songs) {
+  const card = document.createElement('article');
+  card.innerHTML = `<h2>《${title}》</h2><div class="tracks"></div>
+    <audio controls preload="metadata" aria-label="《${title}》"></audio>
+    <p class="playing" aria-live="polite"></p>
+    <div class="votes"><label>薄音 SVB 的鼻音<select></select></label><label>正常 SVB 的鼻音<select></select></label></div>`;
+  const trackList = card.querySelector('.tracks');
+  const audio = card.querySelector('audio');
+  const playing = card.querySelector('.playing');
+  const buttons = [];
+  let active = tracks[0];
+  audio.src = source(id, active);
+  playing.textContent = `当前播放：${active[2]}`;
+  audio.addEventListener('play', () => {
+    for (const other of cards) if (other.audio !== audio) other.audio.pause();
+  });
+
+  for (const track of tracks) {
+    const button = document.createElement('button');
+    button.type = 'button';
+    button.textContent = track[2];
+    button.dataset.wav = source(id, track);
+    button.setAttribute('aria-pressed', String(track === active));
+    button.addEventListener('click', () => {
+      if (track === active) return;
+      const time = track[1] === active[1] && !audio.ended ? audio.currentTime : 0;
+      const resume = !audio.paused;
+      active = track;
+      for (const item of buttons) item.setAttribute('aria-pressed', String(item === button));
+      playing.textContent = `当前播放：${track[2]}`;
+      audio.onloadedmetadata = () => {
+        audio.currentTime = Math.min(time, audio.duration);
+        if (resume) audio.play().catch(() => {});
+      };
+      audio.src = source(id, track);
+    });
+    trackList.append(button);
+    buttons.push(button);
+  }
+  const votes = [...card.querySelectorAll('select')];
+  for (const select of votes) for (const choice of choices) select.add(new Option(choice));
+  cards.push({title, audio, votes});
+  document.querySelector('#songs').append(card);
+}
+
+document.querySelector('#copy').addEventListener('click', async () => {
+  const result = document.querySelector('#result');
+  const status = document.querySelector('#copy-status');
+  const lines = cards.map(({title, votes}) => `《${title}》薄音 SVB ${votes[0].value} / 正常 SVB ${votes[1].value}`);
+  const note = document.querySelector('#note').value.trim();
+  result.value = ['NeuralSVB 四首对照 v001', ...lines, `补充：${note}`].join('\n');
+  result.hidden = false;
+  try {
+    await navigator.clipboard.writeText(result.value);
+    status.textContent = '已复制';
+  } catch {
+    result.focus();
+    result.select();
+    status.textContent = '已选中，按 Ctrl+C 复制';
+  }
+});
+</script>
+</html>

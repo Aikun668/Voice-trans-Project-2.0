@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="icon" href="data:,">
+  <title>《因为刚好遇见你》鼻音与跳变对照</title>
+  <style>
+    :root { color-scheme: light; color: #23332d; background: #f5f6f2; font: 16px/1.55 system-ui, sans-serif; }
+    body { max-width: 700px; margin: 34px auto; padding: 0 16px; }
+    h1 { font-size: clamp(24px, 5vw, 31px); margin: 0 0 8px; }
+    p { margin: 8px 0; }
+    section { padding: 16px; margin: 14px 0; border: 1px solid #d3ddd5; border-radius: 9px; background: white; }
+    button, select, textarea { font: inherit; color: inherit; padding: 7px 10px; border: 1px solid #718677; border-radius: 6px; background: white; }
+    button { cursor: pointer; }
+    button[aria-pressed="true"], #play, #copy { color: white; background: #235844; border-color: #235844; }
+    #versions { display: flex; flex-wrap: wrap; gap: 7px; }
+    #detail, .tip { color: #485f53; }
+    audio, textarea { width: 100%; box-sizing: border-box; }
+    audio { display: block; margin: 10px 0 12px; }
+    .segment { height: 10px; border-radius: 4px; margin: 12px 0 4px; background: linear-gradient(to right, #e1e7e2 30.58%, #598875 30.58% 65.42%, #e1e7e2 65.42%); }
+    .times { display: flex; justify-content: space-between; color: #485f53; font-size: 13px; }
+    .questions { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; }
+    label { display: block; }
+    select { display: block; width: 100%; margin: 4px 0 10px; }
+    textarea { margin: 5px 0 8px; }
+    #status { margin-left: 5px; }
+    @media (max-width: 480px) { .questions { grid-template-columns: 1fr; } }
+  </style>
+</head>
+<body>
+  <h1>《因为刚好遇见你》鼻音与跳变对照</h1>
+  <p class="tip">同一遍薄音录音，试听片段均为 −23.0 LUFS。戴耳机，固定播放音量。Agent 不能听音。</p>
+  <section aria-label="循环试听">
+    <div id="versions" aria-label="音频版本">
+      <button type="button" data-version="0" aria-pressed="true">① 原音 · 同样响</button>
+      <button type="button" data-version="1" aria-pressed="false">② 关转换 · 只重建</button>
+      <button type="button" data-version="2" aria-pressed="false">③ 完整 SVB</button>
+    </div>
+    <p id="detail" aria-live="polite">同一遍薄音的原录音，作为对照。</p>
+    <div class="segment" role="img" aria-label="原录音 2.700 到 3.900 秒，标注 3.067 到 3.485 秒"></div>
+    <div class="times"><span>2.700s</span><span>你圈的 3.067–3.485s</span><span>3.900s</span></div>
+    <audio controls loop preload="metadata" id="player" src="audio/01_original.wav"></audio>
+    <button id="play" type="button">从头循环听</button>
+    <p class="tip">按原录音时间显示。循环播放时切版本，会接着同一位置播。</p>
+  </section>
+  <section aria-label="试听反馈">
+    <div class="questions">
+      <label for="nose">鼻音从哪版开始明显？<select id="nose"></select></label>
+      <label for="jump">跳变从哪版开始明显？<select id="jump"></select></label>
+    </div>
+    <label for="note">补充 <span class="tip">哪一版加重了，或者是哪个字</span></label>
+    <textarea id="note" rows="2"></textarea>
+    <button id="copy" type="button">复制反馈</button><span id="status" role="status"></span>
+    <textarea id="result" aria-label="反馈文本" rows="4" readonly hidden></textarea>
+  </section>
+  <script>
+    const player = document.querySelector('#player');
+    const detail = document.querySelector('#detail');
+    const buttons = [...document.querySelectorAll('#versions button')];
+    const versions = [
+      ['01_original.wav', '同一遍薄音的原录音，作为对照。'],
+      ['02_reconstruction.wav', '关闭唱法转换，仍让模型重新生成声音，沿用音量校准。'],
+      ['03_full_svb.wav', '上轮试听的完整 SVB，按同一位置截取并重新等响。']
+    ];
+    let current = 0;
+    let pending = null;
+
+    function play() {
+      player.play().catch(error => {
+        if (error.name !== 'AbortError') detail.textContent = '播放暂不可用，可以再点一次播放。';
+      });
+    }
+
+    player.addEventListener('loadedmetadata', () => {
+      if (!pending || player.currentSrc !== pending.url) return;
+      const position = pending.position;
+      pending = null;
+      if (position > 0) player.currentTime = Math.min(position, player.duration - .001);
+    });
+
+    for (const [index, button] of buttons.entries()) {
+      button.addEventListener('click', () => {
+        if (index === current) return;
+        const position = pending?.position ?? (player.ended ? 0 : player.currentTime);
+        const resume = pending?.resume || !player.paused;
+        current = index;
+        buttons.forEach((item, i) => item.setAttribute('aria-pressed', String(i === index)));
+        detail.textContent = versions[index][1];
+        const url = new URL(`audio/${versions[index][0]}`, location.href).href;
+        pending = {url, position, resume};
+        player.src = url;
+        if (resume) play();
+      });
+    }
+
+    document.querySelector('#play').addEventListener('click', () => {
+      if (pending) {
+        pending.position = 0;
+        pending.resume = true;
+      } else {
+        player.currentTime = 0;
+      }
+      play();
+    });
+
+    const choices = ['未选', '① 原音就有', '② 只重建开始有', '③ 完整 SVB 才有', '这轮没听到', '听不准'];
+    const nose = document.querySelector('#nose');
+    const jump = document.querySelector('#jump');
+    for (const select of [nose, jump]) {
+      for (const choice of choices) select.add(new Option(choice));
+    }
+    document.querySelector('#copy').addEventListener('click', async () => {
+      const target = document.querySelector('#result');
+      const status = document.querySelector('#status');
+      const note = document.querySelector('#note').value.trim();
+      target.value = `《因为刚好遇见你》薄音 · SVB 三版 v001 · 3.067–3.485s\n鼻音：${nose.value}\n跳变：${jump.value}\n补充：${note}`;
+      target.hidden = false;
+      try {
+        await navigator.clipboard.writeText(target.value);
+        status.textContent = '已复制';
+      } catch {
+        target.focus();
+        target.select();
+        status.textContent = '已选中，按 Ctrl+C 复制';
+      }
+    });
+  </script>
+</body>
+</html>

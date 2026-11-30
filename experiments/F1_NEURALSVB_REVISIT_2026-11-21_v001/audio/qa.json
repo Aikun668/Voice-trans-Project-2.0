@@ -1,0 +1,574 @@
+{
+  "target_lufs": -23,
+  "listening_status": "pending_jade",
+  "outputs": {
+    "thin_original": {
+      "file": "thin_original.wav",
+      "sha256": "473462b399a3ac53d6fa0f7d8efea5000f77e32099fdab7b03cbfdc7a38c6e9b",
+      "rate": 48000,
+      "frames": 650240,
+      "side": "thin",
+      "seconds": 13.546666666666667,
+      "gain_db": 0.0,
+      "input_sha256": "a15e822a5f6882c5011781c2611da02f8778923b6807230e60fcd23fecdf8382",
+      "loudness": {
+        "lufs": -23.0,
+        "true_peak_dbtp": -9.8
+      },
+      "technical_pass": true,
+      "errors": [],
+      "praat": {
+        "voiced_overlap": 1.0,
+        "shared_frames": 1026,
+        "median_cents": 0.0,
+        "p95_cents": 0.0
+      }
+    },
+    "thin_a2p": {
+      "file": "thin_a2p.wav",
+      "sha256": "061ef3cc4fbc1d3a7d0047ae3c45b078fb30ddaff65d785a1f95b7d056ebaf6e",
+      "rate": 48000,
+      "frames": 650240,
+      "side": "thin",
+      "seconds": 13.546666666666667,
+      "gain_db": 3.6000000000000014,
+      "input_sha256": "a15e822a5f6882c5011781c2611da02f8778923b6807230e60fcd23fecdf8382",
+      "loudness": {
+        "lufs": -23.0,
+        "true_peak_dbtp": -10.0
+      },
+      "technical_pass": false,
+      "errors": [
+        "loudness differs by >0.2 LU",
+        "dynamic change / dropout in active singing",
+        "Praat voiced overlap below 95%"
+      ],
+      "praat": {
+        "voiced_overlap": 0.9033728350045579,
+        "shared_frames": 991,
+        "median_cents": 4.608666601592859,
+        "p95_cents": 1200.6496047867925
+      },
+      "previous_contract": {
+        "technical_pass": false,
+        "errors": [
+          "loudness differs by >0.2 LU",
+          "dynamic change / dropout in active singing"
+        ],
+        "duration_gap_s": 0.0,
+        "samples": {
+          "sample_rate": 22050,
+          "channels": 1,
+          "bits_per_sample": 16,
+          "frames": 298704,
+          "duration_seconds": 13.546666666666667,
+          "sample_peak_dbfs": -10.069357556521002,
+          "rms_dbfs": -22.959832367546905,
+          "clipped_samples": 0,
+          "dc_offset": -0.00010515057325098673
+        },
+        "loudness": {
+          "integrated_lufs": -23.47,
+          "true_peak_dbtp": -10.01,
+          "loudness_range_lu": 5.6
+        },
+        "active_gain": {
+          "spread_db": 12.870877352981934,
+          "min_db": -22.359489971125495
+        },
+        "max_sample_jump_ratio": 0.3528847561249368,
+        "pitch_vs_original": {
+          "comparable_frames": 449,
+          "median_abs_cents": 2.881788360026963,
+          "p95_abs_cents": 20.590182574211024
+        },
+        "pitch_vs_original_praat_info_only": {
+          "comparable_frames": 1639,
+          "median_abs_cents": 4.527449687313967,
+          "p95_abs_cents": 834.6059834194425
+        },
+        "not_applicable": {
+          "waveform_correlation": "vocoder re-synthesis does not preserve phase/waveform",
+          "band_change_limit": "re-synthesis legitimately reshapes spectrum; not gated (see report)",
+          "sample_count_equal": "output is 22.05 kHz (official model rate); duration gap checked instead"
+        }
+      }
+    },
+    "thin_a2p_level": {
+      "file": "thin_a2p_level.wav",
+      "sha256": "93ca150deb852e5ba40658a513231e88f0299f2beae031c180f59066abe471ee",
+      "rate": 48000,
+      "frames": 650240,
+      "side": "thin",
+      "seconds": 13.546666666666667,
+      "gain_db": 3.8000000000000007,
+      "input_sha256": "a15e822a5f6882c5011781c2611da02f8778923b6807230e60fcd23fecdf8382",
+      "loudness": {
+        "lufs": -23.0,
+        "true_peak_dbtp": -10.5
+      },
+      "technical_pass": false,
+      "errors": [
+        "Praat voiced overlap below 95%"
+      ],
+      "praat": {
+        "voiced_overlap": 0.8917710196779964,
+        "shared_frames": 997,
+        "median_cents": 4.6700056289896565,
+        "p95_cents": 1200.7278846598215
+      },
+      "previous_contract": {
+        "technical_pass": true,
+        "errors": [],
+        "duration_gap_s": 0.0,
+        "samples": {
+          "sample_rate": 22050,
+          "channels": 1,
+          "bits_per_sample": 16,
+          "frames": 298704,
+          "duration_seconds": 13.546666666666667,
+          "sample_peak_dbfs": -10.528322971435156,
+          "rms_dbfs": -22.792675924362978,
+          "clipped_samples": 0,
+          "dc_offset": -0.00010239584873506541
+        },
+        "loudness": {
+          "integrated_lufs": -23.43,
+          "true_peak_dbtp": -10.51,
+          "loudness_range_lu": 4.6
+        },
+        "active_gain": {
+          "spread_db": 5.668284398095977,
+          "min_db": -11.404483327008318
+        },
+        "max_sample_jump_ratio": 0.4687396030909171,
+        "pitch_vs_original": {
+          "comparable_frames": 449,
+          "median_abs_cents": 2.969419199170969,
+          "p95_abs_cents": 21.506367540814676
+        },
+        "pitch_vs_original_praat_info_only": {
+          "comparable_frames": 1642,
+          "median_abs_cents": 4.527408667818161,
+          "p95_abs_cents": 794.790580018468
+        },
+        "not_applicable": {
+          "waveform_correlation": "vocoder re-synthesis does not preserve phase/waveform",
+          "band_change_limit": "re-synthesis legitimately reshapes spectrum; not gated (see report)",
+          "sample_count_equal": "output is 22.05 kHz (official model rate); duration gap checked instead"
+        }
+      },
+      "level_adjustment": {
+        "baseline_offset_db": 4.43,
+        "seconds_corrected": 5.5,
+        "max_boost_db": 14.1,
+        "max_cut_db": 6.8
+      }
+    },
+    "thin_vocoder": {
+      "file": "thin_vocoder.wav",
+      "sha256": "2e2ffecbc2de27c5910c8a282561eb49e12e25b7499f16a819ee184abde2dc03",
+      "rate": 48000,
+      "frames": 650240,
+      "side": "thin",
+      "seconds": 13.546666666666667,
+      "gain_db": -0.1999999999999993,
+      "input_sha256": "a15e822a5f6882c5011781c2611da02f8778923b6807230e60fcd23fecdf8382",
+      "loudness": {
+        "lufs": -23.0,
+        "true_peak_dbtp": -11.5
+      },
+      "technical_pass": false,
+      "errors": [
+        "Praat voiced overlap below 95%"
+      ],
+      "praat": {
+        "voiced_overlap": 0.9303857008466604,
+        "shared_frames": 989,
+        "median_cents": 4.435105396234803,
+        "p95_cents": 1198.5228389252295
+      },
+      "previous_contract": {
+        "technical_pass": true,
+        "errors": [],
+        "duration_gap_s": 0.0,
+        "samples": {
+          "sample_rate": 22050,
+          "channels": 1,
+          "bits_per_sample": 16,
+          "frames": 298704,
+          "duration_seconds": 13.546666666666667,
+          "sample_peak_dbfs": -11.495741491959583,
+          "rms_dbfs": -22.705400276091346,
+          "clipped_samples": 0,
+          "dc_offset": -0.00011267039284113422
+        },
+        "loudness": {
+          "integrated_lufs": -23.37,
+          "true_peak_dbtp": -11.49,
+          "loudness_range_lu": 4.3
+        },
+        "active_gain": {
+          "spread_db": 3.8708056708727168,
+          "min_db": -7.283661386498994
+        },
+        "max_sample_jump_ratio": 0.9037431239797211,
+        "pitch_vs_original": {
+          "comparable_frames": 449,
+          "median_abs_cents": 2.702554697006943,
+          "p95_abs_cents": 18.292721369459443
+        },
+        "pitch_vs_original_praat_info_only": {
+          "comparable_frames": 1649,
+          "median_abs_cents": 4.393283938436099,
+          "p95_abs_cents": 911.7334328169666
+        },
+        "not_applicable": {
+          "waveform_correlation": "vocoder re-synthesis does not preserve phase/waveform",
+          "band_change_limit": "re-synthesis legitimately reshapes spectrum; not gated (see report)",
+          "sample_count_equal": "output is 22.05 kHz (official model rate); duration gap checked instead"
+        }
+      }
+    },
+    "normal_original": {
+      "file": "normal_original.wav",
+      "sha256": "25564048f0ff4f93e8e69cc805d66f94976b7c76926dff371d6d5195e34e8226",
+      "rate": 48000,
+      "frames": 641856,
+      "side": "normal",
+      "seconds": 13.372,
+      "gain_db": 0.0,
+      "input_sha256": "0b574c70f9b39f0886997cc0eb535f972af5ed24c968b3c390ae3ec953378a82",
+      "loudness": {
+        "lufs": -23.0,
+        "true_peak_dbtp": -9.7
+      },
+      "technical_pass": true,
+      "errors": [],
+      "praat": {
+        "voiced_overlap": 1.0,
+        "shared_frames": 1012,
+        "median_cents": 0.0,
+        "p95_cents": 0.0
+      }
+    },
+    "normal_a2p": {
+      "file": "normal_a2p.wav",
+      "sha256": "dc5780b7d84ce4e35b05c65f8c26a332da11395d303aab1eef9510030877e03c",
+      "rate": 48000,
+      "frames": 641856,
+      "side": "normal",
+      "seconds": 13.372,
+      "gain_db": 1.1999999999999993,
+      "input_sha256": "0b574c70f9b39f0886997cc0eb535f972af5ed24c968b3c390ae3ec953378a82",
+      "loudness": {
+        "lufs": -23.0,
+        "true_peak_dbtp": -8.7
+      },
+      "technical_pass": false,
+      "errors": [
+        "dynamic change / dropout in active singing"
+      ],
+      "praat": {
+        "voiced_overlap": 0.9755620723362659,
+        "shared_frames": 998,
+        "median_cents": 2.7041971405041068,
+        "p95_cents": 16.66437407685173
+      },
+      "previous_contract": {
+        "technical_pass": false,
+        "errors": [
+          "dynamic change / dropout in active singing"
+        ],
+        "duration_gap_s": 1.8140589569171084e-05,
+        "samples": {
+          "sample_rate": 22050,
+          "channels": 1,
+          "bits_per_sample": 16,
+          "frames": 294853,
+          "duration_seconds": 13.372018140589569,
+          "sample_peak_dbfs": -8.766263620543352,
+          "rms_dbfs": -22.990922647811377,
+          "clipped_samples": 0,
+          "dc_offset": -7.781291944651473e-05
+        },
+        "loudness": {
+          "integrated_lufs": -23.4,
+          "true_peak_dbtp": -8.74,
+          "loudness_range_lu": 3.1
+        },
+        "active_gain": {
+          "spread_db": 9.312833920957061,
+          "min_db": -16.015130388266428
+        },
+        "max_sample_jump_ratio": 0.40569459814842374,
+        "pitch_vs_original": {
+          "comparable_frames": 502,
+          "median_abs_cents": 2.493474244337585,
+          "p95_abs_cents": 11.911516221921646
+        },
+        "pitch_vs_original_praat_info_only": {
+          "comparable_frames": 1709,
+          "median_abs_cents": 2.852729308029833,
+          "p95_abs_cents": 14.880720986191106
+        },
+        "not_applicable": {
+          "waveform_correlation": "vocoder re-synthesis does not preserve phase/waveform",
+          "band_change_limit": "re-synthesis legitimately reshapes spectrum; not gated (see report)",
+          "sample_count_equal": "output is 22.05 kHz (official model rate); duration gap checked instead"
+        }
+      }
+    },
+    "normal_a2p_level": {
+      "file": "normal_a2p_level.wav",
+      "sha256": "f91b029711c292aa9fcd89b51809da6ae6ecfb7c839b4dbebd5ee77fb558202c",
+      "rate": 48000,
+      "frames": 641856,
+      "side": "normal",
+      "seconds": 13.372,
+      "gain_db": 1.3000000000000007,
+      "input_sha256": "0b574c70f9b39f0886997cc0eb535f972af5ed24c968b3c390ae3ec953378a82",
+      "loudness": {
+        "lufs": -23.0,
+        "true_peak_dbtp": -8.6
+      },
+      "technical_pass": true,
+      "errors": [],
+      "praat": {
+        "voiced_overlap": 0.978515625,
+        "shared_frames": 1002,
+        "median_cents": 2.7784793656333022,
+        "p95_cents": 18.09980684016464
+      },
+      "previous_contract": {
+        "technical_pass": true,
+        "errors": [],
+        "duration_gap_s": 1.8140589569171084e-05,
+        "samples": {
+          "sample_rate": 22050,
+          "channels": 1,
+          "bits_per_sample": 16,
+          "frames": 294853,
+          "duration_seconds": 13.372018140589569,
+          "sample_peak_dbfs": -8.666264059683598,
+          "rms_dbfs": -22.98764538360023,
+          "clipped_samples": 0,
+          "dc_offset": -8.659265767553378e-05
+        },
+        "loudness": {
+          "integrated_lufs": -23.42,
+          "true_peak_dbtp": -8.64,
+          "loudness_range_lu": 3.8
+        },
+        "active_gain": {
+          "spread_db": 4.404498319190634,
+          "min_db": -7.558191680951106
+        },
+        "max_sample_jump_ratio": 0.9146521690986348,
+        "pitch_vs_original": {
+          "comparable_frames": 501,
+          "median_abs_cents": 2.4646278808343682,
+          "p95_abs_cents": 12.312180643790539
+        },
+        "pitch_vs_original_praat_info_only": {
+          "comparable_frames": 1710,
+          "median_abs_cents": 2.8523699010061634,
+          "p95_abs_cents": 15.074786807888206
+        },
+        "not_applicable": {
+          "waveform_correlation": "vocoder re-synthesis does not preserve phase/waveform",
+          "band_change_limit": "re-synthesis legitimately reshapes spectrum; not gated (see report)",
+          "sample_count_equal": "output is 22.05 kHz (official model rate); duration gap checked instead"
+        }
+      },
+      "level_adjustment": {
+        "baseline_offset_db": 1.36,
+        "seconds_corrected": 3.56,
+        "max_boost_db": 12.8,
+        "max_cut_db": 3.3
+      }
+    },
+    "normal_vocoder": {
+      "file": "normal_vocoder.wav",
+      "sha256": "e3131596657901a5b0b1e7859b117e4db3b27d2cb432de54fede054587f8efd7",
+      "rate": 48000,
+      "frames": 641856,
+      "side": "normal",
+      "seconds": 13.372,
+      "gain_db": 0.0,
+      "input_sha256": "0b574c70f9b39f0886997cc0eb535f972af5ed24c968b3c390ae3ec953378a82",
+      "loudness": {
+        "lufs": -23.0,
+        "true_peak_dbtp": -8.2
+      },
+      "technical_pass": true,
+      "errors": [],
+      "praat": {
+        "voiced_overlap": 0.987192118226601,
+        "shared_frames": 1002,
+        "median_cents": 3.4149305925831186,
+        "p95_cents": 17.2845235631671
+      },
+      "previous_contract": {
+        "technical_pass": true,
+        "errors": [],
+        "duration_gap_s": 1.8140589569171084e-05,
+        "samples": {
+          "sample_rate": 22050,
+          "channels": 1,
+          "bits_per_sample": 16,
+          "frames": 294853,
+          "duration_seconds": 13.372018140589569,
+          "sample_peak_dbfs": -8.183404060335347,
+          "rms_dbfs": -23.178049292887138,
+          "clipped_samples": 0,
+          "dc_offset": -8.537028728504106e-05
+        },
+        "loudness": {
+          "integrated_lufs": -23.47,
+          "true_peak_dbtp": -8.17,
+          "loudness_range_lu": 4.6
+        },
+        "active_gain": {
+          "spread_db": 1.5372082859210052,
+          "min_db": -3.4264353734405097
+        },
+        "max_sample_jump_ratio": 1.0832803066618568,
+        "pitch_vs_original": {
+          "comparable_frames": 502,
+          "median_abs_cents": 2.183212700281869,
+          "p95_abs_cents": 11.196044205194847
+        },
+        "pitch_vs_original_praat_info_only": {
+          "comparable_frames": 1713,
+          "median_abs_cents": 3.637317531616586,
+          "p95_abs_cents": 16.12828374425819
+        },
+        "not_applicable": {
+          "waveform_correlation": "vocoder re-synthesis does not preserve phase/waveform",
+          "band_change_limit": "re-synthesis legitimately reshapes spectrum; not gated (see report)",
+          "sample_count_equal": "output is 22.05 kHz (official model rate); duration gap checked instead"
+        }
+      }
+    }
+  },
+  "provenance": {
+    "inputs": {
+      "thin": {
+        "prepared": "experiments\\F1_OPEN_VOICE_PREP_2026-11-18_v001\\audio_v002\\new_传奇01_thin.wav",
+        "pair": "new_传奇01",
+        "song": "传奇",
+        "kind": "thin",
+        "split": "test",
+        "source": "test_dataset\\my_singing\\recordings_2026-11-18_phone_m4a\\传奇01-薄音.m4a",
+        "source_sha256": "a15e822a5f6882c5011781c2611da02f8778923b6807230e60fcd23fecdf8382",
+        "output": "new_传奇01_thin.wav",
+        "output_sha256": "78b71309c5de9ef1bf6df08e10e004e0652d3594e6c6c1266267be1b8bfdafe3",
+        "rate": 48000,
+        "samples": 650240,
+        "channels": 2,
+        "codec": "aac",
+        "decoded_minus_declared_samples": -1536,
+        "source_clipped_channel_samples": 0,
+        "downmix_energy_db": -0.4888576945618334,
+        "before": {
+          "lufs": -18.6,
+          "true_peak_dbtp": -5.4
+        },
+        "gain_db": -4.399999999999999,
+        "after": {
+          "lufs": -23.0,
+          "true_peak_dbtp": -9.8
+        },
+        "voiced_overlap": 1.0,
+        "median_pitch_error_cents": 1.1846896086353809e-07,
+        "technical_pass": true,
+        "target_diagnostics": {
+          "octave_fixed_frames": 0,
+          "spike_frames": 0,
+          "gap_filled_frames": 19,
+          "voiced_in": 1658,
+          "voiced_out": 1677,
+          "octave_evidence": {
+            "stretches": [
+              {
+                "start_frame": 202,
+                "end_frame": 225,
+                "tracker_hz": 96.5,
+                "alt_hz": 193.0,
+                "comb_tracker": 0.74,
+                "comb_alt": 1.94,
+                "applied": true,
+                "frames_changed": 26,
+                "shift": 2.0
+              },
+              {
+                "start_frame": 1616,
+                "end_frame": 1671,
+                "tracker_hz": 101.6,
+                "alt_hz": 203.2,
+                "comb_tracker": 0.99,
+                "comb_alt": 2.04,
+                "applied": true,
+                "frames_changed": 56,
+                "shift": 2.0
+              }
+            ],
+            "frames_changed": 82
+          }
+        }
+      },
+      "normal": {
+        "prepared": "experiments\\F1_OPEN_VOICE_PREP_2026-11-18_v001\\audio_v002\\new_传奇01_normal.wav",
+        "pair": "new_传奇01",
+        "song": "传奇",
+        "kind": "normal",
+        "split": "test",
+        "source": "test_dataset\\my_singing\\recordings_2026-11-18_phone_m4a\\传奇01-正常.m4a",
+        "source_sha256": "0b574c70f9b39f0886997cc0eb535f972af5ed24c968b3c390ae3ec953378a82",
+        "output": "new_传奇01_normal.wav",
+        "output_sha256": "e0db448545ba18275c83121ddde263e3bcb330f74babfe452740f048eb8265d2",
+        "rate": 48000,
+        "samples": 641856,
+        "channels": 2,
+        "codec": "aac",
+        "decoded_minus_declared_samples": -320,
+        "source_clipped_channel_samples": 0,
+        "downmix_energy_db": -0.25125272325221276,
+        "before": {
+          "lufs": -16.7,
+          "true_peak_dbtp": -3.4
+        },
+        "gain_db": -6.300000000000001,
+        "after": {
+          "lufs": -23.0,
+          "true_peak_dbtp": -9.7
+        },
+        "voiced_overlap": 1.0,
+        "median_pitch_error_cents": 8.340464319189778e-08,
+        "technical_pass": true,
+        "target_diagnostics": {
+          "octave_fixed_frames": 0,
+          "spike_frames": 0,
+          "gap_filled_frames": 8,
+          "voiced_in": 1714,
+          "voiced_out": 1722,
+          "octave_evidence": {
+            "stretches": [],
+            "frames_changed": 0
+          }
+        }
+      }
+    },
+    "code_commit": "7a80bc51806103f09c7448b0daf93f49615ce52f",
+    "checksums": {
+      "third_party_neuralsvb\\src\\checkpoints\\1030_vae_mle\\model_ckpt_steps_200000.ckpt": "210e7b669e5422d27946bba1d2be313f54686d7891689436ac846fa55adff057",
+      "third_party_neuralsvb\\src\\checkpoints\\1012_hifigan_all_songs_nsf\\model_ckpt_steps_1170000.ckpt": "5ee9dde88bf4acd74679a6ec182aba0a073ad686f8abfdaf9e0d9f09b11f7a11",
+      "third_party_neuralsvb\\src\\checkpoints\\1030_vae_mle\\config.yaml": "25bbe889897b9c58991667bddc9222d7145343b14e04d6522e826b1e634ff117"
+    },
+    "acoustic_step": 200000,
+    "seed": 0,
+    "training_steps": 0,
+    "normalize_pitch": false
+  }
+}

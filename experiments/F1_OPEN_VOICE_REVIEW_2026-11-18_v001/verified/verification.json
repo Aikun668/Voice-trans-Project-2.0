@@ -1,0 +1,33 @@
+{
+  "files": 34,
+  "pairs": 17,
+  "song_splits": {
+    "平凡之路": "train",
+    "我们的歌": "train",
+    "雅俗共赏": "train",
+    "因为刚好遇见你": "train",
+    "传奇": "test",
+    "岁月神偷": "validation",
+    "若把你": "train"
+  },
+  "windows": {
+    "train": {
+      "windows": 108,
+      "pairs": 12,
+      "seconds_thin": 50.4
+    },
+    "validation": {
+      "windows": 13,
+      "pairs": 1,
+      "seconds_thin": 5.2
+    },
+    "test": {
+      "windows": 24,
+      "pairs": 2,
+      "seconds_thin": 14.96
+    }
+  },
+  "max_waveform_error": 2.9442390636624793e-08,
+  "all_source_hashes_verified": true,
+  "technical_pass": true
+}

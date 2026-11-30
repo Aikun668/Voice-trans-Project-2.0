@@ -1,0 +1,146 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="icon" href="data:,">
+  <title>《因为刚好遇见你》三路试调</title>
+  <style>
+    :root { color-scheme: light; color: #23332d; background: #f5f6f2; font: 16px/1.55 system-ui, sans-serif; }
+    body { max-width: 780px; margin: 32px auto; padding: 0 15px; }
+    h1 { font-size: clamp(23px, 5vw, 32px); line-height: 1.2; margin: 0; }
+    h2 { margin: 0 0 9px; font-size: 19px; }
+    p { margin: 7px 0; }
+    .tip { color: #485f53; }
+    section { padding: 15px; margin: 13px 0; border: 1px solid #d4ddd6; border-radius: 9px; background: white; }
+    button, select, textarea { font: inherit; color: inherit; padding: 7px 10px; border: 1px solid #748679; border-radius: 6px; background: white; }
+    button { cursor: pointer; }
+    button[aria-pressed="true"], #play, #copy { color: white; background: #255744; border-color: #255744; }
+    .versions { display: flex; flex-wrap: wrap; gap: 7px; }
+    .versions + .versions { margin-top: 7px; }
+    #detail { min-height: 2.4em; }
+    audio, textarea { width: 100%; box-sizing: border-box; }
+    audio { display: block; margin: 10px 0; }
+    .segment { height: 10px; border-radius: 4px; margin: 10px 0 3px; background: linear-gradient(to right, #e1e7e2 30.58%, #598875 30.58% 65.42%, #e1e7e2 65.42%); }
+    .times { display: flex; justify-content: space-between; color: #485f53; font-size: 13px; }
+    .questions { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; }
+    label { display: block; }
+    select { display: block; width: 100%; margin: 3px 0 9px; }
+    textarea { margin: 4px 0 7px; }
+    #status { margin-left: 6px; }
+    @media (max-width: 520px) { .questions { grid-template-columns: 1fr; } }
+  </style>
+</head>
+<body>
+  <h1>《因为刚好遇见你》三路试调</h1>
+  <p class="tip">同一句薄音，五版实测 −23.0 LUFS。戴耳机固定音量。Agent 不能听音。</p>
+  <section aria-label="等响循环试听">
+    <div class="versions" aria-label="原音与旧版">
+      <button data-version="original" aria-pressed="true" type="button">① 薄音原音</button>
+      <button data-version="svb" aria-pressed="false" type="button">② 旧 SVB</button>
+    </div>
+    <div class="versions" aria-label="三种试调">
+      <button data-version="source_colour_revised_pitch" aria-pressed="false" type="button">③ 复核音高后取音色</button>
+      <button data-version="local_original_wide" aria-pressed="false" type="button">④ 跳变处留原音</button>
+      <button data-version="source_colour" aria-pressed="false" type="button">⑤ 原音加旧 SVB 音色</button>
+    </div>
+    <p id="detail" class="tip" aria-live="polite">同一遍薄音原录音。</p>
+    <div class="segment" role="img" aria-label="2.700 至 3.900 秒，标记 3.067 至 3.485 秒"></div>
+    <div class="times"><span>2.700s</span><span>你圈的 3.067–3.485s</span><span>3.900s</span></div>
+    <audio controls loop preload="auto" id="player" src="trial_v002/audio/original.wav"></audio>
+    <button id="play" type="button">从头循环听</button>
+    <p class="tip">播放中切版本会接着同一位置播。先听②，再比③④⑤。</p>
+  </section>
+  <section aria-labelledby="feedback-title">
+    <h2 id="feedback-title">听完选最自然的一版</h2>
+    <label for="best">你最想保留哪版<select id="best"></select></label>
+    <div class="questions">
+      <label for="nose">鼻音和②比<select id="nose"></select></label>
+      <label for="jump">跳变和②比<select id="jump"></select></label>
+      <label for="body">选中的版有唱开感吗<select id="body"></select></label>
+    </div>
+    <label for="note">补充 <span class="tip">可填哪一版哪个字最有变化</span></label>
+    <textarea id="note" rows="2"></textarea>
+    <button id="copy" type="button">复制反馈</button><span id="status" role="status"></span>
+    <textarea id="result" aria-label="反馈文本" rows="5" hidden readonly></textarea>
+  </section>
+  <script>
+    const player = document.querySelector('#player');
+    const detail = document.querySelector('#detail');
+    const buttons = [...document.querySelectorAll('[data-version]')];
+    const descriptions = {
+      original: '同一遍薄音原录音。',
+      svb: '你上轮听到的完整 SVB，作鼻音和跳变参照。',
+      source_colour_revised_pitch: '用复核后的音高读数再跑 SVB，把一部分音色变化加到原音上。和⑤比，听两种音高读法带出的音色差。',
+      local_original_wide: '用原音覆盖跳变区及相邻的过渡，前后接回旧 SVB。听衔接顺不顺。',
+      source_colour: '保留原录音的波形，只加一部分旧 SVB 的音色变化。听鼻音有没有轻，同时声音还有没有变饱满。'
+    };
+    let current = 'original';
+    let pending = null;
+
+    function play() {
+      player.play().catch(error => {
+        if (error.name !== 'AbortError') detail.textContent = '播放暂不可用，可以再点一次播放。';
+      });
+    }
+
+    player.addEventListener('canplay', () => {
+      if (!pending || player.currentSrc !== pending.url) return;
+      const position = pending.position;
+      pending = null;
+      if (position > 0) player.currentTime = Math.min(position, player.duration - .001);
+    });
+
+    for (const button of buttons) {
+      button.addEventListener('click', () => {
+        const next = button.dataset.version;
+        if (next === current) return;
+        const position = pending?.position ?? (player.ended ? 0 : player.currentTime);
+        const resume = pending?.resume || !player.paused;
+        current = next;
+        buttons.forEach(item => item.setAttribute('aria-pressed', String(item === button)));
+        detail.textContent = descriptions[next];
+        const url = new URL(`trial_v002/audio/${next}.wav`, location.href).href;
+        pending = {url, position, resume};
+        player.src = url;
+        if (resume) play();
+      });
+    }
+
+    document.querySelector('#play').addEventListener('click', () => {
+      if (pending) {
+        pending.position = 0;
+        pending.resume = true;
+      } else {
+        player.currentTime = 0;
+      }
+      play();
+    });
+
+    const options = {
+      best: ['未选', ...buttons.map(button => button.textContent.trim()), '都差不多', '试调版都不行'],
+      nose: ['未选', '轻了', '差不多', '更明显', '听不准'],
+      jump: ['未选', '顺了', '差不多', '更明显', '听不准'],
+      body: ['未选', '有', '不明显', '像原音', '听不准']
+    };
+    for (const [id, choices] of Object.entries(options)) {
+      for (const choice of choices) document.getElementById(id).add(new Option(choice));
+    }
+    document.querySelector('#copy').addEventListener('click', async () => {
+      const result = document.querySelector('#result');
+      const status = document.querySelector('#status');
+      const value = id => document.getElementById(id).value.trim();
+      result.value = `《因为刚好遇见你》薄音 · 三路试调 v002\n选 ${value('best')}\n鼻音 ${value('nose')} / 跳变 ${value('jump')} / 唱开感 ${value('body')}\n补充 ${value('note')}`;
+      result.hidden = false;
+      try {
+        await navigator.clipboard.writeText(result.value);
+        status.textContent = '已复制';
+      } catch {
+        result.focus();
+        result.select();
+        status.textContent = '已选中，按 Ctrl+C 复制';
+      }
+    });
+  </script>
+</body>
+</html>

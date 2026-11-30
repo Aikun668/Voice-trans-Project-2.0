@@ -1,0 +1,69 @@
+{
+  "test_model": {
+    "original": 3.0946632052686485,
+    "processed": 2.7452497085381986
+  },
+  "test_fixed": {
+    "original": 3.0946632052686485,
+    "processed": 2.5886648334823854
+  },
+  "qa": [
+    {
+      "file": "thin.wav",
+      "sha256": "473462b399a3ac53d6fa0f7d8efea5000f77e32099fdab7b03cbfdc7a38c6e9b",
+      "samples": 650240,
+      "rate": 48000,
+      "seconds": 13.546666666666667,
+      "source": "new_传奇01_thin.wav",
+      "source_sha256": "a15e822a5f6882c5011781c2611da02f8778923b6807230e60fcd23fecdf8382",
+      "voiced_overlap": 1.0,
+      "pitch_error_cents": 1.956703158612072e-06,
+      "quiet_delta_db": -5.592938379095358e-08,
+      "tail_delta_db": 3.565840245300933e-08,
+      "sibilant_band_delta_db": 5.048598978873997e-07,
+      "lufs": -23.0,
+      "true_peak_dbtp": -9.8
+    },
+    {
+      "file": "model.wav",
+      "sha256": "9dfb3b1363f73eecc08be852991a0f640a57c06e03d9cd33226bafa6e8fa4ad1",
+      "samples": 650240,
+      "rate": 48000,
+      "seconds": 13.546666666666667,
+      "source": "new_传奇01_thin.wav",
+      "source_sha256": "a15e822a5f6882c5011781c2611da02f8778923b6807230e60fcd23fecdf8382",
+      "voiced_overlap": 0.98539435248296,
+      "pitch_error_cents": 0.5657960725689009,
+      "quiet_delta_db": 0.27439034572473986,
+      "tail_delta_db": -1.1997433656984615,
+      "sibilant_band_delta_db": -1.5762065117197217,
+      "lufs": -23.0,
+      "true_peak_dbtp": -10.0
+    },
+    {
+      "file": "normal.wav",
+      "sha256": "25564048f0ff4f93e8e69cc805d66f94976b7c76926dff371d6d5195e34e8226",
+      "samples": 641856,
+      "rate": 48000,
+      "seconds": 13.372,
+      "source": "new_传奇01_normal.wav",
+      "source_sha256": "0b574c70f9b39f0886997cc0eb535f972af5ed24c968b3c390ae3ec953378a82",
+      "voiced_overlap": 1.0,
+      "pitch_error_cents": 1.3341787052922882e-06,
+      "quiet_delta_db": 1.3839956807260023e-06,
+      "tail_delta_db": 3.2748625145018195e-08,
+      "sibilant_band_delta_db": 8.008859708752425e-08,
+      "lufs": -23.0,
+      "true_peak_dbtp": -9.7
+    }
+  ],
+  "train_songs": {
+    "因为刚好遇见你": 34,
+    "若把你": 24,
+    "平凡之路": 18,
+    "雅俗共赏": 12
+  },
+  "train_seconds": 39.03999999999998,
+  "technical_pass": true,
+  "listening": "pending_jade"
+}

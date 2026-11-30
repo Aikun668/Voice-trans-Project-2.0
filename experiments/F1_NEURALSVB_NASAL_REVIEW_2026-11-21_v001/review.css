@@ -1,0 +1,83 @@
+:root {
+  color-scheme: light;
+  --bg: #f2f4f2;
+  --ink: #1c2b27;
+  --quiet: #52635c;
+  --line: #d7dfda;
+  --accent: #225746;
+  --accent-light: #e5f0e9;
+  font: 16px/1.5 system-ui, "Microsoft YaHei UI", sans-serif;
+  color: var(--ink);
+  background: var(--bg);
+}
+* { box-sizing: border-box; }
+body { max-width: 1080px; margin: 32px auto 24px; padding: 0 22px; }
+button, input, textarea { font: inherit; color: inherit; }
+button { cursor: pointer; }
+button, input:not([type="range"]), textarea {
+  border: 1px solid #86978e;
+  border-radius: 6px;
+  padding: 7px 11px;
+  background: #fff;
+}
+button:hover { background: #f1f6f2; }
+button.primary, button[aria-pressed="true"] { background: var(--accent); color: #fff; border-color: var(--accent); }
+button.primary:hover, button[aria-pressed="true"]:hover { background: #194536; }
+button:disabled { opacity: .55; cursor: default; }
+:focus-visible { outline: 3px solid #467eae; outline-offset: 3px; }
+[hidden] { display: none !important; }
+a { color: var(--accent); }
+h1, h2, p { margin: 0; }
+h1 { font-size: clamp(25px, 5vw, 34px); line-height: 1.2; }
+h2 { font-size: 20px; }
+.page-head, .section-heading { display: flex; justify-content: space-between; gap: 10px; align-items: baseline; flex-wrap: wrap; }
+.page-head p { color: var(--quiet); margin-top: 8px; }
+.songs, .tracks, .transport, .tag-actions { display: flex; flex-wrap: wrap; gap: 8px; }
+.songs { margin: 18px 0 11px; }
+.editor, .annotations { border: 1px solid var(--line); background: #fff; padding: 16px 18px; border-radius: 10px; }
+.section-heading span { color: var(--quiet); font-size: 14px; }
+.tracks { margin: 10px 0 14px; }
+.waves { padding: 10px 12px 8px; background: #f1f5f2; border-radius: 7px; }
+.wave-row { display: grid; grid-template-columns: 3.1rem 1fr; align-items: center; min-width: 0; font-size: 14px; }
+.wave-row + .wave-row { margin-top: 4px; }
+.wave-row > span { color: var(--quiet); }
+.wave-plot { position: relative; min-width: 0; }
+canvas { display: block; width: 100%; height: 59px; cursor: crosshair; }
+.cursor { position: absolute; top: 0; bottom: 0; width: 2px; background: #212d25; pointer-events: none; }
+.ruler { display: flex; justify-content: space-between; padding-left: 3.1rem; color: var(--quiet); }
+.ruler, .clock, output, input[type="number"] { font-variant-numeric: tabular-nums; font-size: 13px; }
+.transport { align-items: center; margin-top: 11px; }
+.clock { margin-left: auto; white-space: nowrap; }
+audio { display: block; width: 100%; height: 42px; margin-top: 8px; }
+.boundaries { margin: 13px 0 12px; padding: 5px 9px 7px; border: 1px solid var(--line); border-radius: 7px; min-width: 0; }
+.boundaries legend { font-weight: 650; padding: 0 6px; }
+.boundaries output { margin-left: 6px; color: var(--quiet); font-weight: 400; }
+.boundary { display: grid; grid-template-columns: 3rem minmax(70px, 1fr) auto; gap: 8px; align-items: center; padding: 5px 0; }
+.boundary input[type="range"] { width: 100%; margin: 0; accent-color: var(--accent); }
+.fine { display: flex; gap: 4px; align-items: center; }
+.fine button { font-size: 13px; padding: 5px 7px; white-space: nowrap; }
+.fine input { width: 6.3rem; padding: 5px 7px; }
+.tagging label { display: block; font-size: 14px; margin-bottom: 4px; }
+.tagging label span, .tip, .footer, #empty { color: var(--quiet); }
+.tagging input, #report { width: 100%; }
+.tag-actions { margin-top: 8px; }
+.tip { margin-top: 7px; font-size: 13px; }
+.annotations { margin-top: 12px; }
+#empty { margin-top: 8px; }
+.marks { margin: 8px 0 0; padding: 0; list-style: none; }
+.marks li { padding: 8px 0; border-top: 1px solid var(--line); display: flex; gap: 10px; justify-content: space-between; align-items: center; flex-wrap: wrap; }
+.marks li div:first-child { min-width: 0; overflow-wrap: anywhere; }
+.marks p { font-size: 14px; color: var(--quiet); }
+.mark-actions { display: flex; gap: 5px; }
+.mark-actions button { padding: 4px 9px; }
+#report { height: 125px; margin-top: 8px; }
+#status, .footer { margin-top: 8px; font-size: 14px; }
+@media (max-width: 650px) {
+  body { padding: 0 10px; margin-top: 16px; }
+  .editor, .annotations { padding: 12px; }
+  .boundary { grid-template-columns: 2.4rem minmax(0, 1fr); }
+  .fine { grid-column: 2; flex-wrap: wrap; }
+  .fine input { width: 5.6rem; }
+  .tracks { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  canvas { height: 49px; }
+}

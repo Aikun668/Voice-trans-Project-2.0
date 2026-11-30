@@ -1,0 +1,988 @@
+{
+  "old01_thin": {
+    "pair": "old01",
+    "song": "平凡之路",
+    "kind": "thin",
+    "split": "train",
+    "source": "test_dataset\\f1_dataset_v2\\A_thin\\self\\wav\\平凡之路薄音版.wav",
+    "source_sha256": "4065672a5adb486f4bcbcc1ba16558fca8d1a0fb1a0b1100d5bf01d49104625a",
+    "output": "old01_thin.wav",
+    "output_sha256": "60efb0b5c0ca1bc42b5bdf4aaf8bd32f83982629c9409cbf1a6dbab9da5c0756",
+    "rate": 48000,
+    "samples": 630784,
+    "channels": 1,
+    "codec": "pcm_s16le",
+    "decoded_minus_declared_samples": 0,
+    "source_clipped_channel_samples": 0,
+    "downmix_energy_db": 0.0,
+    "before": {
+      "lufs": -19.7,
+      "true_peak_dbtp": -6.4
+    },
+    "gain_db": -3.3000000000000007,
+    "after": {
+      "lufs": -23.0,
+      "true_peak_dbtp": -9.7
+    },
+    "voiced_overlap": 1.0,
+    "median_pitch_error_cents": 1.0074722922581714e-07,
+    "technical_pass": true
+  },
+  "old01_normal": {
+    "pair": "old01",
+    "song": "平凡之路",
+    "kind": "normal",
+    "split": "train",
+    "source": "test_dataset\\f1_dataset_v2\\A_thin\\self\\wav\\平凡之路正常版.wav",
+    "source_sha256": "44b7f3dce397ef32b2ec0dd0e8a129b3d1818d26073d103696cd8cd0318b8c88",
+    "output": "old01_normal.wav",
+    "output_sha256": "60bcf1436bf36f155c9c60a53578472e59451979fd32482295670c2df81f0cea",
+    "rate": 48000,
+    "samples": 640896,
+    "channels": 1,
+    "codec": "pcm_s16le",
+    "decoded_minus_declared_samples": 0,
+    "source_clipped_channel_samples": 0,
+    "downmix_energy_db": 0.0,
+    "before": {
+      "lufs": -17.8,
+      "true_peak_dbtp": -3.5
+    },
+    "gain_db": -5.199999999999999,
+    "after": {
+      "lufs": -23.0,
+      "true_peak_dbtp": -8.7
+    },
+    "voiced_overlap": 1.0,
+    "median_pitch_error_cents": 6.768300409021322e-08,
+    "technical_pass": true
+  },
+  "old02_thin": {
+    "pair": "old02",
+    "song": "我们的歌",
+    "kind": "thin",
+    "split": "train",
+    "source": "test_dataset\\f1_dataset_v2\\A_thin\\self\\wav\\我们的歌-薄音版.wav",
+    "source_sha256": "6923e1e390604a804d07df4ff1e80e4c49324bf4beb86f361c3eab2ad271c4e8",
+    "output": "old02_thin.wav",
+    "output_sha256": "c3abe9d4514debf38bc51228be2e910a91eda2fa460bbdbcc0666f64fb97e2b9",
+    "rate": 48000,
+    "samples": 669696,
+    "channels": 1,
+    "codec": "pcm_s16le",
+    "decoded_minus_declared_samples": 0,
+    "source_clipped_channel_samples": 0,
+    "downmix_energy_db": 0.0,
+    "before": {
+      "lufs": -24.8,
+      "true_peak_dbtp": -8.8
+    },
+    "gain_db": 1.8000000000000007,
+    "after": {
+      "lufs": -23.0,
+      "true_peak_dbtp": -7.0
+    },
+    "voiced_overlap": 1.0,
+    "median_pitch_error_cents": 1.2590760434250114e-07,
+    "technical_pass": true
+  },
+  "old02_normal": {
+    "pair": "old02",
+    "song": "我们的歌",
+    "kind": "normal",
+    "split": "train",
+    "source": "test_dataset\\f1_dataset_v2\\A_thin\\self\\wav\\我们的歌正常版.wav",
+    "source_sha256": "ced2ec03981059267deccafbdfb3747c691492d493393c036544df4ffa46dff4",
+    "output": "old02_normal.wav",
+    "output_sha256": "124cdd6e86f8fc8bbf89d94bc6dc3de1e90c57f9fb69ec6c435d4d38fcbcb61b",
+    "rate": 48000,
+    "samples": 673536,
+    "channels": 1,
+    "codec": "pcm_s16le",
+    "decoded_minus_declared_samples": 0,
+    "source_clipped_channel_samples": 0,
+    "downmix_energy_db": 0.0,
+    "before": {
+      "lufs": -17.5,
+      "true_peak_dbtp": -4.4
+    },
+    "gain_db": -5.5,
+    "after": {
+      "lufs": -23.0,
+      "true_peak_dbtp": -9.9
+    },
+    "voiced_overlap": 1.0,
+    "median_pitch_error_cents": 5.748051989939995e-08,
+    "technical_pass": true
+  },
+  "old03_thin": {
+    "pair": "old03",
+    "song": "雅俗共赏",
+    "kind": "thin",
+    "split": "train",
+    "source": "test_dataset\\f1_dataset_v2\\A_thin\\self\\wav\\雅俗共赏-清唱版.wav",
+    "source_sha256": "a9fad650bd690d4826a55e7ac69fed87569aa9e73896413611d75a70a135b401",
+    "output": "old03_thin.wav",
+    "output_sha256": "3ef1bc7dee7fb14f817e6df13b9a4f6c53bc93884ca2d874c88e098a9f2a0871",
+    "rate": 48000,
+    "samples": 720000,
+    "channels": 1,
+    "codec": "pcm_s16le",
+    "decoded_minus_declared_samples": 0,
+    "source_clipped_channel_samples": 0,
+    "downmix_energy_db": 0.0,
+    "before": {
+      "lufs": -20.1,
+      "true_peak_dbtp": -5.9
+    },
+    "gain_db": -2.8999999999999986,
+    "after": {
+      "lufs": -23.0,
+      "true_peak_dbtp": -8.8
+    },
+    "voiced_overlap": 1.0,
+    "median_pitch_error_cents": 8.29897999210516e-08,
+    "technical_pass": true
+  },
+  "old03_normal": {
+    "pair": "old03",
+    "song": "雅俗共赏",
+    "kind": "normal",
+    "split": "train",
+    "source": "test_dataset\\f1_dataset_v2\\A_thin\\self\\wav\\雅俗共赏-正常版.wav",
+    "source_sha256": "4a20ddbbd7cf56e3da809e1e5c7a351d3a42c990f698f2e20c972392a3b83eae",
+    "output": "old03_normal.wav",
+    "output_sha256": "32964c08189eef08471857a60e94050346939f7b0cff400206612d63301ca5be",
+    "rate": 48000,
+    "samples": 720000,
+    "channels": 1,
+    "codec": "pcm_s16le",
+    "decoded_minus_declared_samples": 0,
+    "source_clipped_channel_samples": 0,
+    "downmix_energy_db": 0.0,
+    "before": {
+      "lufs": -17.2,
+      "true_peak_dbtp": -4.7
+    },
+    "gain_db": -5.800000000000001,
+    "after": {
+      "lufs": -23.0,
+      "true_peak_dbtp": -10.5
+    },
+    "voiced_overlap": 1.0,
+    "median_pitch_error_cents": 6.564664545294363e-08,
+    "technical_pass": true
+  },
+  "old04_thin": {
+    "pair": "old04",
+    "song": "因为刚好遇见你",
+    "kind": "thin",
+    "split": "train",
+    "source": "test_dataset\\f1_dataset_v2\\A_thin\\self\\wav\\因为刚好遇见你-清唱版.wav",
+    "source_sha256": "ca7da7dde00afa28489f1ae6c6ce4f2e95f03766d33aa42458f2a41099901ce0",
+    "output": "old04_thin.wav",
+    "output_sha256": "9aabad8715a7bdc3d0dfd6fcfb50919e6dd3500c6737301e665c8b02995eb94e",
+    "rate": 48000,
+    "samples": 653312,
+    "channels": 1,
+    "codec": "pcm_s16le",
+    "decoded_minus_declared_samples": 0,
+    "source_clipped_channel_samples": 0,
+    "downmix_energy_db": 0.0,
+    "before": {
+      "lufs": -20.5,
+      "true_peak_dbtp": -6.2
+    },
+    "gain_db": -2.5,
+    "after": {
+      "lufs": -23.0,
+      "true_peak_dbtp": -8.7
+    },
+    "voiced_overlap": 1.0,
+    "median_pitch_error_cents": 9.8562850325834e-08,
+    "technical_pass": true
+  },
+  "old04_normal": {
+    "pair": "old04",
+    "song": "因为刚好遇见你",
+    "kind": "normal",
+    "split": "train",
+    "source": "test_dataset\\f1_dataset_v2\\A_thin\\self\\wav\\因为刚好遇见你-原版.wav",
+    "source_sha256": "3103b758271c657008d544ddd6f4cb89b01a39c5ad59d1ae854f8ee0f6ce2b00",
+    "output": "old04_normal.wav",
+    "output_sha256": "e6ac6ed04869cdae4d8664e64a9fd8dfcfb0a790b39e80f376fe63b47c5160b1",
+    "rate": 48000,
+    "samples": 670656,
+    "channels": 1,
+    "codec": "pcm_s16le",
+    "decoded_minus_declared_samples": 0,
+    "source_clipped_channel_samples": 0,
+    "downmix_energy_db": 0.0,
+    "before": {
+      "lufs": -15.4,
+      "true_peak_dbtp": -2.2
+    },
+    "gain_db": -7.6,
+    "after": {
+      "lufs": -23.0,
+      "true_peak_dbtp": -9.8
+    },
+    "voiced_overlap": 1.0,
+    "median_pitch_error_cents": 7.497720844185096e-08,
+    "technical_pass": true
+  },
+  "new_传奇01_normal": {
+    "pair": "new_传奇01",
+    "song": "传奇",
+    "kind": "normal",
+    "split": "test",
+    "source": "test_dataset\\my_singing\\recordings_2026-11-18_phone_m4a\\传奇01-正常.m4a",
+    "source_sha256": "0b574c70f9b39f0886997cc0eb535f972af5ed24c968b3c390ae3ec953378a82",
+    "output": "new_传奇01_normal.wav",
+    "output_sha256": "e0db448545ba18275c83121ddde263e3bcb330f74babfe452740f048eb8265d2",
+    "rate": 48000,
+    "samples": 641856,
+    "channels": 2,
+    "codec": "aac",
+    "decoded_minus_declared_samples": -320,
+    "source_clipped_channel_samples": 0,
+    "downmix_energy_db": -0.25125272325221276,
+    "before": {
+      "lufs": -16.7,
+      "true_peak_dbtp": -3.4
+    },
+    "gain_db": -6.300000000000001,
+    "after": {
+      "lufs": -23.0,
+      "true_peak_dbtp": -9.7
+    },
+    "voiced_overlap": 1.0,
+    "median_pitch_error_cents": 8.340464319189778e-08,
+    "technical_pass": true
+  },
+  "new_传奇01_thin": {
+    "pair": "new_传奇01",
+    "song": "传奇",
+    "kind": "thin",
+    "split": "test",
+    "source": "test_dataset\\my_singing\\recordings_2026-11-18_phone_m4a\\传奇01-薄音.m4a",
+    "source_sha256": "a15e822a5f6882c5011781c2611da02f8778923b6807230e60fcd23fecdf8382",
+    "output": "new_传奇01_thin.wav",
+    "output_sha256": "78b71309c5de9ef1bf6df08e10e004e0652d3594e6c6c1266267be1b8bfdafe3",
+    "rate": 48000,
+    "samples": 650240,
+    "channels": 2,
+    "codec": "aac",
+    "decoded_minus_declared_samples": -1536,
+    "source_clipped_channel_samples": 0,
+    "downmix_energy_db": -0.4888576945618334,
+    "before": {
+      "lufs": -18.6,
+      "true_peak_dbtp": -5.4
+    },
+    "gain_db": -4.399999999999999,
+    "after": {
+      "lufs": -23.0,
+      "true_peak_dbtp": -9.8
+    },
+    "voiced_overlap": 1.0,
+    "median_pitch_error_cents": 1.1846896086353809e-07,
+    "technical_pass": true
+  },
+  "new_传奇02_normal": {
+    "pair": "new_传奇02",
+    "song": "传奇",
+    "kind": "normal",
+    "split": "test",
+    "source": "test_dataset\\my_singing\\recordings_2026-11-18_phone_m4a\\传奇02-正常.m4a",
+    "source_sha256": "deaa8919a6d46d1426eaa2f6823186cae9351faa20ae13acd08f121d5b45e713",
+    "output": "new_传奇02_normal.wav",
+    "output_sha256": "33b9e9552b1f2172df0055efc4ef262324e8ddfd5e864e449bd07ce801dc2271",
+    "rate": 48000,
+    "samples": 639936,
+    "channels": 2,
+    "codec": "aac",
+    "decoded_minus_declared_samples": -448,
+    "source_clipped_channel_samples": 0,
+    "downmix_energy_db": -0.38692843805972177,
+    "before": {
+      "lufs": -17.6,
+      "true_peak_dbtp": -3.6
+    },
+    "gain_db": -5.399999999999999,
+    "after": {
+      "lufs": -23.0,
+      "true_peak_dbtp": -9.0
+    },
+    "voiced_overlap": 1.0,
+    "median_pitch_error_cents": 9.638029041525442e-08,
+    "technical_pass": true
+  },
+  "new_传奇02_thin": {
+    "pair": "new_传奇02",
+    "song": "传奇",
+    "kind": "thin",
+    "split": "test",
+    "source": "test_dataset\\my_singing\\recordings_2026-11-18_phone_m4a\\传奇02-薄音.m4a",
+    "source_sha256": "7d37fa2780cffe742e918e255a7bd974548fc97508dca1a6bc35a159e2e7641c",
+    "output": "new_传奇02_thin.wav",
+    "output_sha256": "69f63ce58dec4545a52ac88bd503d55fda0344bd329ccc7cc69ac3adcfdfa51d",
+    "rate": 48000,
+    "samples": 638976,
+    "channels": 2,
+    "codec": "aac",
+    "decoded_minus_declared_samples": -1024,
+    "source_clipped_channel_samples": 0,
+    "downmix_energy_db": -0.26063731159287734,
+    "before": {
+      "lufs": -19.1,
+      "true_peak_dbtp": -5.2
+    },
+    "gain_db": -3.8999999999999986,
+    "after": {
+      "lufs": -23.0,
+      "true_peak_dbtp": -9.1
+    },
+    "voiced_overlap": 1.0,
+    "median_pitch_error_cents": 1.671050995355472e-07,
+    "technical_pass": true
+  },
+  "new_因为刚好遇见你01_normal": {
+    "pair": "new_因为刚好遇见你01",
+    "song": "因为刚好遇见你",
+    "kind": "normal",
+    "split": "train",
+    "source": "test_dataset\\my_singing\\recordings_2026-11-18_phone_m4a\\因为刚好遇见你01-正常.m4a",
+    "source_sha256": "4126876c55fd4de500333bc2e186c6db90071e3ee90d55d438bfcb5a27c22388",
+    "output": "new_因为刚好遇见你01_normal.wav",
+    "output_sha256": "a7766e57f85e6d3bd92ec371804702245ef569edf45c14c596344b66464087cc",
+    "rate": 48000,
+    "samples": 677888,
+    "channels": 2,
+    "codec": "aac",
+    "decoded_minus_declared_samples": -1408,
+    "source_clipped_channel_samples": 0,
+    "downmix_energy_db": -0.18187289437320336,
+    "before": {
+      "lufs": -18.6,
+      "true_peak_dbtp": -5.1
+    },
+    "gain_db": -4.399999999999999,
+    "after": {
+      "lufs": -23.0,
+      "true_peak_dbtp": -9.5
+    },
+    "voiced_overlap": 1.0,
+    "median_pitch_error_cents": 6.0199909057701e-08,
+    "technical_pass": true
+  },
+  "new_因为刚好遇见你01_thin": {
+    "pair": "new_因为刚好遇见你01",
+    "song": "因为刚好遇见你",
+    "kind": "thin",
+    "split": "train",
+    "source": "test_dataset\\my_singing\\recordings_2026-11-18_phone_m4a\\因为刚好遇见你01-薄音.m4a",
+    "source_sha256": "cd1236edccb5bbfcc719a288ba824f59629c3475745806777c47681e4b5ed5f7",
+    "output": "new_因为刚好遇见你01_thin.wav",
+    "output_sha256": "454d11dfc60018b705e84db4e9527d10d4d3948299a1a7e4ebaada520a773f97",
+    "rate": 48000,
+    "samples": 671616,
+    "channels": 2,
+    "codec": "aac",
+    "decoded_minus_declared_samples": -384,
+    "source_clipped_channel_samples": 0,
+    "downmix_energy_db": -0.295066858778958,
+    "before": {
+      "lufs": -19.5,
+      "true_peak_dbtp": -5.5
+    },
+    "gain_db": -3.5,
+    "after": {
+      "lufs": -23.0,
+      "true_peak_dbtp": -9.0
+    },
+    "voiced_overlap": 1.0,
+    "median_pitch_error_cents": 1.1585450465645408e-07,
+    "technical_pass": true
+  },
+  "new_因为刚好遇见你02_normal": {
+    "pair": "new_因为刚好遇见你02",
+    "song": "因为刚好遇见你",
+    "kind": "normal",
+    "split": "train",
+    "source": "test_dataset\\my_singing\\recordings_2026-11-18_phone_m4a\\因为刚好遇见你02-正常.m4a",
+    "source_sha256": "849339880b248a38984eeecbc9744e88b7bc1c7f92c5349c9aec25ce5416d302",
+    "output": "new_因为刚好遇见你02_normal.wav",
+    "output_sha256": "a82300503eb0fe014f76f9ab9ec56274f260db5f4236162ee1dc38a9f28d363e",
+    "rate": 48000,
+    "samples": 686976,
+    "channels": 2,
+    "codec": "aac",
+    "decoded_minus_declared_samples": -384,
+    "source_clipped_channel_samples": 0,
+    "downmix_energy_db": -0.4875638191261319,
+    "before": {
+      "lufs": -16.3,
+      "true_peak_dbtp": -2.1
+    },
+    "gain_db": -6.699999999999999,
+    "after": {
+      "lufs": -23.0,
+      "true_peak_dbtp": -8.8
+    },
+    "voiced_overlap": 1.0,
+    "median_pitch_error_cents": 6.222853699000552e-08,
+    "technical_pass": true
+  },
+  "new_因为刚好遇见你02_thin": {
+    "pair": "new_因为刚好遇见你02",
+    "song": "因为刚好遇见你",
+    "kind": "thin",
+    "split": "train",
+    "source": "test_dataset\\my_singing\\recordings_2026-11-18_phone_m4a\\因为刚好遇见你02-薄音.m4a",
+    "source_sha256": "c64496fe062b1669f1f9ab86e3767fd5922413fa70b8146ab53467b5a7d510c0",
+    "output": "new_因为刚好遇见你02_thin.wav",
+    "output_sha256": "a45f568e6417b9a6fcc4e797841f707d5e73a2e45b360fde47379911c1895f1c",
+    "rate": 48000,
+    "samples": 666624,
+    "channels": 2,
+    "codec": "aac",
+    "decoded_minus_declared_samples": -1408,
+    "source_clipped_channel_samples": 0,
+    "downmix_energy_db": -0.44041124429924855,
+    "before": {
+      "lufs": -17.8,
+      "true_peak_dbtp": -4.7
+    },
+    "gain_db": -5.199999999999999,
+    "after": {
+      "lufs": -23.0,
+      "true_peak_dbtp": -9.9
+    },
+    "voiced_overlap": 1.0,
+    "median_pitch_error_cents": 1.464607635170978e-07,
+    "technical_pass": true
+  },
+  "new_因为刚好遇见你03_normal": {
+    "pair": "new_因为刚好遇见你03",
+    "song": "因为刚好遇见你",
+    "kind": "normal",
+    "split": "train",
+    "source": "test_dataset\\my_singing\\recordings_2026-11-18_phone_m4a\\因为刚好遇见你03-正常.m4a",
+    "source_sha256": "b19c9c105fc865656f4e506ce3fb3c08f268251c3fc3f6bdffbb0a9d319e1714",
+    "output": "new_因为刚好遇见你03_normal.wav",
+    "output_sha256": "d240b836af37567874ac3a1647b04e3aecdf1d52a7b2b5c001af1e76a0350f1c",
+    "rate": 48000,
+    "samples": 393216,
+    "channels": 2,
+    "codec": "aac",
+    "decoded_minus_declared_samples": -1024,
+    "source_clipped_channel_samples": 0,
+    "downmix_energy_db": -0.5013895333412964,
+    "before": {
+      "lufs": -15.2,
+      "true_peak_dbtp": -1.7
+    },
+    "gain_db": -7.800000000000001,
+    "after": {
+      "lufs": -23.0,
+      "true_peak_dbtp": -9.5
+    },
+    "voiced_overlap": 1.0,
+    "median_pitch_error_cents": 5.4615384215139784e-08,
+    "technical_pass": true
+  },
+  "new_因为刚好遇见你03_thin": {
+    "pair": "new_因为刚好遇见你03",
+    "song": "因为刚好遇见你",
+    "kind": "thin",
+    "split": "train",
+    "source": "test_dataset\\my_singing\\recordings_2026-11-18_phone_m4a\\因为刚好遇见你03-薄音.m4a",
+    "source_sha256": "212b3a3025214f471c8c6e17bafe340df9308abf14c4e042cbe16d6cd47c5759",
+    "output": "new_因为刚好遇见你03_thin.wav",
+    "output_sha256": "c147592d691bdc1253a90f9a67667ac11d6d8d71568df915b8575d86353aa879",
+    "rate": 48000,
+    "samples": 385024,
+    "channels": 2,
+    "codec": "aac",
+    "decoded_minus_declared_samples": -512,
+    "source_clipped_channel_samples": 0,
+    "downmix_energy_db": -0.6146375932059901,
+    "before": {
+      "lufs": -18.2,
+      "true_peak_dbtp": -3.3
+    },
+    "gain_db": -4.800000000000001,
+    "after": {
+      "lufs": -23.0,
+      "true_peak_dbtp": -8.1
+    },
+    "voiced_overlap": 1.0,
+    "median_pitch_error_cents": 1.2729765330732334e-07,
+    "technical_pass": true
+  },
+  "new_因为刚好遇见你04_normal": {
+    "pair": "new_因为刚好遇见你04",
+    "song": "因为刚好遇见你",
+    "kind": "normal",
+    "split": "train",
+    "source": "test_dataset\\my_singing\\recordings_2026-11-18_phone_m4a\\因为刚好遇见你04-正常.m4a",
+    "source_sha256": "b6eeaa28cdb9ff2f41037d49816b0e644d5c2a12ff850b38c14c2b258cf48944",
+    "output": "new_因为刚好遇见你04_normal.wav",
+    "output_sha256": "8ee4ce1aafd01fea6929d053a78b3bf1b40395dc782dee68322fa18545ae4094",
+    "rate": 48000,
+    "samples": 355328,
+    "channels": 2,
+    "codec": "aac",
+    "decoded_minus_declared_samples": -1408,
+    "source_clipped_channel_samples": 0,
+    "downmix_energy_db": -0.4168762824610594,
+    "before": {
+      "lufs": -14.6,
+      "true_peak_dbtp": -2.6
+    },
+    "gain_db": -8.4,
+    "after": {
+      "lufs": -23.0,
+      "true_peak_dbtp": -11.0
+    },
+    "voiced_overlap": 1.0,
+    "median_pitch_error_cents": 5.690412763215136e-08,
+    "technical_pass": true
+  },
+  "new_因为刚好遇见你04_thin": {
+    "pair": "new_因为刚好遇见你04",
+    "song": "因为刚好遇见你",
+    "kind": "thin",
+    "split": "train",
+    "source": "test_dataset\\my_singing\\recordings_2026-11-18_phone_m4a\\因为刚好遇见你04-薄音.m4a",
+    "source_sha256": "4a4667fac993269417a173c6dad19276a91ee5d50f83cf7106b5f52ff7057699",
+    "output": "new_因为刚好遇见你04_thin.wav",
+    "output_sha256": "be7164f9ac53a55466164762b3c78078b045cecaa8a6771563cb4557eeae2c87",
+    "rate": 48000,
+    "samples": 356352,
+    "channels": 2,
+    "codec": "aac",
+    "decoded_minus_declared_samples": -1792,
+    "source_clipped_channel_samples": 0,
+    "downmix_energy_db": -0.4413065061435927,
+    "before": {
+      "lufs": -17.3,
+      "true_peak_dbtp": -5.4
+    },
+    "gain_db": -5.699999999999999,
+    "after": {
+      "lufs": -23.0,
+      "true_peak_dbtp": -11.1
+    },
+    "voiced_overlap": 1.0,
+    "median_pitch_error_cents": 1.0908752301475033e-07,
+    "technical_pass": true
+  },
+  "new_因为刚好遇见你05_normal": {
+    "pair": "new_因为刚好遇见你05",
+    "song": "因为刚好遇见你",
+    "kind": "normal",
+    "split": "train",
+    "source": "test_dataset\\my_singing\\recordings_2026-11-18_phone_m4a\\因为刚好遇见你05-正常.m4a",
+    "source_sha256": "c215323426ec27e83de77f66ab3cebcc537fffbbb1e16c04ba5afad964e38004",
+    "output": "new_因为刚好遇见你05_normal.wav",
+    "output_sha256": "ff2bbb0bd333d6b072a827493671c9426d4839c845c02c72b262a0a475832033",
+    "rate": 48000,
+    "samples": 357376,
+    "channels": 2,
+    "codec": "aac",
+    "decoded_minus_declared_samples": -1664,
+    "source_clipped_channel_samples": 0,
+    "downmix_energy_db": -0.673797530992098,
+    "before": {
+      "lufs": -16.4,
+      "true_peak_dbtp": -3.0
+    },
+    "gain_db": -6.600000000000001,
+    "after": {
+      "lufs": -23.0,
+      "true_peak_dbtp": -9.6
+    },
+    "voiced_overlap": 1.0,
+    "median_pitch_error_cents": 5.8593542462404e-08,
+    "technical_pass": true
+  },
+  "new_因为刚好遇见你05_thin": {
+    "pair": "new_因为刚好遇见你05",
+    "song": "因为刚好遇见你",
+    "kind": "thin",
+    "split": "train",
+    "source": "test_dataset\\my_singing\\recordings_2026-11-18_phone_m4a\\因为刚好遇见你05-薄音.m4a",
+    "source_sha256": "9231e0422537fed57b0b06ddc8f8ca08230ac1839590a8c9c37b12455c26476e",
+    "output": "new_因为刚好遇见你05_thin.wav",
+    "output_sha256": "46fc0ef156023db972a9070ff8ea3fdac7967115b899ae95ea30f6718432b786",
+    "rate": 48000,
+    "samples": 370688,
+    "channels": 2,
+    "codec": "aac",
+    "decoded_minus_declared_samples": -1408,
+    "source_clipped_channel_samples": 0,
+    "downmix_energy_db": -0.6832264964541189,
+    "before": {
+      "lufs": -17.3,
+      "true_peak_dbtp": -4.8
+    },
+    "gain_db": -5.699999999999999,
+    "after": {
+      "lufs": -23.0,
+      "true_peak_dbtp": -10.5
+    },
+    "voiced_overlap": 1.0,
+    "median_pitch_error_cents": 1.0865846888918895e-07,
+    "technical_pass": true
+  },
+  "new_因为刚好遇见你06_normal": {
+    "pair": "new_因为刚好遇见你06",
+    "song": "因为刚好遇见你",
+    "kind": "normal",
+    "split": "train",
+    "source": "test_dataset\\my_singing\\recordings_2026-11-18_phone_m4a\\因为刚好遇见你06-正常.m4a",
+    "source_sha256": "2469903c4e1c1922436810f1147d435226c24f67e4761b2ebcab18f6ed985db6",
+    "output": "new_因为刚好遇见你06_normal.wav",
+    "output_sha256": "47d9b35c3daab49bcea11202d59a2f1a8c26307c391a5ec209aca4d8cdfe578c",
+    "rate": 48000,
+    "samples": 350016,
+    "channels": 2,
+    "codec": "aac",
+    "decoded_minus_declared_samples": -320,
+    "source_clipped_channel_samples": 0,
+    "downmix_energy_db": -0.29812721274730436,
+    "before": {
+      "lufs": -15.7,
+      "true_peak_dbtp": -2.1
+    },
+    "gain_db": -7.300000000000001,
+    "after": {
+      "lufs": -23.0,
+      "true_peak_dbtp": -9.4
+    },
+    "voiced_overlap": 1.0,
+    "median_pitch_error_cents": 5.4056272347224876e-08,
+    "technical_pass": true
+  },
+  "new_因为刚好遇见你06_thin": {
+    "pair": "new_因为刚好遇见你06",
+    "song": "因为刚好遇见你",
+    "kind": "thin",
+    "split": "train",
+    "source": "test_dataset\\my_singing\\recordings_2026-11-18_phone_m4a\\因为刚好遇见你06-薄音.m4a",
+    "source_sha256": "7de39c0bb6f0248535d7dc47f09cad3b92bac1e4d1fc21e38f29976b8b1c3b1c",
+    "output": "new_因为刚好遇见你06_thin.wav",
+    "output_sha256": "87353dc12c804176ab5d0ebc52306dabf3c2ca0c2cd40401a09fc6036ea783ab",
+    "rate": 48000,
+    "samples": 388096,
+    "channels": 2,
+    "codec": "aac",
+    "decoded_minus_declared_samples": -1664,
+    "source_clipped_channel_samples": 0,
+    "downmix_energy_db": -0.25653392057136226,
+    "before": {
+      "lufs": -17.0,
+      "true_peak_dbtp": -2.9
+    },
+    "gain_db": -6.0,
+    "after": {
+      "lufs": -23.0,
+      "true_peak_dbtp": -8.9
+    },
+    "voiced_overlap": 1.0,
+    "median_pitch_error_cents": 1.2501823221100494e-07,
+    "technical_pass": true
+  },
+  "new_岁月神偷01_normal": {
+    "pair": "new_岁月神偷01",
+    "song": "岁月神偷",
+    "kind": "normal",
+    "split": "validation",
+    "source": "test_dataset\\my_singing\\recordings_2026-11-18_phone_m4a\\岁月神偷01-正常.m4a",
+    "source_sha256": "457df317d89e3ccf4de3444f982aafc09479b863d5eb1c9aa860c9dbd3822a8f",
+    "output": "new_岁月神偷01_normal.wav",
+    "output_sha256": "dfa09d0785e550639cbfd2eaf4b02f6295d37af7719d21b34bd3d3b4be040142",
+    "rate": 48000,
+    "samples": 452608,
+    "channels": 2,
+    "codec": "aac",
+    "decoded_minus_declared_samples": -1280,
+    "source_clipped_channel_samples": 0,
+    "downmix_energy_db": -0.43562010744151136,
+    "before": {
+      "lufs": -15.7,
+      "true_peak_dbtp": -2.6
+    },
+    "gain_db": -7.300000000000001,
+    "after": {
+      "lufs": -23.0,
+      "true_peak_dbtp": -9.9
+    },
+    "voiced_overlap": 1.0,
+    "median_pitch_error_cents": 8.117956440401031e-08,
+    "technical_pass": true
+  },
+  "new_岁月神偷01_thin": {
+    "pair": "new_岁月神偷01",
+    "song": "岁月神偷",
+    "kind": "thin",
+    "split": "validation",
+    "source": "test_dataset\\my_singing\\recordings_2026-11-18_phone_m4a\\岁月神偷01-薄音.m4a",
+    "source_sha256": "aa6be704024cfe450aba8792984c919352875efbe16d38304f15260b683f64c2",
+    "output": "new_岁月神偷01_thin.wav",
+    "output_sha256": "df6a83d8db3d57eac28c020bc37d06892c6f8c43dfabda8ffe409d316f249ef3",
+    "rate": 48000,
+    "samples": 470016,
+    "channels": 2,
+    "codec": "aac",
+    "decoded_minus_declared_samples": -1024,
+    "source_clipped_channel_samples": 1,
+    "downmix_energy_db": -0.31072046226428185,
+    "before": {
+      "lufs": -18.2,
+      "true_peak_dbtp": -5.9
+    },
+    "gain_db": -4.800000000000001,
+    "after": {
+      "lufs": -23.0,
+      "true_peak_dbtp": -10.7
+    },
+    "voiced_overlap": 1.0,
+    "median_pitch_error_cents": 1.0254478866045247e-07,
+    "technical_pass": true
+  },
+  "new_若把你01_normal": {
+    "pair": "new_若把你01",
+    "song": "若把你",
+    "kind": "normal",
+    "split": "train",
+    "source": "test_dataset\\my_singing\\recordings_2026-11-18_phone_m4a\\若把你01-正常.m4a",
+    "source_sha256": "6c52b442462a24cb037169d0766d784921c6a2c308d48cad2012ec3f817710a7",
+    "output": "new_若把你01_normal.wav",
+    "output_sha256": "2ab25e4f2e92b02c9028795a205aab99f2f2c433f23a5b78771cc12fd9499423",
+    "rate": 48000,
+    "samples": 403456,
+    "channels": 2,
+    "codec": "aac",
+    "decoded_minus_declared_samples": -1664,
+    "source_clipped_channel_samples": 0,
+    "downmix_energy_db": -0.8590675450180891,
+    "before": {
+      "lufs": -19.1,
+      "true_peak_dbtp": -3.4
+    },
+    "gain_db": -3.8999999999999986,
+    "after": {
+      "lufs": -23.0,
+      "true_peak_dbtp": -7.3
+    },
+    "voiced_overlap": 1.0,
+    "median_pitch_error_cents": 6.273126018641051e-08,
+    "technical_pass": true
+  },
+  "new_若把你01_thin": {
+    "pair": "new_若把你01",
+    "song": "若把你",
+    "kind": "thin",
+    "split": "train",
+    "source": "test_dataset\\my_singing\\recordings_2026-11-18_phone_m4a\\若把你01-薄音.m4a",
+    "source_sha256": "df275cd3c13da8be9e31aca14eff2e6deb0cf425730ce717c869fb1fbc2206a7",
+    "output": "new_若把你01_thin.wav",
+    "output_sha256": "dee8e71acab8464a0f32742219cc82527c71a3c32d8031a02507e80eb81c4b62",
+    "rate": 48000,
+    "samples": 409536,
+    "channels": 2,
+    "codec": "aac",
+    "decoded_minus_declared_samples": -448,
+    "source_clipped_channel_samples": 0,
+    "downmix_energy_db": -0.5272968738779803,
+    "before": {
+      "lufs": -22.0,
+      "true_peak_dbtp": -3.7
+    },
+    "gain_db": -1.0,
+    "after": {
+      "lufs": -23.0,
+      "true_peak_dbtp": -4.7
+    },
+    "voiced_overlap": 1.0,
+    "median_pitch_error_cents": 8.868278200679924e-08,
+    "technical_pass": true
+  },
+  "new_若把你02_normal": {
+    "pair": "new_若把你02",
+    "song": "若把你",
+    "kind": "normal",
+    "split": "train",
+    "source": "test_dataset\\my_singing\\recordings_2026-11-18_phone_m4a\\若把你02-正常.m4a",
+    "source_sha256": "6ce6f95d0f6079e4f42d27a4bd2c1efb19f92203d80fb38d0ef6f3154c9b7231",
+    "output": "new_若把你02_normal.wav",
+    "output_sha256": "4e152185404b7b1e070dc1bd7e6827d549ba347e20b50347a599bcd6ff69c372",
+    "rate": 48000,
+    "samples": 510976,
+    "channels": 2,
+    "codec": "aac",
+    "decoded_minus_declared_samples": -1664,
+    "source_clipped_channel_samples": 0,
+    "downmix_energy_db": -0.7728599336394643,
+    "before": {
+      "lufs": -15.0,
+      "true_peak_dbtp": -2.7
+    },
+    "gain_db": -8.0,
+    "after": {
+      "lufs": -23.0,
+      "true_peak_dbtp": -10.7
+    },
+    "voiced_overlap": 1.0,
+    "median_pitch_error_cents": 7.431435733451508e-08,
+    "technical_pass": true
+  },
+  "new_若把你02_thin": {
+    "pair": "new_若把你02",
+    "song": "若把你",
+    "kind": "thin",
+    "split": "train",
+    "source": "test_dataset\\my_singing\\recordings_2026-11-18_phone_m4a\\若把你02-薄音.m4a",
+    "source_sha256": "e4ac8b4f2f7df3ea54f72e359d5a611d48534b7556cc3daf99e13f451c09474b",
+    "output": "new_若把你02_thin.wav",
+    "output_sha256": "0573d8ed79dd2df249a1c4fb85c4d65fc5181db991001a753adfcac2cc3e1a08",
+    "rate": 48000,
+    "samples": 512000,
+    "channels": 2,
+    "codec": "aac",
+    "decoded_minus_declared_samples": -1536,
+    "source_clipped_channel_samples": 0,
+    "downmix_energy_db": -0.5014982069748959,
+    "before": {
+      "lufs": -17.2,
+      "true_peak_dbtp": -5.3
+    },
+    "gain_db": -5.800000000000001,
+    "after": {
+      "lufs": -23.0,
+      "true_peak_dbtp": -11.1
+    },
+    "voiced_overlap": 1.0,
+    "median_pitch_error_cents": 1.1405234090489103e-07,
+    "technical_pass": true
+  },
+  "new_若把你03_normal": {
+    "pair": "new_若把你03",
+    "song": "若把你",
+    "kind": "normal",
+    "split": "train",
+    "source": "test_dataset\\my_singing\\recordings_2026-11-18_phone_m4a\\若把你03-正常.m4a",
+    "source_sha256": "cc16b18154443a3c88489efe35272b78670c1bf94b9220dbcbf4d4fbafc35c8d",
+    "output": "new_若把你03_normal.wav",
+    "output_sha256": "f1f90f53a40846cc3768a895001f4a773407c652471fba06cefe5dbe3861a8dc",
+    "rate": 48000,
+    "samples": 492544,
+    "channels": 2,
+    "codec": "aac",
+    "decoded_minus_declared_samples": -512,
+    "source_clipped_channel_samples": 0,
+    "downmix_energy_db": -0.17237987077795655,
+    "before": {
+      "lufs": -13.9,
+      "true_peak_dbtp": -1.3
+    },
+    "gain_db": -9.1,
+    "after": {
+      "lufs": -23.0,
+      "true_peak_dbtp": -10.4
+    },
+    "voiced_overlap": 1.0,
+    "median_pitch_error_cents": 5.6612634580233134e-08,
+    "technical_pass": true
+  },
+  "new_若把你03_thin": {
+    "pair": "new_若把你03",
+    "song": "若把你",
+    "kind": "thin",
+    "split": "train",
+    "source": "test_dataset\\my_singing\\recordings_2026-11-18_phone_m4a\\若把你03-薄音.m4a",
+    "source_sha256": "8cae969534254fb94cebfd07a414b2a268e188f71e9d70274da2936eb44feb41",
+    "output": "new_若把你03_thin.wav",
+    "output_sha256": "6bea27ccda56fe14e036f8f0f6626520ad1c4b95a9c8cd52474723ff95aeca24",
+    "rate": 48000,
+    "samples": 492544,
+    "channels": 2,
+    "codec": "aac",
+    "decoded_minus_declared_samples": -512,
+    "source_clipped_channel_samples": 0,
+    "downmix_energy_db": -0.41909301544433386,
+    "before": {
+      "lufs": -15.5,
+      "true_peak_dbtp": -3.2
+    },
+    "gain_db": -7.5,
+    "after": {
+      "lufs": -23.0,
+      "true_peak_dbtp": -10.7
+    },
+    "voiced_overlap": 1.0,
+    "median_pitch_error_cents": 8.71104930411093e-08,
+    "technical_pass": true
+  },
+  "new_若把你04_normal": {
+    "pair": "new_若把你04",
+    "song": "若把你",
+    "kind": "normal",
+    "split": "train",
+    "source": "test_dataset\\my_singing\\recordings_2026-11-18_phone_m4a\\若把你04-正常.m4a",
+    "source_sha256": "21df8636c8c9ee7a8d2a93e10beae5d5eebd930cf19c2e358ab58b7092e165ff",
+    "output": "new_若把你04_normal.wav",
+    "output_sha256": "08205f05927c479af9870d2771520cf2d11fb82b16453024ddcd757a3d7ce94c",
+    "rate": 48000,
+    "samples": 503616,
+    "channels": 2,
+    "codec": "aac",
+    "decoded_minus_declared_samples": -320,
+    "source_clipped_channel_samples": 0,
+    "downmix_energy_db": -0.4335425567931358,
+    "before": {
+      "lufs": -14.9,
+      "true_peak_dbtp": -1.4
+    },
+    "gain_db": -8.1,
+    "after": {
+      "lufs": -23.0,
+      "true_peak_dbtp": -9.5
+    },
+    "voiced_overlap": 1.0,
+    "median_pitch_error_cents": 5.974879968562163e-08,
+    "technical_pass": true
+  },
+  "new_若把你04_thin": {
+    "pair": "new_若把你04",
+    "song": "若把你",
+    "kind": "thin",
+    "split": "train",
+    "source": "test_dataset\\my_singing\\recordings_2026-11-18_phone_m4a\\若把你04-薄音.m4a",
+    "source_sha256": "36d9a7643fc7e3e5b28dca8618801247a24cfa8f15d8cae369444d890ee85d8b",
+    "output": "new_若把你04_thin.wav",
+    "output_sha256": "115da74390eec60c8288a07e1f7c4acfb6066dfb390077bf972a1ecc59d4042b",
+    "rate": 48000,
+    "samples": 499712,
+    "channels": 2,
+    "codec": "aac",
+    "decoded_minus_declared_samples": -1152,
+    "source_clipped_channel_samples": 0,
+    "downmix_energy_db": -0.4335369865495211,
+    "before": {
+      "lufs": -16.1,
+      "true_peak_dbtp": -3.7
+    },
+    "gain_db": -6.899999999999999,
+    "after": {
+      "lufs": -23.0,
+      "true_peak_dbtp": -10.6
+    },
+    "voiced_overlap": 1.0,
+    "median_pitch_error_cents": 9.933683031704277e-08,
+    "technical_pass": true
+  }
+}

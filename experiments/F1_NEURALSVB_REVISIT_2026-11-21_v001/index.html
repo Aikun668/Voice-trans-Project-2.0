@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>《传奇》NeuralSVB 对照</title>
+<style>
+  body { max-width: 680px; margin: 48px auto; padding: 0 18px; color: #25332e; background: #faf9f5; font: 17px/1.6 system-ui, sans-serif; }
+  button, select, textarea { font: inherit; }
+  button, select { margin: 4px 4px 4px 0; padding: 7px 12px; border: 1px solid #749088; border-radius: 6px; background: white; }
+  button[aria-pressed="true"] { background: #20554b; color: white; }
+  audio, textarea { width: 100%; margin-top: 12px; box-sizing: border-box; }
+  label { display: block; margin-top: 16px; }
+</style>
+<h1>《传奇》NeuralSVB 对照</h1>
+<p>“只是因为在人群中……”这段。戴耳机、固定音量，三条都是 −23 LUFS。正常原音和处理版可在同一位置切换，薄音原音是另一遍演唱，切过去从头播放。</p>
+<div id="versions">
+  <button type="button" data-file="thin_original" data-take="thin" aria-pressed="true">① 薄音原音</button>
+  <button type="button" data-file="normal_original" data-take="normal" aria-pressed="false">② 正常原音</button>
+  <button type="button" data-file="normal_a2p_level" data-take="normal" aria-pressed="false">③ 正常音 · SVB 加音量校准</button>
+</div>
+<audio controls id="player" preload="metadata" src="audio/thin_original.wav"></audio>
+<p id="caption" aria-live="polite">你薄着唱的原音。另附的薄音处理文件用于听故障。</p>
+<label for="vote">③ 比 ② 听起来怎么样？</label>
+<select id="vote"><option>未评</option><option>差别小</option><option>更有力</option><option>更不自然</option><option>听不准</option></select>
+<label for="note">哪个字有变化？</label>
+<textarea id="note" rows="3" placeholder="可填时间点，也可以记薄音处理版哪里有跳变"></textarea>
+<button type="button" id="copy">复制反馈</button>
+<textarea id="result" hidden readonly aria-label="反馈文本"></textarea>
+<p>Agent 不能听音，听感由你判定。</p>
+<script>
+const buttons = [...document.querySelectorAll('#versions button')];
+const player = document.querySelector('#player');
+const caption = document.querySelector('#caption');
+const hint = {
+  thin_original: '你薄着唱的原音。另附的薄音处理文件用于听故障。',
+  normal_original: '你正常唱开的原音。',
+  normal_a2p_level: '用官方权重重建正常音，再按照原音补回局部音量起伏。'
+};
+let active = buttons[0];
+buttons.forEach(button => button.addEventListener('click', () => {
+  if (button === active) return;
+  const at = button.dataset.take === active.dataset.take && !player.ended ? player.currentTime : 0;
+  const playing = !player.paused;
+  active = button;
+  buttons.forEach(item => item.setAttribute('aria-pressed', String(item === button)));
+  caption.textContent = hint[button.dataset.file];
+  player.onloadedmetadata = () => {
+    player.currentTime = Math.min(at, player.duration);
+    if (playing) player.play().catch(() => {});
+  };
+  player.src = `audio/${button.dataset.file}.wav`;
+}));
+document.querySelector('#copy').addEventListener('click', async () => {
+  const result = document.querySelector('#result');
+  const vote = document.querySelector('#vote').value;
+  const note = document.querySelector('#note').value.trim();
+  result.value = `《传奇》NeuralSVB 复跑 v001（官方 200000 步权重）\n③ 比 ②：${vote}\n补充：${note}`;
+  result.hidden = false;
+  try { await navigator.clipboard.writeText(result.value); }
+  catch { result.focus(); result.select(); }
+});
+</script>
+</html>

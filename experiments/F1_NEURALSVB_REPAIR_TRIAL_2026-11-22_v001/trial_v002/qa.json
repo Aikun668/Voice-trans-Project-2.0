@@ -1,0 +1,947 @@
+{
+  "source_pair": "new_因为刚好遇见你05",
+  "clip_s": [
+    2.7,
+    3.9
+  ],
+  "user_mark_s": [
+    3.067,
+    3.485
+  ],
+  "sample_rate": 48000,
+  "clip_samples": [
+    129600,
+    187200
+  ],
+  "target_lufs": -23.0,
+  "original_svb_baseline_is_diagnostic": true,
+  "analysis": {
+    "f0_input_evidence": {
+      "bandpass_floor_hz": 230,
+      "checked_frames": 65,
+      "changed_over_half_semitone": 40,
+      "selected_time_s": [
+        3.0708390022675736,
+        3.4481632653061225
+      ],
+      "median_old_hz": 118.15902728413953,
+      "median_trial_hz": 353.1852984146133,
+      "frames": [
+        [
+          3.07084,
+          350.27,
+          349.99,
+          0.994
+        ],
+        [
+          3.07664,
+          350.27,
+          350.36,
+          0.995
+        ],
+        [
+          3.08245,
+          349.92,
+          349.82,
+          0.998
+        ],
+        [
+          3.08825,
+          349.92,
+          349.75,
+          0.997
+        ],
+        [
+          3.09406,
+          350.1,
+          349.1,
+          0.996
+        ],
+        [
+          3.09986,
+          350.1,
+          350.36,
+          1.0
+        ],
+        [
+          3.10567,
+          354.88,
+          354.67,
+          0.994
+        ],
+        [
+          3.11147,
+          354.88,
+          354.67,
+          0.994
+        ],
+        [
+          3.11728,
+          356.81,
+          357.31,
+          0.993
+        ],
+        [
+          3.12308,
+          356.81,
+          356.61,
+          0.973
+        ],
+        [
+          3.12889,
+          355.52,
+          354.98,
+          0.988
+        ],
+        [
+          3.13469,
+          355.52,
+          354.98,
+          0.988
+        ],
+        [
+          3.1405,
+          354.71,
+          354.59,
+          0.995
+        ],
+        [
+          3.1463,
+          354.71,
+          354.91,
+          0.992
+        ],
+        [
+          3.15211,
+          355.15,
+          353.4,
+          0.986
+        ],
+        [
+          3.15791,
+          355.15,
+          353.4,
+          0.986
+        ],
+        [
+          3.16372,
+          354.19,
+          355.05,
+          0.983
+        ],
+        [
+          3.16952,
+          354.19,
+          353.22,
+          0.989
+        ],
+        [
+          3.17533,
+          353.1,
+          353.19,
+          0.968
+        ],
+        [
+          3.18113,
+          244.8,
+          353.19,
+          0.968
+        ],
+        [
+          3.18694,
+          169.71,
+          352.76,
+          0.991
+        ],
+        [
+          3.19274,
+          117.66,
+          353.44,
+          0.986
+        ],
+        [
+          3.19855,
+          117.2,
+          352.35,
+          0.979
+        ],
+        [
+          3.20435,
+          117.2,
+          350.64,
+          0.978
+        ],
+        [
+          3.21016,
+          116.85,
+          350.55,
+          0.983
+        ],
+        [
+          3.21596,
+          116.85,
+          351.4,
+          0.981
+        ],
+        [
+          3.22177,
+          116.62,
+          351.23,
+          0.977
+        ],
+        [
+          3.22757,
+          116.62,
+          348.32,
+          0.983
+        ],
+        [
+          3.23338,
+          116.27,
+          348.07,
+          0.975
+        ],
+        [
+          3.23918,
+          116.27,
+          348.82,
+          0.989
+        ],
+        [
+          3.24499,
+          87.48,
+          351.11,
+          0.973
+        ],
+        [
+          3.25079,
+          87.48,
+          350.99,
+          0.984
+        ],
+        [
+          3.2566,
+          87.7,
+          350.99,
+          0.983
+        ],
+        [
+          3.2624,
+          87.7,
+          350.99,
+          0.983
+        ],
+        [
+          3.26821,
+          88.03,
+          356.27,
+          0.966
+        ],
+        [
+          3.27401,
+          88.03,
+          350.57,
+          0.893
+        ],
+        [
+          3.27982,
+          88.57,
+          357.84,
+          0.932
+        ],
+        [
+          3.28562,
+          88.57,
+          357.84,
+          0.932
+        ],
+        [
+          3.29723,
+          89.71,
+          353.34,
+          0.959
+        ],
+        [
+          3.30304,
+          118.16,
+          355.8,
+          0.998
+        ],
+        [
+          3.30884,
+          118.16,
+          355.8,
+          0.998
+        ],
+        [
+          3.31465,
+          117.2,
+          349.65,
+          0.988
+        ],
+        [
+          3.32045,
+          117.2,
+          349.63,
+          0.987
+        ],
+        [
+          3.32626,
+          116.68,
+          350.28,
+          0.996
+        ],
+        [
+          3.33206,
+          116.68,
+          350.28,
+          0.996
+        ],
+        [
+          3.33787,
+          116.61,
+          350.12,
+          0.996
+        ],
+        [
+          3.34367,
+          116.61,
+          350.5,
+          0.978
+        ],
+        [
+          3.34948,
+          117.21,
+          352.27,
+          0.978
+        ],
+        [
+          3.35528,
+          117.21,
+          352.26,
+          0.991
+        ],
+        [
+          3.36109,
+          117.45,
+          351.74,
+          0.983
+        ],
+        [
+          3.36689,
+          117.45,
+          353.86,
+          0.997
+        ],
+        [
+          3.3727,
+          117.65,
+          353.88,
+          0.974
+        ],
+        [
+          3.3785,
+          117.65,
+          353.66,
+          0.992
+        ],
+        [
+          3.38431,
+          117.63,
+          354.82,
+          0.965
+        ],
+        [
+          3.39011,
+          117.63,
+          356.68,
+          0.991
+        ],
+        [
+          3.39592,
+          118.76,
+          356.9,
+          0.994
+        ],
+        [
+          3.40172,
+          118.76,
+          355.75,
+          0.961
+        ],
+        [
+          3.40753,
+          118.54,
+          355.86,
+          0.984
+        ],
+        [
+          3.41333,
+          118.54,
+          356.91,
+          0.964
+        ],
+        [
+          3.41914,
+          356.41,
+          356.21,
+          0.986
+        ],
+        [
+          3.42494,
+          356.41,
+          355.3,
+          0.984
+        ],
+        [
+          3.43075,
+          355.87,
+          356.71,
+          0.971
+        ],
+        [
+          3.43655,
+          355.87,
+          356.71,
+          0.971
+        ],
+        [
+          3.44236,
+          350.02,
+          349.7,
+          0.973
+        ],
+        [
+          3.44816,
+          350.02,
+          346.03,
+          0.929
+        ]
+      ]
+    },
+    "trial_level_calibration": {
+      "baseline_offset_db": 1.75,
+      "seconds_corrected": 4.34,
+      "max_boost_db": 12.8,
+      "max_cut_db": 6.0
+    },
+    "baseline_max_abs_difference": 1.1897631340416007e-07,
+    "seed": 0,
+    "training_steps": 0
+  },
+  "checks": {
+    "svb": {
+      "params": {},
+      "technical_pass": false,
+      "errors": [
+        "pitch diagnostic changed (manual check required)",
+        "Praat voiced overlap below 95%"
+      ],
+      "pitch": {
+        "comparable_frames": 31,
+        "median_abs_cents": 2.592640399569629,
+        "p95_abs_cents": 1315.3924231295823
+      },
+      "praat": {
+        "voiced_overlap": 0.8695652173913043,
+        "median_cents": 9.688201376877657,
+        "p95_cents": 1203.3604434436293
+      },
+      "delta_rms_db": 2.7982145234537614
+    },
+    "raw": {
+      "params": {},
+      "technical_pass": false,
+      "errors": [
+        "dynamic change / dropout in active singing",
+        "pitch diagnostic changed (manual check required)",
+        "Praat voiced overlap below 95%"
+      ],
+      "pitch": {
+        "comparable_frames": 31,
+        "median_abs_cents": 3.499064530299294,
+        "p95_abs_cents": 1313.8800648312365
+      },
+      "praat": {
+        "voiced_overlap": 0.8709677419354839,
+        "median_cents": 10.039067277015079,
+        "p95_cents": 1203.799205687821
+      },
+      "delta_rms_db": 2.7030044438270915
+    },
+    "vocoder": {
+      "params": {},
+      "technical_pass": false,
+      "errors": [
+        "Praat voiced overlap below 95%"
+      ],
+      "pitch": {
+        "comparable_frames": 32,
+        "median_abs_cents": 4.137451794438563,
+        "p95_abs_cents": 29.844597966286063
+      },
+      "praat": {
+        "voiced_overlap": 0.9101123595505618,
+        "median_cents": 8.730854732114267,
+        "p95_cents": 1217.543559201668
+      },
+      "delta_rms_db": 1.8840139315236617
+    },
+    "pitch_input": {
+      "params": {
+        "category": "pitch_input"
+      },
+      "technical_pass": false,
+      "errors": [
+        "pitch diagnostic changed (manual check required)",
+        "Praat voiced overlap below 95%"
+      ],
+      "pitch": {
+        "comparable_frames": 35,
+        "median_abs_cents": 4.065277395894225,
+        "p95_abs_cents": 1902.8709514715945
+      },
+      "praat": {
+        "voiced_overlap": 0.8804347826086957,
+        "median_cents": 58.07503238190884,
+        "p95_cents": 2287.861984802817
+      },
+      "delta_rms_db": 2.787194119764553
+    },
+    "local_original": {
+      "params": {
+        "category": "local_original",
+        "span_s": [
+          3.067,
+          3.485
+        ],
+        "pad_s": 0.04,
+        "crossfade_s": 0.02,
+        "fraction_of_clip_from_original": 0.43166666666666664
+      },
+      "technical_pass": false,
+      "errors": [
+        "Praat voiced overlap below 95%"
+      ],
+      "pitch": {
+        "comparable_frames": 35,
+        "median_abs_cents": 0.0061604454130215714,
+        "p95_abs_cents": 10.18990524730407
+      },
+      "praat": {
+        "voiced_overlap": 0.9247311827956989,
+        "median_cents": 0.0589597653207079,
+        "p95_cents": 81.73329365751475
+      },
+      "delta_rms_db": -0.4670037206781607
+    },
+    "local_original_wide": {
+      "params": {
+        "category": "local_original",
+        "span_s": [
+          2.98,
+          3.58
+        ],
+        "pad_s": 0.04,
+        "crossfade_s": 0.02,
+        "fraction_of_clip_from_original": 0.5833333333333334
+      },
+      "technical_pass": true,
+      "errors": [],
+      "pitch": {
+        "comparable_frames": 35,
+        "median_abs_cents": 0.0024341160153613403,
+        "p95_abs_cents": 14.774942350516934
+      },
+      "praat": {
+        "voiced_overlap": 0.9772727272727273,
+        "median_cents": 3.6881715459458064e-09,
+        "p95_cents": 17.32598649949948
+      },
+      "delta_rms_db": -1.7885939349469684
+    },
+    "source_colour": {
+      "params": {
+        "category": "source_colour",
+        "strength": 0.8,
+        "max_gain_db": 4.5,
+        "measured_max_gain_db": 4.500000000000001,
+        "active_frames": 487,
+        "band_edges_hz": [
+          250.0,
+          430.0,
+          680.0,
+          1050.0,
+          1600.0,
+          2500.0,
+          3900.0,
+          5800.0,
+          8000.0
+        ]
+      },
+      "technical_pass": true,
+      "errors": [],
+      "pitch": {
+        "comparable_frames": 34,
+        "median_abs_cents": 0.23585293451049344,
+        "p95_abs_cents": 1.7281310701007686
+      },
+      "praat": {
+        "voiced_overlap": 1.0,
+        "median_cents": 0.24352056533984978,
+        "p95_cents": 1.987827431031597
+      },
+      "delta_rms_db": -23.23785592517689
+    },
+    "source_colour_mild": {
+      "params": {
+        "category": "source_colour",
+        "strength": 0.4,
+        "max_gain_db": 2.5,
+        "measured_max_gain_db": 2.5000000000000004,
+        "active_frames": 487,
+        "band_edges_hz": [
+          250.0,
+          430.0,
+          680.0,
+          1050.0,
+          1600.0,
+          2500.0,
+          3900.0,
+          5800.0,
+          8000.0
+        ]
+      },
+      "technical_pass": true,
+      "errors": [],
+      "pitch": {
+        "comparable_frames": 34,
+        "median_abs_cents": 0.11837512052492752,
+        "p95_abs_cents": 0.9258315600877663
+      },
+      "praat": {
+        "voiced_overlap": 1.0,
+        "median_cents": 0.12616894812765622,
+        "p95_cents": 1.1574495909072073
+      },
+      "delta_rms_db": -28.516863642869332
+    },
+    "source_colour_revised_pitch": {
+      "params": {
+        "category": "source_colour",
+        "strength": 0.8,
+        "max_gain_db": 4.5,
+        "measured_max_gain_db": 4.500000000000001,
+        "active_frames": 487,
+        "band_edges_hz": [
+          250.0,
+          430.0,
+          680.0,
+          1050.0,
+          1600.0,
+          2500.0,
+          3900.0,
+          5800.0,
+          8000.0
+        ]
+      },
+      "technical_pass": true,
+      "errors": [],
+      "pitch": {
+        "comparable_frames": 35,
+        "median_abs_cents": 0.2999642996717328,
+        "p95_abs_cents": 1.4016908076417984
+      },
+      "praat": {
+        "voiced_overlap": 1.0,
+        "median_cents": 0.26751690261485805,
+        "p95_cents": 2.028538448743084
+      },
+      "delta_rms_db": -23.78109855523349
+    }
+  },
+  "selected": [
+    "source_colour_revised_pitch",
+    "local_original_wide",
+    "source_colour"
+  ],
+  "outputs": {
+    "original": {
+      "file": "original.wav",
+      "sha256": "92a1a2ba9f0e9ebec85a0de7f95a3b8c94b221b30f247ba734136c89626c6b9e",
+      "rate": 48000,
+      "frames": 57600,
+      "seconds": 1.2,
+      "gain_db": 2.5,
+      "loudness": {
+        "lufs": -23.0,
+        "true_peak_dbtp": -10.5
+      }
+    },
+    "svb": {
+      "file": "svb.wav",
+      "sha256": "cc29bbf9cf5a542ec6d8d2771b1e484ca49a313e232ace51c58b78a85f32cc23",
+      "rate": 48000,
+      "frames": 57600,
+      "seconds": 1.2,
+      "gain_db": 1.8999999999999986,
+      "loudness": {
+        "lufs": -23.0,
+        "true_peak_dbtp": -9.9
+      },
+      "readback_checks": {
+        "technical_pass": false,
+        "errors": [
+          "pitch diagnostic changed (manual check required)",
+          "Praat voiced overlap below 95%"
+        ],
+        "duration_gap_s": 0.0,
+        "samples": {
+          "sample_rate": 22050,
+          "channels": 1,
+          "bits_per_sample": 16,
+          "frames": 26460,
+          "duration_seconds": 1.2,
+          "sample_peak_dbfs": -9.923521656616094,
+          "rms_dbfs": -22.343424070542397,
+          "clipped_samples": 0,
+          "dc_offset": -0.00018093068919980353
+        },
+        "loudness": {
+          "integrated_lufs": -22.99,
+          "true_peak_dbtp": -9.91,
+          "loudness_range_lu": 0.0
+        },
+        "active_gain": {
+          "spread_db": 5.774922093819169,
+          "min_db": -6.58202332213822
+        },
+        "max_sample_jump_ratio": 0.38706361030728553,
+        "pitch_vs_original": {
+          "comparable_frames": 31,
+          "median_abs_cents": 2.5926401573580264,
+          "p95_abs_cents": 1315.3924246262036
+        },
+        "pitch_vs_original_praat_info_only": {
+          "comparable_frames": 137,
+          "median_abs_cents": 9.157847476803738,
+          "p95_abs_cents": 1203.1066551659537
+        },
+        "not_applicable": {
+          "waveform_correlation": "vocoder re-synthesis does not preserve phase/waveform",
+          "band_change_limit": "re-synthesis legitimately reshapes spectrum; not gated (see report)",
+          "sample_count_equal": "output is 22.05 kHz (official model rate); duration gap checked instead"
+        },
+        "praat_full_wav": {
+          "voiced_overlap": 0.8695652173913043,
+          "median_cents": 9.688200421937836,
+          "p95_cents": 1203.36044383804
+        }
+      },
+      "exposure_change": {
+        "quiet_median_db": -0.18051717584928895,
+        "tail_median_db": -1.3613202925473633,
+        "sibilant_high_band_median_db": -17.45102348000477
+      }
+    },
+    "source_colour_revised_pitch": {
+      "file": "source_colour_revised_pitch.wav",
+      "sha256": "2ca14301ef1d6716b12bd9358a95f40625d4946f9667d7ffcab6ceedd98671e9",
+      "rate": 48000,
+      "frames": 57600,
+      "seconds": 1.2,
+      "gain_db": 2.6000000000000014,
+      "loudness": {
+        "lufs": -23.0,
+        "true_peak_dbtp": -10.8
+      },
+      "readback_checks": {
+        "technical_pass": true,
+        "errors": [],
+        "duration_gap_s": 0.0,
+        "samples": {
+          "sample_rate": 22050,
+          "channels": 1,
+          "bits_per_sample": 16,
+          "frames": 26460,
+          "duration_seconds": 1.2,
+          "sample_peak_dbfs": -11.000967216101463,
+          "rms_dbfs": -22.589235453401383,
+          "clipped_samples": 0,
+          "dc_offset": -8.782892483029556e-05
+        },
+        "loudness": {
+          "integrated_lufs": -23.07,
+          "true_peak_dbtp": -10.84,
+          "loudness_range_lu": 0.0
+        },
+        "active_gain": {
+          "spread_db": 0.6300584070456574,
+          "min_db": -0.33846075154711336
+        },
+        "max_sample_jump_ratio": 0.7273286864246133,
+        "pitch_vs_original": {
+          "comparable_frames": 35,
+          "median_abs_cents": 0.2999649219730687,
+          "p95_abs_cents": 1.4016875022586444
+        },
+        "pitch_vs_original_praat_info_only": {
+          "comparable_frames": 145,
+          "median_abs_cents": 0.2596890182407743,
+          "p95_abs_cents": 2.5121768790157994
+        },
+        "not_applicable": {
+          "waveform_correlation": "vocoder re-synthesis does not preserve phase/waveform",
+          "band_change_limit": "re-synthesis legitimately reshapes spectrum; not gated (see report)",
+          "sample_count_equal": "output is 22.05 kHz (official model rate); duration gap checked instead"
+        },
+        "praat_full_wav": {
+          "voiced_overlap": 1.0,
+          "median_cents": 0.2675158638912194,
+          "p95_cents": 2.0285378784706136
+        }
+      },
+      "exposure_change": {
+        "quiet_median_db": 0.09999858413065965,
+        "tail_median_db": -0.1340644100732611,
+        "sibilant_high_band_median_db": -3.920138042099751
+      }
+    },
+    "local_original_wide": {
+      "file": "local_original_wide.wav",
+      "sha256": "e503d4917179f5bb55eceda86b082777bcfafb9d97e2dd1810b63d5ceadfef90",
+      "rate": 48000,
+      "frames": 57600,
+      "seconds": 1.2,
+      "gain_db": 2.1000000000000014,
+      "loudness": {
+        "lufs": -23.0,
+        "true_peak_dbtp": -9.7
+      },
+      "readback_checks": {
+        "technical_pass": true,
+        "errors": [],
+        "duration_gap_s": 0.0,
+        "samples": {
+          "sample_rate": 22050,
+          "channels": 1,
+          "bits_per_sample": 16,
+          "frames": 26460,
+          "duration_seconds": 1.2,
+          "sample_peak_dbfs": -9.723519766810888,
+          "rms_dbfs": -22.445979645552722,
+          "clipped_samples": 0,
+          "dc_offset": -0.00015488469827214886
+        },
+        "loudness": {
+          "integrated_lufs": -23.06,
+          "true_peak_dbtp": -9.71,
+          "loudness_range_lu": 0.0
+        },
+        "active_gain": {
+          "spread_db": 3.356421441872913,
+          "min_db": -4.86069372133669
+        },
+        "max_sample_jump_ratio": 0.6308549369919506,
+        "pitch_vs_original": {
+          "comparable_frames": 35,
+          "median_abs_cents": 0.002431395633518647,
+          "p95_abs_cents": 14.774942028315927
+        },
+        "pitch_vs_original_praat_info_only": {
+          "comparable_frames": 141,
+          "median_abs_cents": 3.6800387738853195e-06,
+          "p95_abs_cents": 15.22004479645258
+        },
+        "not_applicable": {
+          "waveform_correlation": "vocoder re-synthesis does not preserve phase/waveform",
+          "band_change_limit": "re-synthesis legitimately reshapes spectrum; not gated (see report)",
+          "sample_count_equal": "output is 22.05 kHz (official model rate); duration gap checked instead"
+        },
+        "praat_full_wav": {
+          "voiced_overlap": 0.9772727272727273,
+          "median_cents": 4.771773262746137e-06,
+          "p95_cents": 17.325929879657195
+        }
+      },
+      "exposure_change": {
+        "quiet_median_db": 0.019490515148277154,
+        "tail_median_db": -0.40000012806413565,
+        "sibilant_high_band_median_db": -13.01916553705513
+      }
+    },
+    "source_colour": {
+      "file": "source_colour.wav",
+      "sha256": "d9fe48f5d08c2d24163198c595876c673f37102b175baefd712ca20f76629a3b",
+      "rate": 48000,
+      "frames": 57600,
+      "seconds": 1.2,
+      "gain_db": 2.5,
+      "loudness": {
+        "lufs": -23.0,
+        "true_peak_dbtp": -10.6
+      },
+      "readback_checks": {
+        "technical_pass": true,
+        "errors": [],
+        "duration_gap_s": 0.0,
+        "samples": {
+          "sample_rate": 22050,
+          "channels": 1,
+          "bits_per_sample": 16,
+          "frames": 26460,
+          "duration_seconds": 1.2,
+          "sample_peak_dbfs": -10.810592758264486,
+          "rms_dbfs": -22.593077563705613,
+          "clipped_samples": 0,
+          "dc_offset": -8.621463027653228e-05
+        },
+        "loudness": {
+          "integrated_lufs": -23.02,
+          "true_peak_dbtp": -10.64,
+          "loudness_range_lu": 0.0
+        },
+        "active_gain": {
+          "spread_db": 0.7211301972936297,
+          "min_db": -0.6537240965494275
+        },
+        "max_sample_jump_ratio": 0.731609185442047,
+        "pitch_vs_original": {
+          "comparable_frames": 34,
+          "median_abs_cents": 0.23585276080253148,
+          "p95_abs_cents": 1.728127887217822
+        },
+        "pitch_vs_original_praat_info_only": {
+          "comparable_frames": 145,
+          "median_abs_cents": 0.2575690715185042,
+          "p95_abs_cents": 2.2820903670354467
+        },
+        "not_applicable": {
+          "waveform_correlation": "vocoder re-synthesis does not preserve phase/waveform",
+          "band_change_limit": "re-synthesis legitimately reshapes spectrum; not gated (see report)",
+          "sample_count_equal": "output is 22.05 kHz (official model rate); duration gap checked instead"
+        },
+        "praat_full_wav": {
+          "voiced_overlap": 1.0,
+          "median_cents": 0.24352098179667792,
+          "p95_cents": 1.9878230687716933
+        }
+      },
+      "exposure_change": {
+        "quiet_median_db": 0.0,
+        "tail_median_db": 0.1663820053221272,
+        "sibilant_high_band_median_db": -3.9970161199212626
+      }
+    }
+  },
+  "listening": "pending_jade",
+  "input_hashes": {
+    "third_party_neuralsvb\\src\\checkpoints\\1030_vae_mle\\model_ckpt_steps_200000.ckpt": "210e7b669e5422d27946bba1d2be313f54686d7891689436ac846fa55adff057",
+    "third_party_neuralsvb\\src\\checkpoints\\1012_hifigan_all_songs_nsf\\model_ckpt_steps_1170000.ckpt": "5ee9dde88bf4acd74679a6ec182aba0a073ad686f8abfdaf9e0d9f09b11f7a11",
+    "third_party_neuralsvb\\src\\checkpoints\\1030_vae_mle\\config.yaml": "25bbe889897b9c58991667bddc9222d7145343b14e04d6522e826b1e634ff117",
+    "test_dataset\\my_singing\\recordings_2026-11-18_phone_m4a\\因为刚好遇见你05-薄音.m4a": "9231e0422537fed57b0b06ddc8f8ca08230ac1839590a8c9c37b12455c26476e",
+    "experiments\\F1_OPEN_VOICE_PREP_2026-11-18_v001\\audio_v002\\new_因为刚好遇见你05_thin.wav": "46fc0ef156023db972a9070ff8ea3fdac7967115b899ae95ea30f6718432b786",
+    "experiments\\F1_NEURALSVB_FOUR_SONGS_2026-11-21_v001\\audio\\ganghao_thin_original.wav": "4ac98430d75323cb4fa1becb6fec14a9d05b739946c62e251096d8db27842146",
+    "experiments\\F1_NEURALSVB_FOUR_SONGS_2026-11-21_v001\\audio\\ganghao_thin_svb.wav": "cb98e7aa5f947d2e00aed4b9ca36c1ffc7ad26fa988f27ba076c7c588f04f790"
+  }
+}

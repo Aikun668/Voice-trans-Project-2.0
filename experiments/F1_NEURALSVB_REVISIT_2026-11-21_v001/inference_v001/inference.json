@@ -1,0 +1,119 @@
+{
+  "inputs": {
+    "thin": {
+      "prepared": "experiments\\F1_OPEN_VOICE_PREP_2026-11-18_v001\\audio_v002\\new_传奇01_thin.wav",
+      "pair": "new_传奇01",
+      "song": "传奇",
+      "kind": "thin",
+      "split": "test",
+      "source": "test_dataset\\my_singing\\recordings_2026-11-18_phone_m4a\\传奇01-薄音.m4a",
+      "source_sha256": "a15e822a5f6882c5011781c2611da02f8778923b6807230e60fcd23fecdf8382",
+      "output": "new_传奇01_thin.wav",
+      "output_sha256": "78b71309c5de9ef1bf6df08e10e004e0652d3594e6c6c1266267be1b8bfdafe3",
+      "rate": 48000,
+      "samples": 650240,
+      "channels": 2,
+      "codec": "aac",
+      "decoded_minus_declared_samples": -1536,
+      "source_clipped_channel_samples": 0,
+      "downmix_energy_db": -0.4888576945618334,
+      "before": {
+        "lufs": -18.6,
+        "true_peak_dbtp": -5.4
+      },
+      "gain_db": -4.399999999999999,
+      "after": {
+        "lufs": -23.0,
+        "true_peak_dbtp": -9.8
+      },
+      "voiced_overlap": 1.0,
+      "median_pitch_error_cents": 1.1846896086353809e-07,
+      "technical_pass": true,
+      "target_diagnostics": {
+        "octave_fixed_frames": 0,
+        "spike_frames": 0,
+        "gap_filled_frames": 19,
+        "voiced_in": 1658,
+        "voiced_out": 1677,
+        "octave_evidence": {
+          "stretches": [
+            {
+              "start_frame": 202,
+              "end_frame": 225,
+              "tracker_hz": 96.5,
+              "alt_hz": 193.0,
+              "comb_tracker": 0.74,
+              "comb_alt": 1.94,
+              "applied": true,
+              "frames_changed": 26,
+              "shift": 2.0
+            },
+            {
+              "start_frame": 1616,
+              "end_frame": 1671,
+              "tracker_hz": 101.6,
+              "alt_hz": 203.2,
+              "comb_tracker": 0.99,
+              "comb_alt": 2.04,
+              "applied": true,
+              "frames_changed": 56,
+              "shift": 2.0
+            }
+          ],
+          "frames_changed": 82
+        }
+      }
+    },
+    "normal": {
+      "prepared": "experiments\\F1_OPEN_VOICE_PREP_2026-11-18_v001\\audio_v002\\new_传奇01_normal.wav",
+      "pair": "new_传奇01",
+      "song": "传奇",
+      "kind": "normal",
+      "split": "test",
+      "source": "test_dataset\\my_singing\\recordings_2026-11-18_phone_m4a\\传奇01-正常.m4a",
+      "source_sha256": "0b574c70f9b39f0886997cc0eb535f972af5ed24c968b3c390ae3ec953378a82",
+      "output": "new_传奇01_normal.wav",
+      "output_sha256": "e0db448545ba18275c83121ddde263e3bcb330f74babfe452740f048eb8265d2",
+      "rate": 48000,
+      "samples": 641856,
+      "channels": 2,
+      "codec": "aac",
+      "decoded_minus_declared_samples": -320,
+      "source_clipped_channel_samples": 0,
+      "downmix_energy_db": -0.25125272325221276,
+      "before": {
+        "lufs": -16.7,
+        "true_peak_dbtp": -3.4
+      },
+      "gain_db": -6.300000000000001,
+      "after": {
+        "lufs": -23.0,
+        "true_peak_dbtp": -9.7
+      },
+      "voiced_overlap": 1.0,
+      "median_pitch_error_cents": 8.340464319189778e-08,
+      "technical_pass": true,
+      "target_diagnostics": {
+        "octave_fixed_frames": 0,
+        "spike_frames": 0,
+        "gap_filled_frames": 8,
+        "voiced_in": 1714,
+        "voiced_out": 1722,
+        "octave_evidence": {
+          "stretches": [],
+          "frames_changed": 0
+        }
+      }
+    }
+  },
+  "code_commit": "7a80bc51806103f09c7448b0daf93f49615ce52f",
+  "checksums": {
+    "third_party_neuralsvb\\src\\checkpoints\\1030_vae_mle\\model_ckpt_steps_200000.ckpt": "210e7b669e5422d27946bba1d2be313f54686d7891689436ac846fa55adff057",
+    "third_party_neuralsvb\\src\\checkpoints\\1012_hifigan_all_songs_nsf\\model_ckpt_steps_1170000.ckpt": "5ee9dde88bf4acd74679a6ec182aba0a073ad686f8abfdaf9e0d9f09b11f7a11",
+    "third_party_neuralsvb\\src\\checkpoints\\1030_vae_mle\\config.yaml": "25bbe889897b9c58991667bddc9222d7145343b14e04d6522e826b1e634ff117"
+  },
+  "acoustic_step": 200000,
+  "seed": 0,
+  "training_steps": 0,
+  "normalize_pitch": false
+}

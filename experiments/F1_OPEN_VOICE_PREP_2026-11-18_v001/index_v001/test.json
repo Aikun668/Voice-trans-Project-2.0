@@ -1,0 +1,410 @@
+[
+  {
+    "pair": "new_传奇01",
+    "song": "传奇",
+    "split": "test",
+    "char": "为",
+    "thin": [
+      1.52,
+      2.16
+    ],
+    "normal": [
+      1.6,
+      2.16
+    ],
+    "thin_file": "new_传奇01_thin.wav",
+    "normal_file": "new_传奇01_normal.wav",
+    "pitch_diff_cents": 32.6
+  },
+  {
+    "pair": "new_传奇01",
+    "song": "传奇",
+    "split": "test",
+    "char": "在",
+    "thin": [
+      2.16,
+      2.64
+    ],
+    "normal": [
+      2.24,
+      2.72
+    ],
+    "thin_file": "new_传奇01_thin.wav",
+    "normal_file": "new_传奇01_normal.wav",
+    "pitch_diff_cents": -50.9
+  },
+  {
+    "pair": "new_传奇01",
+    "song": "传奇",
+    "split": "test",
+    "char": "冷",
+    "thin": [
+      2.64,
+      3.04
+    ],
+    "normal": [
+      2.72,
+      3.04
+    ],
+    "thin_file": "new_传奇01_thin.wav",
+    "normal_file": "new_传奇01_normal.wav",
+    "pitch_diff_cents": -11.3
+  },
+  {
+    "pair": "new_传奇01",
+    "song": "传奇",
+    "split": "test",
+    "char": "群",
+    "thin": [
+      3.04,
+      3.6
+    ],
+    "normal": [
+      3.04,
+      3.68
+    ],
+    "thin_file": "new_传奇01_thin.wav",
+    "normal_file": "new_传奇01_normal.wav",
+    "pitch_diff_cents": -32.3
+  },
+  {
+    "pair": "new_传奇01",
+    "song": "传奇",
+    "split": "test",
+    "char": "中",
+    "thin": [
+      3.6,
+      4.16
+    ],
+    "normal": [
+      3.68,
+      4.16
+    ],
+    "thin_file": "new_传奇01_thin.wav",
+    "normal_file": "new_传奇01_normal.wav",
+    "pitch_diff_cents": -19.5
+  },
+  {
+    "pair": "new_传奇01",
+    "song": "传奇",
+    "split": "test",
+    "char": "看",
+    "thin": [
+      4.4,
+      4.8
+    ],
+    "normal": [
+      4.48,
+      4.8
+    ],
+    "thin_file": "new_传奇01_thin.wav",
+    "normal_file": "new_传奇01_normal.wav",
+    "pitch_diff_cents": -40.3
+  },
+  {
+    "pair": "new_传奇01",
+    "song": "传奇",
+    "split": "test",
+    "char": "了",
+    "thin": [
+      4.8,
+      5.52
+    ],
+    "normal": [
+      4.8,
+      5.6
+    ],
+    "thin_file": "new_传奇01_thin.wav",
+    "normal_file": "new_传奇01_normal.wav",
+    "pitch_diff_cents": -33.6
+  },
+  {
+    "pair": "new_传奇01",
+    "song": "传奇",
+    "split": "test",
+    "char": "也",
+    "thin": [
+      8.48,
+      8.72
+    ],
+    "normal": [
+      8.8,
+      8.96
+    ],
+    "thin_file": "new_传奇01_thin.wav",
+    "normal_file": "new_传奇01_normal.wav",
+    "pitch_diff_cents": -19.3
+  },
+  {
+    "pair": "new_传奇01",
+    "song": "传奇",
+    "split": "test",
+    "char": "没",
+    "thin": [
+      8.72,
+      9.04
+    ],
+    "normal": [
+      8.96,
+      9.28
+    ],
+    "thin_file": "new_传奇01_thin.wav",
+    "normal_file": "new_传奇01_normal.wav",
+    "pitch_diff_cents": -28.1
+  },
+  {
+    "pair": "new_传奇01",
+    "song": "传奇",
+    "split": "test",
+    "char": "忘",
+    "thin": [
+      9.6,
+      10.4
+    ],
+    "normal": [
+      9.92,
+      10.72
+    ],
+    "thin_file": "new_传奇01_thin.wav",
+    "normal_file": "new_传奇01_normal.wav",
+    "pitch_diff_cents": -47.1
+  },
+  {
+    "pair": "new_传奇01",
+    "song": "传奇",
+    "split": "test",
+    "char": "掉",
+    "thin": [
+      10.48,
+      10.96
+    ],
+    "normal": [
+      10.72,
+      11.2
+    ],
+    "thin_file": "new_传奇01_thin.wav",
+    "normal_file": "new_传奇01_normal.wav",
+    "pitch_diff_cents": -43.3
+  },
+  {
+    "pair": "new_传奇01",
+    "song": "传奇",
+    "split": "test",
+    "char": "你",
+    "thin": [
+      10.96,
+      11.28
+    ],
+    "normal": [
+      11.2,
+      11.52
+    ],
+    "thin_file": "new_传奇01_thin.wav",
+    "normal_file": "new_传奇01_normal.wav",
+    "pitch_diff_cents": -66.6
+  },
+  {
+    "pair": "new_传奇02",
+    "song": "传奇",
+    "split": "test",
+    "char": "你",
+    "thin": [
+      1.52,
+      2.16
+    ],
+    "normal": [
+      1.28,
+      1.92
+    ],
+    "thin_file": "new_传奇02_thin.wav",
+    "normal_file": "new_传奇02_normal.wav",
+    "pitch_diff_cents": 25.5
+  },
+  {
+    "pair": "new_传奇02",
+    "song": "传奇",
+    "split": "test",
+    "char": "是",
+    "thin": [
+      2.16,
+      2.8
+    ],
+    "normal": [
+      1.92,
+      2.56
+    ],
+    "thin_file": "new_传奇02_thin.wav",
+    "normal_file": "new_传奇02_normal.wav",
+    "pitch_diff_cents": 38.1
+  },
+  {
+    "pair": "new_传奇02",
+    "song": "传奇",
+    "split": "test",
+    "char": "你",
+    "thin": [
+      2.8,
+      3.52
+    ],
+    "normal": [
+      2.56,
+      3.2
+    ],
+    "thin_file": "new_传奇02_thin.wav",
+    "normal_file": "new_传奇02_normal.wav",
+    "pitch_diff_cents": -11.9
+  },
+  {
+    "pair": "new_传奇02",
+    "song": "传奇",
+    "split": "test",
+    "char": "在",
+    "thin": [
+      3.52,
+      4.32
+    ],
+    "normal": [
+      3.2,
+      4.08
+    ],
+    "thin_file": "new_传奇02_thin.wav",
+    "normal_file": "new_传奇02_normal.wav",
+    "pitch_diff_cents": -22.1
+  },
+  {
+    "pair": "new_传奇02",
+    "song": "传奇",
+    "split": "test",
+    "char": "天",
+    "thin": [
+      4.32,
+      4.88
+    ],
+    "normal": [
+      4.08,
+      4.64
+    ],
+    "thin_file": "new_传奇02_thin.wav",
+    "normal_file": "new_传奇02_normal.wav",
+    "pitch_diff_cents": -5.9
+  },
+  {
+    "pair": "new_传奇02",
+    "song": "传奇",
+    "split": "test",
+    "char": "边",
+    "thin": [
+      4.96,
+      6.24
+    ],
+    "normal": [
+      4.72,
+      6.4
+    ],
+    "thin_file": "new_传奇02_thin.wav",
+    "normal_file": "new_传奇02_normal.wav",
+    "pitch_diff_cents": -30.6
+  },
+  {
+    "pair": "new_传奇02",
+    "song": "传奇",
+    "split": "test",
+    "char": "你",
+    "thin": [
+      8.08,
+      8.64
+    ],
+    "normal": [
+      8.24,
+      8.8
+    ],
+    "thin_file": "new_传奇02_thin.wav",
+    "normal_file": "new_传奇02_normal.wav",
+    "pitch_diff_cents": -31.2
+  },
+  {
+    "pair": "new_传奇02",
+    "song": "传奇",
+    "split": "test",
+    "char": "是",
+    "thin": [
+      8.64,
+      9.28
+    ],
+    "normal": [
+      8.8,
+      9.44
+    ],
+    "thin_file": "new_传奇02_thin.wav",
+    "normal_file": "new_传奇02_normal.wav",
+    "pitch_diff_cents": -83.6
+  },
+  {
+    "pair": "new_传奇02",
+    "song": "传奇",
+    "split": "test",
+    "char": "你",
+    "thin": [
+      9.28,
+      9.92
+    ],
+    "normal": [
+      9.44,
+      10.08
+    ],
+    "thin_file": "new_传奇02_thin.wav",
+    "normal_file": "new_传奇02_normal.wav",
+    "pitch_diff_cents": -14.3
+  },
+  {
+    "pair": "new_传奇02",
+    "song": "传奇",
+    "split": "test",
+    "char": "在",
+    "thin": [
+      9.92,
+      10.64
+    ],
+    "normal": [
+      10.08,
+      10.72
+    ],
+    "thin_file": "new_传奇02_thin.wav",
+    "normal_file": "new_传奇02_normal.wav",
+    "pitch_diff_cents": -33.6
+  },
+  {
+    "pair": "new_传奇02",
+    "song": "传奇",
+    "split": "test",
+    "char": "身",
+    "thin": [
+      10.64,
+      11.28
+    ],
+    "normal": [
+      10.8,
+      11.44
+    ],
+    "thin_file": "new_传奇02_thin.wav",
+    "normal_file": "new_传奇02_normal.wav",
+    "pitch_diff_cents": -28.4
+  },
+  {
+    "pair": "new_传奇02",
+    "song": "传奇",
+    "split": "test",
+    "char": "边",
+    "thin": [
+      11.28,
+      12.48
+    ],
+    "normal": [
+      11.52,
+      12.64
+    ],
+    "thin_file": "new_传奇02_thin.wav",
+    "normal_file": "new_传奇02_normal.wav",
+    "pitch_diff_cents": 16.8
+  }
+]

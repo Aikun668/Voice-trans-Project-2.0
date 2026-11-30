@@ -1,0 +1,20 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>F1 歌声配对抽查</title>
+<style>body{max-width:780px;margin:32px auto;padding:0 18px;font:17px/1.6 system-ui;color:#1b3031;background:#fbfaf7}button,select,textarea{font:inherit}button,select{padding:6px 10px;margin:3px;border:1px solid #738883;border-radius:5px;background:white}button[aria-current=true],#start{color:white;background:#235850}audio,textarea{width:100%}h1{font-size:1.55em}h2{font-size:1.2em}small{color:#496460}label{display:block;margin-top:16px}textarea{box-sizing:border-box;padding:8px}#info{min-height:1.6em}</style>
+<h1>歌声配对 · 集中抽查</h1><p>点「连续播放」，每组先薄音、后正常，播完自动换组。先听两遍是否唱到同一个字，再听等响后正常版有没有唱开的感觉。固定设备音量，每段上下文约 −23 LUFS。Agent 不能听音。</p>
+<p><button id="start">连续播放</button><button id="stop">暂停</button><button id="solo">两遍只听标字</button></p>
+<h2 id="heading"></h2><div id="info"></div><audio id="audio" controls></audio><div id="numbers"></div>
+<p><small>01–16 为暂留候选，17–20 为音高差较大的单列样本。已确认的新录「刚」另有记录。点编号可以跳听。</small></p>
+<label for="issues">有问题的编号和原因（可边听边记）</label><textarea rows="2" id="issues" placeholder="例如 08 切到前一个字，12 正常版唱开感不明显"></textarea>
+<label for="decision">本批结论</label><select id="decision"><option value="">尚未确认</option><option>已抽听，候选可以用于试训；单列样本继续保留待查</option><option>先处理我标出的问题，再定是否试训</option><option>只反馈听过的部分，暂不确认整批</option></select><button id="copy">复制反馈</button><textarea hidden id="result" readonly></textarea>
+<script>
+const cases=/*CASES*/[], get=id=>document.getElementById(id), a=get('audio'); let i=0, side='thin', mode='idle', token=0,timer;
+function paint(){const c=cases[i]; get('heading').textContent=c.id+' / 20　'+c.song+' ·「'+c.word+'」';get('info').textContent=(side==='thin'?'① 薄音':'② 正常')+'　'+c[side].context_asr+'　'+c.status;[...get('numbers').children].forEach((b,j)=>b.setAttribute('aria-current',j===i));}
+function next(){clearInterval(timer);if(mode==='idle')return;if(side==='thin'){side='normal'}else if(mode==='word'||i===cases.length-1){halt();return}else{i++;side='thin'}load(true)}
+function halt(){++token;clearInterval(timer);mode='idle';a.pause();a.onended=null}
+function load(play){clearInterval(timer);const t=++token,c=cases[i][side];paint();a.onended=null;a.src=c.file;a.onloadedmetadata=()=>{if(t!==token)return;a.currentTime=mode==='word'?c.word_in_clip[0]:0;if(play){a.onended=()=>{if(t===token)next()};a.play().catch(()=>{if(t===token)halt()});if(mode==='word')timer=setInterval(()=>{if(t===token&&!a.paused&&a.currentTime>=c.word_in_clip[1])next()},12)}}}
+cases.forEach((c,j)=>{const b=document.createElement('button');b.textContent=c.id;b.onclick=()=>{halt();i=j;side='thin';mode='batch';load(true)};get('numbers').append(b)});
+get('start').onclick=()=>{if(mode==='batch'&&a.paused){a.play();return}mode='batch';side='thin';load(true)};get('stop').onclick=()=>a.pause();get('solo').onclick=()=>{mode='word';side='thin';load(true)};
+const key='F1_OPEN_VOICE_REVIEW_v002_feedback';try{const d=JSON.parse(localStorage.getItem(key)||'{}');get('issues').value=d.issues||'';get('decision').value=d.decision||''}catch(e){}
+for(const id of ['decision','issues'])get(id).oninput=()=>{try{localStorage.setItem(key,JSON.stringify({issues:get('issues').value,decision:get('decision').value}))}catch(e){}};
+get('copy').onclick=async()=>{const text='F1 抽查 v002\n'+(get('decision').value||'尚未确认')+'\n备注：'+(get('issues').value||'无');const box=get('result');box.hidden=false;box.value=text;box.select();try{await navigator.clipboard.writeText(text)}catch(e){box.focus();box.select()}};load(false);
+</script></html>

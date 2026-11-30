@@ -1,0 +1,339 @@
+[
+  {
+    "pair": "new_传奇01",
+    "song": "传奇",
+    "split": "test",
+    "transcripts": [
+      "只是以为在冷群中多看了你眼再也没能忘掉你楼颜",
+      "只是因为在冷群中多看了你一眼再也没能忘掉你龙眼"
+    ],
+    "track_status": [
+      "ok",
+      "ok"
+    ],
+    "matched_chars": 19,
+    "eligible_windows": 12,
+    "exclusions": {
+      "different_pitch_or_duration": 4,
+      "uncertain_timing_voicing_or_asr": 1
+    },
+    "unmatched_or_short_context": 5
+  },
+  {
+    "pair": "new_传奇02",
+    "song": "传奇",
+    "split": "test",
+    "transcripts": [
+      "想你是你在天边想你是你在身边",
+      "想你是你在天边想你是你在身边"
+    ],
+    "track_status": [
+      "ok",
+      "ok"
+    ],
+    "matched_chars": 14,
+    "eligible_windows": 12,
+    "exclusions": {
+      "uncertain_timing_voicing_or_asr": 2
+    },
+    "unmatched_or_short_context": 0
+  },
+  {
+    "pair": "new_因为刚好遇见你01",
+    "song": "因为刚好遇见你",
+    "split": "train",
+    "transcripts": [
+      "我们哭了我们笑着我们抬头往天空星星还亮着几颗",
+      "我们哭了我们笑着我们抬头望天空星星还亮着几颗"
+    ],
+    "track_status": [
+      "ok",
+      "ok"
+    ],
+    "matched_chars": 21,
+    "eligible_windows": 7,
+    "exclusions": {
+      "uncertain_timing_voicing_or_asr": 8,
+      "different_pitch_or_duration": 6
+    },
+    "unmatched_or_short_context": 1
+  },
+  {
+    "pair": "new_因为刚好遇见你02",
+    "song": "因为刚好遇见你",
+    "split": "train",
+    "transcripts": [
+      "我们唱着时间的歌才懂得相互拥抱到底是为了什么",
+      "我们唱着时间的歌才懂得相互拥抱到底是为了什么"
+    ],
+    "track_status": [
+      "ok",
+      "ok"
+    ],
+    "matched_chars": 22,
+    "eligible_windows": 15,
+    "exclusions": {
+      "uncertain_timing_voicing_or_asr": 5,
+      "different_pitch_or_duration": 2
+    },
+    "unmatched_or_short_context": 0
+  },
+  {
+    "pair": "new_因为刚好遇见你03",
+    "song": "因为刚好遇见你",
+    "split": "train",
+    "transcripts": [
+      "因为我刚好遇见你留下足迹才美丽",
+      "因为我刚好遇见你留下足迹才美丽"
+    ],
+    "track_status": [
+      "ok",
+      "ok"
+    ],
+    "matched_chars": 15,
+    "eligible_windows": 1,
+    "exclusions": {
+      "uncertain_timing_voicing_or_asr": 7,
+      "different_pitch_or_duration": 7
+    },
+    "unmatched_or_short_context": 0
+  },
+  {
+    "pair": "new_因为刚好遇见你04",
+    "song": "因为刚好遇见你",
+    "split": "train",
+    "transcripts": [
+      "风吹花落泪如雨因为不想分离",
+      "风吹话落泪落雨因为不想分离"
+    ],
+    "track_status": [
+      "ok",
+      "ok"
+    ],
+    "matched_chars": 11,
+    "eligible_windows": 0,
+    "exclusions": {
+      "different_pitch_or_duration": 6,
+      "uncertain_timing_voicing_or_asr": 1
+    },
+    "unmatched_or_short_context": 6
+  },
+  {
+    "pair": "new_因为刚好遇见你05",
+    "song": "因为刚好遇见你",
+    "split": "train",
+    "transcripts": [
+      "因为刚好遇见你留下十年的期许",
+      "因为刚好遇见你留下十年的期许"
+    ],
+    "track_status": [
+      "ok",
+      "ok"
+    ],
+    "matched_chars": 14,
+    "eligible_windows": 9,
+    "exclusions": {
+      "uncertain_timing_voicing_or_asr": 3,
+      "different_pitch_or_duration": 2
+    },
+    "unmatched_or_short_context": 0
+  },
+  {
+    "pair": "new_因为刚好遇见你06",
+    "song": "因为刚好遇见你",
+    "split": "train",
+    "transcripts": [
+      "如果再相遇我想我会记得你",
+      "如果再相遇我想我会记得你"
+    ],
+    "track_status": [
+      "ok",
+      "ok"
+    ],
+    "matched_chars": 12,
+    "eligible_windows": 8,
+    "exclusions": {
+      "uncertain_timing_voicing_or_asr": 4
+    },
+    "unmatched_or_short_context": 0
+  },
+  {
+    "pair": "new_岁月神偷01",
+    "song": "岁月神偷",
+    "split": "validation",
+    "transcripts": [
+      "水月是一场有序无悔的旅行好的坏的都是风景",
+      "岁月是一场有趣无悔的旅行好的坏的都是风景"
+    ],
+    "track_status": [
+      "ok",
+      "ok"
+    ],
+    "matched_chars": 18,
+    "eligible_windows": 13,
+    "exclusions": {
+      "uncertain_timing_voicing_or_asr": 3,
+      "different_pitch_or_duration": 1,
+      "source_peak_review": 1
+    },
+    "unmatched_or_short_context": 2
+  },
+  {
+    "pair": "new_若把你01",
+    "song": "若把你",
+    "split": "train",
+    "transcripts": [
+      "你把红豆蒸我不如写我一首歌",
+      "你把红豆蒸我不如写我一首歌呃呃"
+    ],
+    "track_status": [
+      "ok",
+      "ok"
+    ],
+    "matched_chars": 13,
+    "eligible_windows": 10,
+    "exclusions": {
+      "uncertain_timing_voicing_or_asr": 3
+    },
+    "unmatched_or_short_context": 0
+  },
+  {
+    "pair": "new_若把你02",
+    "song": "若把你",
+    "split": "train",
+    "transcripts": [
+      "若把你比作歌你便是那高山流水",
+      "若把你比作歌你便是那高山流水"
+    ],
+    "track_status": [
+      "ok",
+      "ok"
+    ],
+    "matched_chars": 14,
+    "eligible_windows": 11,
+    "exclusions": {
+      "uncertain_timing_voicing_or_asr": 3
+    },
+    "unmatched_or_short_context": 0
+  },
+  {
+    "pair": "new_若把你03",
+    "song": "若把你",
+    "split": "train",
+    "transcripts": [
+      "若把你比错歌歌写得我场面非则",
+      "若把你比做歌歌写的我场面飞车"
+    ],
+    "track_status": [
+      "ok",
+      "ok"
+    ],
+    "matched_chars": 10,
+    "eligible_windows": 5,
+    "exclusions": {
+      "different_pitch_or_duration": 2,
+      "uncertain_timing_voicing_or_asr": 3
+    },
+    "unmatched_or_short_context": 4
+  },
+  {
+    "pair": "new_若把你04",
+    "song": "若把你",
+    "split": "train",
+    "transcripts": [
+      "若把你比作歌你便是那高山流水",
+      "若把你比作歌你便是那高山流水"
+    ],
+    "track_status": [
+      "ok",
+      "ok"
+    ],
+    "matched_chars": 14,
+    "eligible_windows": 6,
+    "exclusions": {
+      "different_pitch_or_duration": 5,
+      "uncertain_timing_voicing_or_asr": 3
+    },
+    "unmatched_or_short_context": 0
+  },
+  {
+    "pair": "old01",
+    "song": "平凡之路",
+    "split": "train",
+    "transcripts": [
+      "我曾经跨过山河大海也穿过人山冷海我曾经拥有过的一切转眼都飘散入烟",
+      "我曾经跨过山河大海也穿过人山海我曾经拥有着的一切转眼都飘散入烟"
+    ],
+    "track_status": [
+      "ok",
+      "ok"
+    ],
+    "matched_chars": 30,
+    "eligible_windows": 20,
+    "exclusions": {
+      "uncertain_timing_voicing_or_asr": 7,
+      "different_pitch_or_duration": 3
+    },
+    "unmatched_or_short_context": 2
+  },
+  {
+    "pair": "old02",
+    "song": "我们的歌",
+    "split": "train",
+    "transcripts": [
+      "已经听了一百遍怎麽听都不会眷从白天唱到黑夜你一直在身边",
+      "已经听了一百遍怎麽听都不会见从白天长到黑夜你一直在身边"
+    ],
+    "track_status": [
+      "ok",
+      "ok"
+    ],
+    "matched_chars": 25,
+    "eligible_windows": 0,
+    "exclusions": {
+      "uncertain_timing_voicing_or_asr": 7,
+      "different_pitch_or_duration": 18
+    },
+    "unmatched_or_short_context": 2
+  },
+  {
+    "pair": "old03",
+    "song": "雅俗共赏",
+    "split": "train",
+    "transcripts": [
+      "他们说快写一首情歌雅苏宫桑若比穿深还要容易穿长上等厅房夜下的厨房就像我一直在找的姑娘",
+      "他们说快些一首清歌雅书工商落笔穿声还要容易穿长上的厅房也下的厨房就像我一直在找的姑娘"
+    ],
+    "track_status": [
+      "ok",
+      "ok"
+    ],
+    "matched_chars": 32,
+    "eligible_windows": 15,
+    "exclusions": {
+      "uncertain_timing_voicing_or_asr": 7,
+      "different_pitch_or_duration": 3
+    },
+    "unmatched_or_short_context": 17
+  },
+  {
+    "pair": "old04",
+    "song": "因为刚好遇见你",
+    "split": "train",
+    "transcripts": [
+      "因为刚好遇见你留下足奇才美丽风吹花落泪如雨因为不想分离",
+      "因为刚好遇见你留下足迹才美丽风吹花落泪如雨因为不想分离"
+    ],
+    "track_status": [
+      "ok",
+      "ok"
+    ],
+    "matched_chars": 26,
+    "eligible_windows": 1,
+    "exclusions": {
+      "uncertain_timing_voicing_or_asr": 7,
+      "different_pitch_or_duration": 18
+    },
+    "unmatched_or_short_context": 1
+  }
+]
